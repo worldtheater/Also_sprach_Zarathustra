@@ -17,11 +17,15 @@ const workHead = document.querySelector(".work-head");
 const indexToggle = document.querySelector(".index-toggle");
 const fullscreenToggle = document.querySelector(".fullscreen-toggle");
 const themeToggle = document.querySelector(".theme-toggle");
-const dataVersion = "chapter-sync-51";
+const dataVersion = "chapter-sync-52";
 const historyOpacity = 0.36;
 const seekToleranceSec = 0.35;
 const maxSeekRetries = 2;
 const fontWarmupTimeoutMs = 2000;
+const fontWarmupSampleChars = 360;
+const fontWarmupBatchChars = 420;
+const fontWarmupInitialDelayMs = 700;
+const fontWarmupBatchDelayMs = 1200;
 
 let book = null;
 let current = null;
@@ -35,6 +39,7 @@ let currentParagraphTimings = new Map();
 const rawCache = new Map();
 const syncCache = new Map();
 const fontWarmupCache = new Map();
+let fontWarmupGeneration = 0;
 let cursorIdleTimer = null;
 let controlsIdleTimer = null;
 let indexCloseTimer = null;
@@ -95,21 +100,61 @@ function uniqueFontSample(value) {
   return Array.from(new Set(Array.from(value || "").filter((char) => !/\s/u.test(char)))).join("");
 }
 
-function warmPlaybackFont(chapter = current) {
-  if (!chapter || !document.fonts?.load) return Promise.resolve();
-  if (fontWarmupCache.has(chapter.id)) return fontWarmupCache.get(chapter.id);
+function warmFontSample(sample) {
+  if (!sample || !document.fonts?.load) return Promise.resolve();
+  if (fontWarmupCache.has(sample)) return fontWarmupCache.get(sample);
 
-  const sample = uniqueFontSample(`${chapter.title || ""}${currentRawText || ""}`) || "查拉图斯特拉如是说";
   const warmup = Promise.race([
-    Promise.allSettled([
-      document.fonts.load('400 32px "Noto Serif SC"', sample),
-      document.fonts.ready
-    ]),
+    document.fonts.load('400 32px "Noto Serif SC"', sample),
     timeout(fontWarmupTimeoutMs)
   ]).then(() => undefined, () => undefined);
 
-  fontWarmupCache.set(chapter.id, warmup);
+  fontWarmupCache.set(sample, warmup);
   return warmup;
+}
+
+function fontWarmupSample(chapter, rawChars, start, length) {
+  const prefix = start === 0 ? chapter.title || "" : "";
+  return uniqueFontSample(`${prefix}${rawChars.slice(start, start + length).join("")}`);
+}
+
+function scheduleFontWarmup(callback, delayMs, generation = fontWarmupGeneration) {
+  window.setTimeout(() => {
+    if (generation !== fontWarmupGeneration) return;
+    const run = () => {
+      if (generation === fontWarmupGeneration) callback();
+    };
+    if (window.requestIdleCallback) {
+      window.requestIdleCallback(run, { timeout: fontWarmupTimeoutMs });
+      return;
+    }
+    run();
+  }, delayMs);
+}
+
+function scheduleOpeningFontWarmup(chapter = current, rawText = currentRawText) {
+  if (!chapter || !rawText) return;
+  const generation = fontWarmupGeneration;
+  const rawChars = Array.from(rawText);
+  scheduleFontWarmup(() => {
+    warmFontSample(fontWarmupSample(chapter, rawChars, 0, fontWarmupSampleChars));
+  }, fontWarmupInitialDelayMs, generation);
+}
+
+function schedulePlaybackFontWarmup(chapter = current, rawText = currentRawText) {
+  if (!chapter || !rawText) return;
+  const generation = fontWarmupGeneration;
+  const rawChars = Array.from(rawText);
+  let offset = 0;
+
+  const warmNextBatch = () => {
+    if (generation !== fontWarmupGeneration || offset >= rawChars.length) return;
+    warmFontSample(fontWarmupSample(chapter, rawChars, offset, fontWarmupBatchChars));
+    offset += fontWarmupBatchChars;
+    scheduleFontWarmup(warmNextBatch, fontWarmupBatchDelayMs, generation);
+  };
+
+  scheduleFontWarmup(warmNextBatch, fontWarmupBatchDelayMs, generation);
 }
 
 async function loadRawText(chapter) {
@@ -606,6 +651,7 @@ async function loadChapterById(id, autoplay = false) {
   const chapter = book.chapters.find((item) => item.id === id && item.audio);
   if (!chapter) return;
 
+  fontWarmupGeneration += 1;
   current = chapter;
   currentIndex = playableChapters().findIndex((item) => item.id === chapter.id);
   activeSegment = -1;
@@ -621,10 +667,10 @@ async function loadChapterById(id, autoplay = false) {
   audio.currentTime = 0;
   currentRawText = await loadRawText(chapter);
   await loadChapterSync(chapter);
-  warmPlaybackFont(chapter);
   renderProgress();
   updateStream(true);
   renderIndex();
+  scheduleOpeningFontWarmup(chapter, currentRawText);
 
   if (autoplay) {
     await playCurrentChapter();
@@ -642,8 +688,8 @@ async function playCurrentChapter() {
   if (pendingPlay) return;
   pendingPlay = true;
   try {
-    warmPlaybackFont(current);
     await audio.play();
+    schedulePlaybackFontWarmup(current, currentRawText);
   } catch {
     setPlayState();
   } finally {
