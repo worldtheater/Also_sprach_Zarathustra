@@ -17,15 +17,10 @@ const workHead = document.querySelector(".work-head");
 const indexToggle = document.querySelector(".index-toggle");
 const fullscreenToggle = document.querySelector(".fullscreen-toggle");
 const themeToggle = document.querySelector(".theme-toggle");
-const dataVersion = "chapter-sync-52";
+const dataVersion = "chapter-sync-54";
 const historyOpacity = 0.36;
 const seekToleranceSec = 0.35;
 const maxSeekRetries = 2;
-const fontWarmupTimeoutMs = 2000;
-const fontWarmupSampleChars = 360;
-const fontWarmupBatchChars = 420;
-const fontWarmupInitialDelayMs = 700;
-const fontWarmupBatchDelayMs = 1200;
 
 let book = null;
 let current = null;
@@ -39,7 +34,7 @@ let currentParagraphTimings = new Map();
 const rawCache = new Map();
 const syncCache = new Map();
 const fontWarmupCache = new Map();
-let fontWarmupGeneration = 0;
+let chapterLoadToken = 0;
 let cursorIdleTimer = null;
 let controlsIdleTimer = null;
 let indexCloseTimer = null;
@@ -47,6 +42,7 @@ let textBrowseTimer = null;
 let pendingSeekTime = null;
 let pendingSeekRetries = 0;
 let pendingPlay = false;
+let fontLoading = false;
 let userBrowsingText = false;
 
 const savedTheme = localStorage.getItem("zarathustra-theme");
@@ -90,71 +86,37 @@ function chapterContext(chapter) {
   return part;
 }
 
-function timeout(ms) {
-  return new Promise((resolve) => {
-    window.setTimeout(resolve, ms);
-  });
-}
-
 function uniqueFontSample(value) {
   return Array.from(new Set(Array.from(value || "").filter((char) => !/\s/u.test(char)))).join("");
 }
 
-function warmFontSample(sample) {
+function warmFontSample(sample, cacheKey = sample) {
   if (!sample || !document.fonts?.load) return Promise.resolve();
-  if (fontWarmupCache.has(sample)) return fontWarmupCache.get(sample);
+  if (fontWarmupCache.has(cacheKey)) return fontWarmupCache.get(cacheKey);
 
-  const warmup = Promise.race([
+  const warmup = Promise.allSettled([
     document.fonts.load('400 32px "Noto Serif SC"', sample),
-    timeout(fontWarmupTimeoutMs)
+    document.fonts.ready
   ]).then(() => undefined, () => undefined);
 
-  fontWarmupCache.set(sample, warmup);
+  fontWarmupCache.set(cacheKey, warmup);
   return warmup;
 }
 
-function fontWarmupSample(chapter, rawChars, start, length) {
-  const prefix = start === 0 ? chapter.title || "" : "";
-  return uniqueFontSample(`${prefix}${rawChars.slice(start, start + length).join("")}`);
+function warmChapterFont(chapter = current, rawText = currentRawText) {
+  if (!chapter || !rawText) return Promise.resolve();
+  const sample = uniqueFontSample(`${chapter.title || ""}${rawText}`) || "查拉图斯特拉如是说";
+  return warmFontSample(sample, chapter.id);
 }
 
-function scheduleFontWarmup(callback, delayMs, generation = fontWarmupGeneration) {
-  window.setTimeout(() => {
-    if (generation !== fontWarmupGeneration) return;
-    const run = () => {
-      if (generation === fontWarmupGeneration) callback();
-    };
-    if (window.requestIdleCallback) {
-      window.requestIdleCallback(run, { timeout: fontWarmupTimeoutMs });
-      return;
-    }
-    run();
-  }, delayMs);
-}
-
-function scheduleOpeningFontWarmup(chapter = current, rawText = currentRawText) {
-  if (!chapter || !rawText) return;
-  const generation = fontWarmupGeneration;
-  const rawChars = Array.from(rawText);
-  scheduleFontWarmup(() => {
-    warmFontSample(fontWarmupSample(chapter, rawChars, 0, fontWarmupSampleChars));
-  }, fontWarmupInitialDelayMs, generation);
-}
-
-function schedulePlaybackFontWarmup(chapter = current, rawText = currentRawText) {
-  if (!chapter || !rawText) return;
-  const generation = fontWarmupGeneration;
-  const rawChars = Array.from(rawText);
-  let offset = 0;
-
-  const warmNextBatch = () => {
-    if (generation !== fontWarmupGeneration || offset >= rawChars.length) return;
-    warmFontSample(fontWarmupSample(chapter, rawChars, offset, fontWarmupBatchChars));
-    offset += fontWarmupBatchChars;
-    scheduleFontWarmup(warmNextBatch, fontWarmupBatchDelayMs, generation);
-  };
-
-  scheduleFontWarmup(warmNextBatch, fontWarmupBatchDelayMs, generation);
+function setFontLoadingState(isLoading) {
+  fontLoading = isLoading;
+  work.classList.toggle("is-font-loading", isLoading);
+  playToggle.disabled = isLoading;
+  nextToggle.disabled = isLoading;
+  timeInput.disabled = isLoading;
+  playToggle.textContent = isLoading ? "" : audio.paused ? "▶" : "Ⅱ";
+  playToggle.setAttribute("aria-label", isLoading ? "正在加载字体" : audio.paused ? "播放" : "暂停");
 }
 
 async function loadRawText(chapter) {
@@ -381,6 +343,7 @@ function activeTimelineIndex(timeline, time) {
 
 function updateStream(force = false, renderTime = null) {
   if (!current) return;
+  if (isIndexOpen()) return;
   const timeline = chapterTimeline(current);
   const time = Number.isFinite(renderTime) ? renderTime : audio.currentTime || 0;
   const nextIndex = activeTimelineIndex(timeline, time);
@@ -616,6 +579,12 @@ function renderIndex() {
 }
 
 function setPlayState() {
+  if (fontLoading) {
+    playToggle.textContent = "";
+    playToggle.setAttribute("aria-label", "正在加载字体");
+    work.dataset.state = "loading";
+    return;
+  }
   const isPlaying = !audio.paused;
   playToggle.textContent = isPlaying ? "Ⅱ" : "▶";
   playToggle.setAttribute("aria-label", isPlaying ? "暂停" : "播放");
@@ -650,8 +619,12 @@ function pauseTextFollowBriefly() {
 async function loadChapterById(id, autoplay = false) {
   const chapter = book.chapters.find((item) => item.id === id && item.audio);
   if (!chapter) return;
+  const loadToken = chapterLoadToken + 1;
+  chapterLoadToken = loadToken;
 
-  fontWarmupGeneration += 1;
+  const wasPlaying = !audio.paused;
+  audio.pause();
+  cancelAnimationFrame(raf);
   current = chapter;
   currentIndex = playableChapters().findIndex((item) => item.id === chapter.id);
   activeSegment = -1;
@@ -663,16 +636,23 @@ async function loadChapterById(id, autoplay = false) {
   chapterTitle.textContent = chapter.title;
   chapterEn.textContent = chapter.titleEn || "";
   bookMark.textContent = `${book.title} / ${book.author} / 钱春绮(译)`;
+  textStream.innerHTML = `<p class="stream-line is-current waiting-line"><span class="waiting-cursor" aria-hidden="true"></span></p>`;
+  setFontLoadingState(true);
   audio.src = chapter.audio;
   audio.currentTime = 0;
   currentRawText = await loadRawText(chapter);
+  if (loadToken !== chapterLoadToken) return;
   await loadChapterSync(chapter);
+  if (loadToken !== chapterLoadToken) return;
   renderProgress();
   updateStream(true);
   renderIndex();
-  scheduleOpeningFontWarmup(chapter, currentRawText);
+  await warmChapterFont(chapter, currentRawText);
+  if (loadToken !== chapterLoadToken) return;
+  setFontLoadingState(false);
+  setPlayState();
 
-  if (autoplay) {
+  if (autoplay || wasPlaying) {
     await playCurrentChapter();
   }
 }
@@ -685,11 +665,11 @@ function nextChapter(autoplay = true) {
 
 async function playCurrentChapter() {
   if (!current) return;
+  if (fontLoading) return;
   if (pendingPlay) return;
   pendingPlay = true;
   try {
     await audio.play();
-    schedulePlaybackFontWarmup(current, currentRawText);
   } catch {
     setPlayState();
   } finally {
@@ -699,6 +679,7 @@ async function playCurrentChapter() {
 
 function togglePlay() {
   if (!current) return;
+  if (fontLoading) return;
   if (audio.paused) {
     playCurrentChapter();
     return;
@@ -707,6 +688,7 @@ function togglePlay() {
 }
 
 function seekByRatio(ratio) {
+  if (fontLoading) return;
   const duration = audio.duration || current?.duration || 0;
   if (!Number.isFinite(duration) || duration <= 0) return;
   seekToTime(Math.min(1, Math.max(0, ratio)) * duration);
@@ -759,23 +741,35 @@ function retryPendingSeek() {
 
 function closeIndex() {
   if (chapterIndex.hidden) return;
+  if (chapterIndex.contains(document.activeElement)) {
+    document.activeElement.blur();
+  }
   chapterIndex.classList.remove("is-open");
   indexToggle.setAttribute("aria-expanded", "false");
   clearTimeout(indexCloseTimer);
   indexCloseTimer = window.setTimeout(() => {
     if (!chapterIndex.classList.contains("is-open")) {
       chapterIndex.hidden = true;
+      updateStream(true);
     }
   }, 360);
 }
 
 function openIndex() {
   clearTimeout(indexCloseTimer);
+  if (chapterIndex.contains(document.activeElement)) {
+    document.activeElement.blur();
+  }
+  chapterIndex.scrollTop = 0;
   chapterIndex.hidden = false;
   requestAnimationFrame(() => {
     chapterIndex.classList.add("is-open");
   });
   indexToggle.setAttribute("aria-expanded", "true");
+}
+
+function isIndexOpen() {
+  return !chapterIndex.hidden && chapterIndex.classList.contains("is-open");
 }
 
 function toggleIndex() {
