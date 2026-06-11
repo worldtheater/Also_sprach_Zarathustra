@@ -4,9 +4,7 @@
 
 ## 在线预览
 
-```text
 https://worldtheater.github.io/Also_sprach_Zarathustra/
-```
 
 ## 仓库边界
 
