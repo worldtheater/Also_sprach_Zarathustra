@@ -17,10 +17,11 @@ const workHead = document.querySelector(".work-head");
 const indexToggle = document.querySelector(".index-toggle");
 const fullscreenToggle = document.querySelector(".fullscreen-toggle");
 const themeToggle = document.querySelector(".theme-toggle");
-const dataVersion = "chapter-sync-50";
+const dataVersion = "chapter-sync-51";
 const historyOpacity = 0.36;
 const seekToleranceSec = 0.35;
 const maxSeekRetries = 2;
+const fontWarmupTimeoutMs = 2000;
 
 let book = null;
 let current = null;
@@ -33,12 +34,14 @@ let currentRawText = "";
 let currentParagraphTimings = new Map();
 const rawCache = new Map();
 const syncCache = new Map();
+const fontWarmupCache = new Map();
 let cursorIdleTimer = null;
 let controlsIdleTimer = null;
 let indexCloseTimer = null;
 let textBrowseTimer = null;
 let pendingSeekTime = null;
 let pendingSeekRetries = 0;
+let pendingPlay = false;
 let userBrowsingText = false;
 
 const savedTheme = localStorage.getItem("zarathustra-theme");
@@ -80,6 +83,33 @@ function chapterContext(chapter) {
   const part = partLabel(chapter);
   if (chapter.section) return part ? `${part} / ${chapter.section}` : chapter.section;
   return part;
+}
+
+function timeout(ms) {
+  return new Promise((resolve) => {
+    window.setTimeout(resolve, ms);
+  });
+}
+
+function uniqueFontSample(value) {
+  return Array.from(new Set(Array.from(value || "").filter((char) => !/\s/u.test(char)))).join("");
+}
+
+function warmPlaybackFont(chapter = current) {
+  if (!chapter || !document.fonts?.load) return Promise.resolve();
+  if (fontWarmupCache.has(chapter.id)) return fontWarmupCache.get(chapter.id);
+
+  const sample = uniqueFontSample(`${chapter.title || ""}${currentRawText || ""}`) || "查拉图斯特拉如是说";
+  const warmup = Promise.race([
+    Promise.allSettled([
+      document.fonts.load('400 32px "Noto Serif SC"', sample),
+      document.fonts.ready
+    ]),
+    timeout(fontWarmupTimeoutMs)
+  ]).then(() => undefined, () => undefined);
+
+  fontWarmupCache.set(chapter.id, warmup);
+  return warmup;
 }
 
 async function loadRawText(chapter) {
@@ -591,12 +621,13 @@ async function loadChapterById(id, autoplay = false) {
   audio.currentTime = 0;
   currentRawText = await loadRawText(chapter);
   await loadChapterSync(chapter);
+  warmPlaybackFont(chapter);
   renderProgress();
   updateStream(true);
   renderIndex();
 
   if (autoplay) {
-    audio.play().catch(() => setPlayState());
+    await playCurrentChapter();
   }
 }
 
@@ -606,13 +637,27 @@ function nextChapter(autoplay = true) {
   loadChapterById(next.id, autoplay);
 }
 
+async function playCurrentChapter() {
+  if (!current) return;
+  if (pendingPlay) return;
+  pendingPlay = true;
+  try {
+    warmPlaybackFont(current);
+    await audio.play();
+  } catch {
+    setPlayState();
+  } finally {
+    pendingPlay = false;
+  }
+}
+
 function togglePlay() {
   if (!current) return;
   if (audio.paused) {
-    audio.play();
-  } else {
-    audio.pause();
+    playCurrentChapter();
+    return;
   }
+  audio.pause();
 }
 
 function seekByRatio(ratio) {
