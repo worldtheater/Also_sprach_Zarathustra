@@ -1,0 +1,514 @@
+@import url("./public/fonts/noto-serif-sc/noto-serif-sc.css");
+
+:root {
+  color-scheme: light dark;
+  --bg: oklch(97% 0.006 250);
+  --text: oklch(22% 0.012 250);
+  --muted: oklch(50% 0.012 250);
+  --faint: oklch(74% 0.009 250);
+  --history-opacity: 0.36;
+  --line: oklch(84% 0.008 250);
+  --accent: oklch(43% 0.045 26);
+  --ghost: oklch(30% 0.012 250 / 0.045);
+  --measure: min(72ch, calc(100vw - 40px));
+  font-family: ui-serif, "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "Noto Serif SC", serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: oklch(13% 0.01 250);
+  --text: oklch(86% 0.008 250);
+  --muted: oklch(63% 0.008 250);
+  --faint: oklch(37% 0.008 250);
+  --line: oklch(28% 0.008 250);
+  --accent: oklch(67% 0.055 38);
+  --ghost: oklch(92% 0.008 250 / 0.045);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 50% 110%, var(--ghost), transparent 42rem),
+    var(--bg);
+}
+
+body.is-pointer-idle,
+body.is-pointer-idle * {
+  cursor: none;
+}
+
+button {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.imprint {
+  position: fixed;
+  inset: -8vh -8vw;
+  z-index: -1;
+  display: grid;
+  place-items: center;
+  color: var(--ghost);
+  pointer-events: none;
+  user-select: none;
+  transform: rotate(-11deg);
+}
+
+.imprint span {
+  position: absolute;
+  width: 120vw;
+  font-size: clamp(3.8rem, 16vw, 18rem);
+  font-weight: 300;
+  line-height: 0.9;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.imprint span:nth-child(2) {
+  transform: translateY(28vh);
+  font-size: clamp(2.4rem, 10vw, 13rem);
+}
+
+.imprint span:nth-child(3) {
+  transform: translateY(-30vh);
+  font-size: clamp(5rem, 18vw, 22rem);
+}
+
+.work {
+  height: 100vh;
+  overflow: hidden;
+  padding: clamp(18px, 3vw, 40px);
+}
+
+.work-head {
+  position: fixed;
+  top: clamp(18px, 3vw, 34px);
+  right: clamp(18px, 3vw, 34px);
+  z-index: 20;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  opacity: 1;
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+
+body.is-fullscreen.is-controls-idle .work-head {
+  opacity: 0;
+}
+
+body.is-fullscreen.is-controls-idle .work-head:hover,
+body.is-fullscreen.is-controls-idle .work-head:focus-within {
+  opacity: 1;
+}
+
+.index-toggle,
+.fullscreen-toggle,
+.theme-toggle {
+  min-width: 28px;
+  min-height: 28px;
+  opacity: 0.8;
+  transition: color 180ms ease, opacity 180ms ease;
+}
+
+.index-toggle:hover,
+.fullscreen-toggle:hover,
+.theme-toggle:hover {
+  color: var(--text);
+  opacity: 1;
+}
+
+.listening {
+  display: grid;
+  width: min(1180px, calc(100vw - clamp(36px, 6vw, 80px)));
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: minmax(250px, 0.86fr) minmax(0, 1.14fr);
+  grid-template-rows: auto auto auto 1fr;
+  column-gap: clamp(42px, 8vw, 128px);
+  align-items: start;
+  margin: 0 auto;
+  padding-top: clamp(14vh, 16vw, 20vh);
+  padding-bottom: clamp(26px, 4vw, 48px);
+}
+
+.book-mark {
+  margin: 0 0 16px;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--faint);
+}
+
+h1 {
+  max-width: 15em;
+  margin: 0;
+  font-size: clamp(2rem, 5.4vw, 5.8rem);
+  font-weight: 300;
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.chapter-en {
+  max-width: 42ch;
+  margin: 18px 0 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: clamp(0.72rem, 1.4vw, 0.92rem);
+  line-height: 1.6;
+  color: var(--faint);
+}
+
+.player {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  gap: 18px;
+  align-items: center;
+  margin-top: clamp(44px, 8vw, 90px);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.play-toggle,
+.next-toggle {
+  color: var(--muted);
+  transition: color 180ms ease;
+}
+
+.play-toggle {
+  display: grid;
+  width: 22px;
+  height: 28px;
+  place-items: center;
+  line-height: 1;
+}
+
+.play-toggle:hover,
+.next-toggle:hover {
+  color: var(--text);
+}
+
+.time-rail {
+  position: relative;
+  height: 28px;
+  cursor: pointer;
+}
+
+.time-rail::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--line);
+  content: "";
+}
+
+.time-fill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+.time-input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+  appearance: none;
+}
+
+.time-input::-webkit-slider-thumb {
+  width: 1px;
+  height: 28px;
+  appearance: none;
+}
+
+.time-input::-moz-range-thumb {
+  width: 1px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+}
+
+.time-text {
+  display: flex;
+  min-width: 88px;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--faint);
+}
+
+.text-stream {
+  --stream-lift: clamp(42px, 7vh, 76px);
+  --stream-top-solid: clamp(56px, 8vh, 92px);
+  --stream-safe-top: clamp(58px, 8vh, 96px);
+  grid-row: 1 / 5;
+  grid-column: 2;
+  height: calc(100% + var(--stream-lift));
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin-top: calc(-1 * var(--stream-lift));
+  padding: var(--stream-safe-top) 0 28vh;
+  scrollbar-width: none;
+  font-size: clamp(1.12rem, 1.9vw, 1.48rem);
+  line-height: 2.04;
+  scroll-behavior: smooth;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    black var(--stream-top-solid),
+    black calc(100% - clamp(70px, 12vh, 140px)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    black var(--stream-top-solid),
+    black calc(100% - clamp(70px, 12vh, 140px)),
+    transparent 100%
+  );
+}
+
+.text-stream::-webkit-scrollbar {
+  display: none;
+}
+
+.stream-line {
+  margin: 0 0 1.05em;
+  color: var(--text);
+  opacity: var(--history-opacity, 0.36);
+  transition: opacity 220ms ease, color 220ms ease, transform 220ms ease;
+  scroll-margin-top: var(--stream-safe-top, 72px);
+  white-space: pre-wrap;
+}
+
+.stream-line.is-current,
+.stream-line.is-retained {
+  opacity: var(--line-opacity, 1);
+}
+
+.stream-fragment {
+  opacity: 1;
+}
+
+.empty-state {
+  color: var(--muted);
+}
+
+.cursor {
+  display: inline-block;
+  width: 1px;
+  height: 1.1em;
+  margin-left: 0.18em;
+  vertical-align: -0.15em;
+  background: var(--accent);
+  animation: blink 1.1s steps(2, end) infinite;
+}
+
+.waiting-cursor {
+  display: inline-block;
+  width: 1px;
+  height: 1.1em;
+  vertical-align: -0.15em;
+  background: var(--accent);
+  opacity: 0.8;
+  animation: blink 1.1s steps(2, end) infinite;
+}
+
+.chapter-index {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: auto;
+  padding: 17vh clamp(22px, 6vw, 92px) 12vh;
+  background: color-mix(in oklch, var(--bg) 94%, transparent);
+  backdrop-filter: blur(14px);
+  opacity: 0;
+  transition: opacity 340ms ease, backdrop-filter 340ms ease;
+}
+
+.chapter-index.is-open {
+  opacity: 1;
+}
+
+.index-inner {
+  width: min(760px, calc(100vw - 44px));
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 360ms ease, transform 360ms ease;
+}
+
+.chapter-index.is-open .index-inner {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.chapter-index ol {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.part-divider {
+  margin: 30px 0 2px;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  color: var(--faint);
+}
+
+.part-divider:first-child {
+  margin-top: 0;
+}
+
+.chapter-index button {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 48px 1fr auto;
+  gap: 18px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  color: var(--muted);
+}
+
+.chapter-index button:hover,
+.chapter-index button.is-active {
+  color: var(--text);
+}
+
+.chapter-number,
+.chapter-state {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 11px;
+  color: var(--faint);
+}
+
+.chapter-name {
+  display: block;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+}
+
+.chapter-labels {
+  display: grid;
+}
+
+@keyframes blink {
+  0%, 44% {
+    opacity: 1;
+  }
+  45%, 100% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .work {
+    padding: 18px;
+  }
+
+  .work-head {
+    top: 16px;
+    right: 16px;
+  }
+
+  .listening {
+    width: calc(100vw - 36px);
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto minmax(0, 1fr);
+    padding-top: 13vh;
+    padding-bottom: 0;
+  }
+
+  .player {
+    grid-template-columns: auto auto 1fr;
+    margin-top: 30px;
+  }
+
+  .time-text {
+    grid-column: 3;
+  }
+
+  .text-stream {
+    --stream-lift: 24px;
+    --stream-top-solid: 42px;
+    --stream-safe-top: 46px;
+    grid-row: 5;
+    grid-column: 1;
+    height: calc(100% + var(--stream-lift));
+    margin-top: calc(36px - var(--stream-lift));
+    padding-top: var(--stream-safe-top);
+    padding-bottom: 24vh;
+    font-size: clamp(1.08rem, 4.8vw, 1.32rem);
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      black var(--stream-top-solid),
+      black calc(100% - 82px),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      black var(--stream-top-solid),
+      black calc(100% - 82px),
+      transparent 100%
+    );
+  }
+
+  .chapter-index button {
+    grid-template-columns: 36px 1fr;
+  }
+
+  .chapter-state {
+    grid-column: 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

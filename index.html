@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="查拉图斯特拉如是说，AI 生成有声书网页作品。">
+    <title>查拉图斯特拉如是说</title>
+    <link rel="stylesheet" href="styles.css?v=chapter-sync-51">
+  </head>
+  <body>
+    <div class="imprint" aria-hidden="true">
+      <span>查拉图斯特拉如是说</span>
+      <span>Also sprach Zarathustra</span>
+      <span>尼采</span>
+    </div>
+
+    <main class="work" data-state="idle">
+      <header class="work-head">
+        <button class="index-toggle" type="button" aria-expanded="false" aria-controls="chapterIndex">目录</button>
+        <button class="fullscreen-toggle" type="button" aria-label="进入全屏" aria-pressed="false">全屏</button>
+        <button class="theme-toggle" type="button" aria-label="切换亮暗色">◐</button>
+      </header>
+
+      <section class="listening" aria-live="polite">
+        <p class="book-mark" id="bookMark">查拉图斯特拉如是说</p>
+        <h1 id="chapterTitle">正在载入</h1>
+        <p class="chapter-en" id="chapterEn"></p>
+
+        <div class="player">
+          <button class="play-toggle" type="button" aria-label="播放">▶</button>
+          <button class="next-toggle" type="button">下一篇</button>
+          <div class="time-rail" id="timeRail">
+            <span class="time-fill" id="timeFill"></span>
+            <input class="time-input" id="timeInput" type="range" min="0" max="1000" value="0" step="1" aria-label="播放进度">
+          </div>
+          <div class="time-text">
+            <span id="timeNow">00:00</span>
+            <span id="timeTotal">00:00</span>
+          </div>
+        </div>
+
+        <article class="text-stream" id="textStream"></article>
+      </section>
+
+      <aside class="chapter-index" id="chapterIndex" hidden>
+        <div class="index-inner">
+          <ol id="chapterList"></ol>
+        </div>
+      </aside>
+    </main>
+
+    <audio id="audio" preload="metadata"></audio>
+    <script src="app.js?v=chapter-sync-50" type="module"></script>
+  </body>
+</html>

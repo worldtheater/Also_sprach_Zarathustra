@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "verify:static": "node scripts/verify-static.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

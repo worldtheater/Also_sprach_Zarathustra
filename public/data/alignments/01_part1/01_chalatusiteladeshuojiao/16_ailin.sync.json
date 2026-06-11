@@ -1,0 +1,8319 @@
+{
+  "source": "elevenlabs-forced-alignment",
+  "createdAt": 1781033749,
+  "chapter": "01_part1/01_chalatusiteladeshuojiao/16_ailin.md",
+  "provider": "mixed",
+  "audioPath": "audio_postprocessed/mixed/01_part1/01_chalatusiteladeshuojiao/16_ailin_full.mp3",
+  "rawPath": "raw/01_part1/01_chalatusiteladeshuojiao/16_ailin.md",
+  "mapPath": "audio/mixed/01_part1/01_chalatusiteladeshuojiao/16_ailin.md.map.json",
+  "loss": 1.4837989543049812,
+  "hiddenTimeline": [
+    {
+      "text": "《",
+      "transcriptIndex": 0,
+      "startSec": 0.46,
+      "endSec": 0.46,
+      "mapLine": 1
+    },
+    {
+      "text": "查",
+      "transcriptIndex": 1,
+      "startSec": 0.56,
+      "endSec": 0.7,
+      "mapLine": 1
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 2,
+      "startSec": 0.7,
+      "endSec": 0.9,
+      "mapLine": 1
+    },
+    {
+      "text": "图",
+      "transcriptIndex": 3,
+      "startSec": 0.9,
+      "endSec": 1.02,
+      "mapLine": 1
+    },
+    {
+      "text": "斯",
+      "transcriptIndex": 4,
+      "startSec": 1.02,
+      "endSec": 1.2,
+      "mapLine": 1
+    },
+    {
+      "text": "特",
+      "transcriptIndex": 5,
+      "startSec": 1.2,
+      "endSec": 1.359,
+      "mapLine": 1
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 6,
+      "startSec": 1.36,
+      "endSec": 1.46,
+      "mapLine": 1
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 7,
+      "startSec": 1.46,
+      "endSec": 1.76,
+      "mapLine": 1
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 8,
+      "startSec": 1.76,
+      "endSec": 2,
+      "mapLine": 1
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 9,
+      "startSec": 2,
+      "endSec": 2.009,
+      "mapLine": 1
+    },
+    {
+      "text": "》",
+      "transcriptIndex": 10,
+      "startSec": 2.009,
+      "endSec": 2.009,
+      "mapLine": 1
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 11,
+      "startSec": 2.009,
+      "endSec": 2.9,
+      "mapLine": 2
+    },
+    {
+      "text": "尼",
+      "transcriptIndex": 12,
+      "startSec": 2.9,
+      "endSec": 3.179,
+      "mapLine": 2
+    },
+    {
+      "text": "采",
+      "transcriptIndex": 13,
+      "startSec": 3.18,
+      "endSec": 3.42,
+      "mapLine": 2
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 14,
+      "startSec": 3.42,
+      "endSec": 4.2,
+      "mapLine": 3
+    },
+    {
+      "text": "第",
+      "transcriptIndex": 15,
+      "startSec": 4.2,
+      "endSec": 4.32,
+      "mapLine": 3
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 16,
+      "startSec": 4.32,
+      "endSec": 4.62,
+      "mapLine": 3
+    },
+    {
+      "text": "部",
+      "transcriptIndex": 17,
+      "startSec": 4.62,
+      "endSec": 4.76,
+      "mapLine": 3
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 18,
+      "startSec": 4.76,
+      "endSec": 4.76,
+      "mapLine": 5
+    },
+    {
+      "text": "第",
+      "transcriptIndex": 19,
+      "startSec": 6.54,
+      "endSec": 6.74,
+      "mapLine": 5
+    },
+    {
+      "text": "二",
+      "transcriptIndex": 20,
+      "startSec": 6.74,
+      "endSec": 7.04,
+      "mapLine": 5
+    },
+    {
+      "text": "章",
+      "transcriptIndex": 21,
+      "startSec": 7.04,
+      "endSec": 7.1,
+      "mapLine": 5
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 22,
+      "startSec": 7.1,
+      "endSec": 7.92,
+      "mapLine": 5
+    },
+    {
+      "text": "查",
+      "transcriptIndex": 23,
+      "startSec": 7.92,
+      "endSec": 8.06,
+      "mapLine": 5
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 24,
+      "startSec": 8.06,
+      "endSec": 8.28,
+      "mapLine": 5
+    },
+    {
+      "text": "图",
+      "transcriptIndex": 25,
+      "startSec": 8.28,
+      "endSec": 8.42,
+      "mapLine": 5
+    },
+    {
+      "text": "斯",
+      "transcriptIndex": 26,
+      "startSec": 8.42,
+      "endSec": 8.62,
+      "mapLine": 5
+    },
+    {
+      "text": "特",
+      "transcriptIndex": 27,
+      "startSec": 8.62,
+      "endSec": 8.76,
+      "mapLine": 5
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 28,
+      "startSec": 8.76,
+      "endSec": 8.879,
+      "mapLine": 5
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 29,
+      "startSec": 8.88,
+      "endSec": 9.08,
+      "mapLine": 5
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 30,
+      "startSec": 9.08,
+      "endSec": 9.26,
+      "mapLine": 5
+    },
+    {
+      "text": "教",
+      "transcriptIndex": 31,
+      "startSec": 9.26,
+      "endSec": 9.32,
+      "mapLine": 5
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 32,
+      "startSec": 9.32,
+      "endSec": 10.26,
+      "mapLine": 7
+    },
+    {
+      "text": "第",
+      "transcriptIndex": 33,
+      "startSec": 11.06,
+      "endSec": 11.24,
+      "mapLine": 7
+    },
+    {
+      "text": "十",
+      "transcriptIndex": 34,
+      "startSec": 11.24,
+      "endSec": 11.46,
+      "mapLine": 7
+    },
+    {
+      "text": "六",
+      "transcriptIndex": 35,
+      "startSec": 11.46,
+      "endSec": 11.68,
+      "mapLine": 7
+    },
+    {
+      "text": "篇",
+      "transcriptIndex": 36,
+      "startSec": 11.68,
+      "endSec": 12.38,
+      "mapLine": 7
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 37,
+      "startSec": 12.38,
+      "endSec": 12.56,
+      "mapLine": 7
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 38,
+      "startSec": 12.56,
+      "endSec": 12.86,
+      "mapLine": 7
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 39,
+      "startSec": 12.86,
+      "endSec": 12.94,
+      "mapLine": 7
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 40,
+      "startSec": 12.94,
+      "endSec": 12.94,
+      "mapLine": 9
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 50,
+      "startSec": 16.5,
+      "endSec": 17.3,
+      "mapLine": 9
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 58,
+      "startSec": 18.54,
+      "endSec": 18.54,
+      "mapLine": 9
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 66,
+      "startSec": 20.88,
+      "endSec": 21.8,
+      "mapLine": 9
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 84,
+      "startSec": 25.16,
+      "endSec": 25.16,
+      "mapLine": 9
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 85,
+      "startSec": 25.16,
+      "endSec": 25.16,
+      "mapLine": 9
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 92,
+      "startSec": 27.44,
+      "endSec": 28.22,
+      "mapLine": 9
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 99,
+      "startSec": 29.24,
+      "endSec": 30.16,
+      "mapLine": 9
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 109,
+      "startSec": 31.88,
+      "endSec": 33.04,
+      "mapLine": 9
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 118,
+      "startSec": 34.48,
+      "endSec": 34.62,
+      "mapLine": 9
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 121,
+      "startSec": 35,
+      "endSec": 35.12,
+      "mapLine": 9
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 122,
+      "startSec": 35.12,
+      "endSec": 35.12,
+      "mapLine": 9
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 123,
+      "startSec": 35.12,
+      "endSec": 35.449,
+      "mapLine": 11
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 124,
+      "startSec": 35.449,
+      "endSec": 37.08,
+      "mapLine": 11
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 126,
+      "startSec": 37.22,
+      "endSec": 37.23,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 127,
+      "startSec": 37.23,
+      "endSec": 37.28,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 129,
+      "startSec": 37.46,
+      "endSec": 37.47,
+      "mapLine": 11
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 130,
+      "startSec": 37.47,
+      "endSec": 37.66,
+      "mapLine": 11
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 132,
+      "startSec": 37.76,
+      "endSec": 38.08,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 133,
+      "startSec": 38.08,
+      "endSec": 38.22,
+      "mapLine": 11
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 138,
+      "startSec": 38.94,
+      "endSec": 39.06,
+      "mapLine": 11
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 139,
+      "startSec": 39.06,
+      "endSec": 40.1,
+      "mapLine": 11
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 141,
+      "startSec": 40.18,
+      "endSec": 40.19,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 142,
+      "startSec": 40.19,
+      "endSec": 40.28,
+      "mapLine": 11
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 147,
+      "startSec": 41.16,
+      "endSec": 42.38,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 150,
+      "startSec": 42.58,
+      "endSec": 42.589,
+      "mapLine": 11
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 151,
+      "startSec": 42.589,
+      "endSec": 42.62,
+      "mapLine": 11
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 153,
+      "startSec": 42.76,
+      "endSec": 43,
+      "mapLine": 11
+    },
+    {
+      "text": " ",
+      "transcriptIndex": 154,
+      "startSec": 43,
+      "endSec": 43.02,
+      "mapLine": 11
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 156,
+      "startSec": 43.26,
+      "endSec": 43.76,
+      "mapLine": 11
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 162,
+      "startSec": 44.68,
+      "endSec": 45.839,
+      "mapLine": 11
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 175,
+      "startSec": 48.1,
+      "endSec": 48.1,
+      "mapLine": 11
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 176,
+      "startSec": 48.1,
+      "endSec": 48.1,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 178,
+      "startSec": 49.56,
+      "endSec": 50.56,
+      "mapLine": 12
+    },
+    {
+      "text": "？",
+      "transcriptIndex": 186,
+      "startSec": 51.72,
+      "endSec": 52.78,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 197,
+      "startSec": 54.64,
+      "endSec": 55.18,
+      "mapLine": 12
+    },
+    {
+      "text": "！",
+      "transcriptIndex": 209,
+      "startSec": 57.26,
+      "endSec": 57.38,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 210,
+      "startSec": 57.38,
+      "endSec": 57.38,
+      "mapLine": 12
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 227,
+      "startSec": 61.88,
+      "endSec": 62.94,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 237,
+      "startSec": 64.86,
+      "endSec": 65.36,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 246,
+      "startSec": 67.26,
+      "endSec": 67.26,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 247,
+      "startSec": 67.26,
+      "endSec": 67.26,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 252,
+      "startSec": 69.02,
+      "endSec": 70.08,
+      "mapLine": 12
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 266,
+      "startSec": 72.48,
+      "endSec": 73.4,
+      "mapLine": 12
+    },
+    {
+      "text": "？",
+      "transcriptIndex": 281,
+      "startSec": 75.78,
+      "endSec": 76.84,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 287,
+      "startSec": 77.8,
+      "endSec": 78.759,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 296,
+      "startSec": 80.04,
+      "endSec": 80.04,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 297,
+      "startSec": 80.04,
+      "endSec": 80.96,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 310,
+      "startSec": 83.1,
+      "endSec": 83.94,
+      "mapLine": 12
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 318,
+      "startSec": 85.06,
+      "endSec": 86.3,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 330,
+      "startSec": 88.4,
+      "endSec": 89.22,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 345,
+      "startSec": 92.06,
+      "endSec": 92.06,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 346,
+      "startSec": 92.06,
+      "endSec": 92.06,
+      "mapLine": 12
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 370,
+      "startSec": 97.79,
+      "endSec": 98.94,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 373,
+      "startSec": 99.18,
+      "endSec": 99.72,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 401,
+      "startSec": 105.5,
+      "endSec": 105.5,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 402,
+      "startSec": 105.5,
+      "endSec": 105.5,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 415,
+      "startSec": 108.58,
+      "endSec": 109.46,
+      "mapLine": 12
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 423,
+      "startSec": 110.64,
+      "endSec": 111.04,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 436,
+      "startSec": 113.8,
+      "endSec": 113.94,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 446,
+      "startSec": 115.46,
+      "endSec": 116.46,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 459,
+      "startSec": 118.48,
+      "endSec": 118.48,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 460,
+      "startSec": 118.48,
+      "endSec": 118.48,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 478,
+      "startSec": 122.78,
+      "endSec": 123.6,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 498,
+      "startSec": 127.36,
+      "endSec": 127.36,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 501,
+      "startSec": 128.88,
+      "endSec": 129.799,
+      "mapLine": 12
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 513,
+      "startSec": 132.02,
+      "endSec": 132.78,
+      "mapLine": 12
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 525,
+      "startSec": 135.64,
+      "endSec": 135.64,
+      "mapLine": 12
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 526,
+      "startSec": 135.64,
+      "endSec": 135.64,
+      "mapLine": 14
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 532,
+      "startSec": 138.74,
+      "endSec": 138.76,
+      "mapLine": 14
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 533,
+      "startSec": 138.76,
+      "endSec": 139.82,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 543,
+      "startSec": 141.7,
+      "endSec": 142.68,
+      "mapLine": 14
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 553,
+      "startSec": 144.16,
+      "endSec": 144.16,
+      "mapLine": 14
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 554,
+      "startSec": 144.22,
+      "endSec": 144.23,
+      "mapLine": 14
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 555,
+      "startSec": 144.23,
+      "endSec": 145.2,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 564,
+      "startSec": 146.8,
+      "endSec": 147.62,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 573,
+      "startSec": 148.98,
+      "endSec": 150.04,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 578,
+      "startSec": 150.76,
+      "endSec": 151.359,
+      "mapLine": 14
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 586,
+      "startSec": 152.96,
+      "endSec": 152.96,
+      "mapLine": 14
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 608,
+      "startSec": 158.36,
+      "endSec": 158.36,
+      "mapLine": 14
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 609,
+      "startSec": 158.36,
+      "endSec": 158.36,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 624,
+      "startSec": 161.94,
+      "endSec": 162.5,
+      "mapLine": 14
+    },
+    {
+      "text": "；",
+      "transcriptIndex": 632,
+      "startSec": 163.9,
+      "endSec": 165,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 644,
+      "startSec": 166.9,
+      "endSec": 167.48,
+      "mapLine": 14
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 658,
+      "startSec": 170.34,
+      "endSec": 170.34,
+      "mapLine": 14
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 659,
+      "startSec": 170.34,
+      "endSec": 170.34,
+      "mapLine": 14
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 670,
+      "startSec": 173.12,
+      "endSec": 174.12,
+      "mapLine": 14
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 682,
+      "startSec": 176.12,
+      "endSec": 176.82,
+      "mapLine": 14
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 698,
+      "startSec": 180.68,
+      "endSec": 180.68,
+      "mapLine": 14
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 699,
+      "startSec": 180.68,
+      "endSec": 180.68,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 710,
+      "startSec": 184.18,
+      "endSec": 185.14,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 717,
+      "startSec": 186.3,
+      "endSec": 186.3,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 731,
+      "startSec": 189.88,
+      "endSec": 190.92,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 739,
+      "startSec": 192.22,
+      "endSec": 192.22,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 740,
+      "startSec": 192.22,
+      "endSec": 192.22,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 756,
+      "startSec": 196.14,
+      "endSec": 196.14,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 759,
+      "startSec": 197.68,
+      "endSec": 198.34,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 769,
+      "startSec": 200.04,
+      "endSec": 200.859,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 779,
+      "startSec": 202.72,
+      "endSec": 202.72,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 780,
+      "startSec": 202.72,
+      "endSec": 202.72,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 787,
+      "startSec": 204.82,
+      "endSec": 205.459,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 804,
+      "startSec": 208.58,
+      "endSec": 209.62,
+      "mapLine": 16
+    },
+    {
+      "text": "—",
+      "transcriptIndex": 811,
+      "startSec": 210.84,
+      "endSec": 210.84,
+      "mapLine": 16
+    },
+    {
+      "text": "—",
+      "transcriptIndex": 812,
+      "startSec": 210.84,
+      "endSec": 210.84,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 820,
+      "startSec": 213.28,
+      "endSec": 213.68,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 834,
+      "startSec": 216.14,
+      "endSec": 216.14,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 835,
+      "startSec": 216.14,
+      "endSec": 216.14,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 845,
+      "startSec": 219.09,
+      "endSec": 219.82,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 852,
+      "startSec": 220.98,
+      "endSec": 222.02,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 861,
+      "startSec": 223.98,
+      "endSec": 224.9,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 870,
+      "startSec": 227.12,
+      "endSec": 227.12,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 871,
+      "startSec": 227.12,
+      "endSec": 227.12,
+      "mapLine": 16
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 886,
+      "startSec": 231.4,
+      "endSec": 231.62,
+      "mapLine": 16
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 888,
+      "startSec": 231.63,
+      "endSec": 231.76,
+      "mapLine": 16
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 889,
+      "startSec": 231.76,
+      "endSec": 232.679,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 899,
+      "startSec": 234.22,
+      "endSec": 234.7,
+      "mapLine": 16
+    },
+    {
+      "text": "“",
+      "transcriptIndex": 907,
+      "startSec": 236.58,
+      "endSec": 236.68,
+      "mapLine": 16
+    },
+    {
+      "text": "”",
+      "transcriptIndex": 909,
+      "startSec": 236.88,
+      "endSec": 237.04,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 913,
+      "startSec": 237.56,
+      "endSec": 237.56,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 914,
+      "startSec": 237.56,
+      "endSec": 237.56,
+      "mapLine": 16
+    },
+    {
+      "text": "，",
+      "transcriptIndex": 920,
+      "startSec": 239.54,
+      "endSec": 240.44,
+      "mapLine": 16
+    },
+    {
+      "text": "：",
+      "transcriptIndex": 929,
+      "startSec": 241.88,
+      "endSec": 242.94,
+      "mapLine": 16
+    },
+    {
+      "text": "-",
+      "transcriptIndex": 940,
+      "startSec": 245.86,
+      "endSec": 245.86,
+      "mapLine": 16
+    },
+    {
+      "text": "-",
+      "transcriptIndex": 941,
+      "startSec": 245.86,
+      "endSec": 245.86,
+      "mapLine": 16
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 945,
+      "startSec": 247.56,
+      "endSec": 247.56,
+      "mapLine": 16
+    },
+    {
+      "text": "\n",
+      "transcriptIndex": 946,
+      "startSec": 247.56,
+      "endSec": 247.56,
+      "mapLine": 18
+    },
+    {
+      "text": "。",
+      "transcriptIndex": 956,
+      "startSec": 252.08,
+      "endSec": 252.08,
+      "mapLine": 18
+    }
+  ],
+  "timeline": [
+    {
+      "text": "你",
+      "transcriptIndex": 41,
+      "startSec": 14.88,
+      "endSec": 14.94,
+      "mapLine": 9,
+      "rawIndex": 7,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 42,
+      "startSec": 14.94,
+      "endSec": 15.2,
+      "mapLine": 9,
+      "rawIndex": 8,
+      "rawText": "们"
+    },
+    {
+      "text": "聚",
+      "transcriptIndex": 43,
+      "startSec": 15.2,
+      "endSec": 15.4,
+      "mapLine": 9,
+      "rawIndex": 9,
+      "rawText": "聚"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 44,
+      "startSec": 15.4,
+      "endSec": 15.54,
+      "mapLine": 9,
+      "rawIndex": 10,
+      "rawText": "在"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 45,
+      "startSec": 15.54,
+      "endSec": 15.66,
+      "mapLine": 9,
+      "rawIndex": 11,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 46,
+      "startSec": 15.66,
+      "endSec": 15.8,
+      "mapLine": 9,
+      "rawIndex": 12,
+      "rawText": "人"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 47,
+      "startSec": 15.8,
+      "endSec": 16.059,
+      "mapLine": 9,
+      "rawIndex": 13,
+      "rawText": "的"
+    },
+    {
+      "text": "周",
+      "transcriptIndex": 48,
+      "startSec": 16.059,
+      "endSec": 16.379,
+      "mapLine": 9,
+      "rawIndex": 14,
+      "rawText": "周"
+    },
+    {
+      "text": "围",
+      "transcriptIndex": 49,
+      "startSec": 16.379,
+      "endSec": 16.5,
+      "mapLine": 9,
+      "rawIndex": 15,
+      "rawText": "围"
+    },
+    {
+      "text": "还",
+      "transcriptIndex": 51,
+      "startSec": 17.3,
+      "endSec": 17.56,
+      "mapLine": 9,
+      "rawIndex": 17,
+      "rawText": "还"
+    },
+    {
+      "text": "赋",
+      "transcriptIndex": 52,
+      "startSec": 17.56,
+      "endSec": 17.66,
+      "mapLine": 9,
+      "rawIndex": 18,
+      "rawText": "赋"
+    },
+    {
+      "text": "予",
+      "transcriptIndex": 53,
+      "startSec": 17.66,
+      "endSec": 17.8,
+      "mapLine": 9,
+      "rawIndex": 19,
+      "rawText": "予"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 54,
+      "startSec": 17.8,
+      "endSec": 17.92,
+      "mapLine": 9,
+      "rawIndex": 20,
+      "rawText": "一"
+    },
+    {
+      "text": "个",
+      "transcriptIndex": 55,
+      "startSec": 17.92,
+      "endSec": 18.1,
+      "mapLine": 9,
+      "rawIndex": 21,
+      "rawText": "个"
+    },
+    {
+      "text": "美",
+      "transcriptIndex": 56,
+      "startSec": 18.1,
+      "endSec": 18.28,
+      "mapLine": 9,
+      "rawIndex": 22,
+      "rawText": "美"
+    },
+    {
+      "text": "名",
+      "transcriptIndex": 57,
+      "startSec": 18.28,
+      "endSec": 18.54,
+      "mapLine": 9,
+      "rawIndex": 23,
+      "rawText": "名"
+    },
+    {
+      "text": "可",
+      "transcriptIndex": 59,
+      "startSec": 19.66,
+      "endSec": 19.8,
+      "mapLine": 9,
+      "rawIndex": 25,
+      "rawText": "可"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 60,
+      "startSec": 19.8,
+      "endSec": 20.02,
+      "mapLine": 9,
+      "rawIndex": 26,
+      "rawText": "是"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 61,
+      "startSec": 20.02,
+      "endSec": 20.099,
+      "mapLine": 9,
+      "rawIndex": 27,
+      "rawText": "我"
+    },
+    {
+      "text": "告",
+      "transcriptIndex": 62,
+      "startSec": 20.1,
+      "endSec": 20.3,
+      "mapLine": 9,
+      "rawIndex": 28,
+      "rawText": "告"
+    },
+    {
+      "text": "诉",
+      "transcriptIndex": 63,
+      "startSec": 20.3,
+      "endSec": 20.44,
+      "mapLine": 9,
+      "rawIndex": 29,
+      "rawText": "诉"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 64,
+      "startSec": 20.46,
+      "endSec": 20.6,
+      "mapLine": 9,
+      "rawIndex": 30,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 65,
+      "startSec": 20.6,
+      "endSec": 20.88,
+      "mapLine": 9,
+      "rawIndex": 31,
+      "rawText": "们"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 67,
+      "startSec": 21.8,
+      "endSec": 22,
+      "mapLine": 9,
+      "rawIndex": 33,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 68,
+      "startSec": 22,
+      "endSec": 22.18,
+      "mapLine": 9,
+      "rawIndex": 34,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 69,
+      "startSec": 22.18,
+      "endSec": 22.34,
+      "mapLine": 9,
+      "rawIndex": 35,
+      "rawText": "对"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 70,
+      "startSec": 22.34,
+      "endSec": 22.38,
+      "mapLine": 9,
+      "rawIndex": 36,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 71,
+      "startSec": 22.38,
+      "endSec": 22.68,
+      "mapLine": 9,
+      "rawIndex": 37,
+      "rawText": "人"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 72,
+      "startSec": 22.68,
+      "endSec": 22.96,
+      "mapLine": 9,
+      "rawIndex": 38,
+      "rawText": "的"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 73,
+      "startSec": 22.96,
+      "endSec": 23.54,
+      "mapLine": 9,
+      "rawIndex": 39,
+      "rawText": "爱"
+    },
+    {
+      "text": "乃",
+      "transcriptIndex": 74,
+      "startSec": 23.54,
+      "endSec": 23.7,
+      "mapLine": 9,
+      "rawIndex": 40,
+      "rawText": "乃"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 75,
+      "startSec": 23.7,
+      "endSec": 23.72,
+      "mapLine": 9,
+      "rawIndex": 41,
+      "rawText": "是"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 76,
+      "startSec": 23.72,
+      "endSec": 23.86,
+      "mapLine": 9,
+      "rawIndex": 42,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 77,
+      "startSec": 23.86,
+      "endSec": 24.06,
+      "mapLine": 9,
+      "rawIndex": 43,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 78,
+      "startSec": 24.06,
+      "endSec": 24.32,
+      "mapLine": 9,
+      "rawIndex": 44,
+      "rawText": "对"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 79,
+      "startSec": 24.32,
+      "endSec": 24.46,
+      "mapLine": 9,
+      "rawIndex": 45,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 80,
+      "startSec": 24.46,
+      "endSec": 24.7,
+      "mapLine": 9,
+      "rawIndex": 46,
+      "rawText": "己"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 81,
+      "startSec": 24.7,
+      "endSec": 24.88,
+      "mapLine": 9,
+      "rawIndex": 47,
+      "rawText": "的"
+    },
+    {
+      "text": "薄",
+      "transcriptIndex": 82,
+      "startSec": 24.88,
+      "endSec": 25.119,
+      "mapLine": 9,
+      "rawIndex": 48,
+      "rawText": "薄"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 83,
+      "startSec": 25.12,
+      "endSec": 25.16,
+      "mapLine": 9,
+      "rawIndex": 49,
+      "rawText": "爱"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 86,
+      "startSec": 26.28,
+      "endSec": 26.52,
+      "mapLine": 9,
+      "rawIndex": 53,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 87,
+      "startSec": 26.52,
+      "endSec": 26.64,
+      "mapLine": 9,
+      "rawIndex": 54,
+      "rawText": "们"
+    },
+    {
+      "text": "避",
+      "transcriptIndex": 88,
+      "startSec": 26.64,
+      "endSec": 26.9,
+      "mapLine": 9,
+      "rawIndex": 55,
+      "rawText": "避"
+    },
+    {
+      "text": "开",
+      "transcriptIndex": 89,
+      "startSec": 26.9,
+      "endSec": 27.06,
+      "mapLine": 9,
+      "rawIndex": 56,
+      "rawText": "开"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 90,
+      "startSec": 27.06,
+      "endSec": 27.42,
+      "mapLine": 9,
+      "rawIndex": 57,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 91,
+      "startSec": 27.42,
+      "endSec": 27.44,
+      "mapLine": 9,
+      "rawIndex": 58,
+      "rawText": "己"
+    },
+    {
+      "text": "逃",
+      "transcriptIndex": 93,
+      "startSec": 28.22,
+      "endSec": 28.419,
+      "mapLine": 9,
+      "rawIndex": 60,
+      "rawText": "逃"
+    },
+    {
+      "text": "往",
+      "transcriptIndex": 94,
+      "startSec": 28.42,
+      "endSec": 28.66,
+      "mapLine": 9,
+      "rawIndex": 61,
+      "rawText": "往"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 95,
+      "startSec": 28.66,
+      "endSec": 28.82,
+      "mapLine": 9,
+      "rawIndex": 62,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 96,
+      "startSec": 28.82,
+      "endSec": 29.04,
+      "mapLine": 9,
+      "rawIndex": 63,
+      "rawText": "人"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 97,
+      "startSec": 29.04,
+      "endSec": 29.22,
+      "mapLine": 9,
+      "rawIndex": 64,
+      "rawText": "那"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 98,
+      "startSec": 29.22,
+      "endSec": 29.24,
+      "mapLine": 9,
+      "rawIndex": 65,
+      "rawText": "里"
+    },
+    {
+      "text": "想",
+      "transcriptIndex": 100,
+      "startSec": 30.16,
+      "endSec": 30.24,
+      "mapLine": 9,
+      "rawIndex": 67,
+      "rawText": "想"
+    },
+    {
+      "text": "以",
+      "transcriptIndex": 101,
+      "startSec": 30.24,
+      "endSec": 30.46,
+      "mapLine": 9,
+      "rawIndex": 68,
+      "rawText": "以"
+    },
+    {
+      "text": "此",
+      "transcriptIndex": 102,
+      "startSec": 30.46,
+      "endSec": 30.62,
+      "mapLine": 9,
+      "rawIndex": 69,
+      "rawText": "此"
+    },
+    {
+      "text": "树",
+      "transcriptIndex": 103,
+      "startSec": 30.7,
+      "endSec": 30.88,
+      "mapLine": 9,
+      "rawIndex": 70,
+      "rawText": "树"
+    },
+    {
+      "text": "立",
+      "transcriptIndex": 104,
+      "startSec": 30.88,
+      "endSec": 31,
+      "mapLine": 9,
+      "rawIndex": 71,
+      "rawText": "立"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 105,
+      "startSec": 31,
+      "endSec": 31.26,
+      "mapLine": 9,
+      "rawIndex": 72,
+      "rawText": "一"
+    },
+    {
+      "text": "种",
+      "transcriptIndex": 106,
+      "startSec": 31.26,
+      "endSec": 31.48,
+      "mapLine": 9,
+      "rawIndex": 73,
+      "rawText": "种"
+    },
+    {
+      "text": "美",
+      "transcriptIndex": 107,
+      "startSec": 31.48,
+      "endSec": 31.78,
+      "mapLine": 9,
+      "rawIndex": 74,
+      "rawText": "美"
+    },
+    {
+      "text": "德",
+      "transcriptIndex": 108,
+      "startSec": 31.78,
+      "endSec": 31.88,
+      "mapLine": 9,
+      "rawIndex": 75,
+      "rawText": "德"
+    },
+    {
+      "text": "可",
+      "transcriptIndex": 110,
+      "startSec": 33.04,
+      "endSec": 33.14,
+      "mapLine": 9,
+      "rawIndex": 77,
+      "rawText": "可"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 111,
+      "startSec": 33.14,
+      "endSec": 33.36,
+      "mapLine": 9,
+      "rawIndex": 78,
+      "rawText": "是"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 112,
+      "startSec": 33.36,
+      "endSec": 33.72,
+      "mapLine": 9,
+      "rawIndex": 79,
+      "rawText": "我"
+    },
+    {
+      "text": "看",
+      "transcriptIndex": 113,
+      "startSec": 33.72,
+      "endSec": 33.8,
+      "mapLine": 9,
+      "rawIndex": 80,
+      "rawText": "看"
+    },
+    {
+      "text": "穿",
+      "transcriptIndex": 114,
+      "startSec": 33.8,
+      "endSec": 34.12,
+      "mapLine": 9,
+      "rawIndex": 81,
+      "rawText": "穿"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 115,
+      "startSec": 34.12,
+      "endSec": 34.24,
+      "mapLine": 9,
+      "rawIndex": 82,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 116,
+      "startSec": 34.24,
+      "endSec": 34.34,
+      "mapLine": 9,
+      "rawIndex": 83,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 117,
+      "startSec": 34.34,
+      "endSec": 34.48,
+      "mapLine": 9,
+      "rawIndex": 84,
+      "rawText": "的"
+    },
+    {
+      "text": "无",
+      "transcriptIndex": 119,
+      "startSec": 34.62,
+      "endSec": 34.919,
+      "mapLine": 9,
+      "rawIndex": 86,
+      "rawText": "无"
+    },
+    {
+      "text": "私",
+      "transcriptIndex": 120,
+      "startSec": 34.92,
+      "endSec": 35,
+      "mapLine": 9,
+      "rawIndex": 87,
+      "rawText": "私"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 125,
+      "startSec": 37.08,
+      "endSec": 37.22,
+      "mapLine": 11,
+      "rawIndex": 93,
+      "rawText": "你"
+    },
+    {
+      "text": "比",
+      "transcriptIndex": 128,
+      "startSec": 37.28,
+      "endSec": 37.46,
+      "mapLine": 11,
+      "rawIndex": 95,
+      "rawText": "比"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 131,
+      "startSec": 37.66,
+      "endSec": 37.76,
+      "mapLine": 11,
+      "rawIndex": 97,
+      "rawText": "我"
+    },
+    {
+      "text": "更",
+      "transcriptIndex": 134,
+      "startSec": 38.22,
+      "endSec": 38.42,
+      "mapLine": 11,
+      "rawIndex": 99,
+      "rawText": "更"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 135,
+      "startSec": 38.42,
+      "endSec": 38.68,
+      "mapLine": 11,
+      "rawIndex": 100,
+      "rawText": "为"
+    },
+    {
+      "text": "古",
+      "transcriptIndex": 136,
+      "startSec": 38.68,
+      "endSec": 38.88,
+      "mapLine": 11,
+      "rawIndex": 101,
+      "rawText": "古"
+    },
+    {
+      "text": "老",
+      "transcriptIndex": 137,
+      "startSec": 38.88,
+      "endSec": 38.94,
+      "mapLine": 11,
+      "rawIndex": 102,
+      "rawText": "老"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 140,
+      "startSec": 40.1,
+      "endSec": 40.18,
+      "mapLine": 11,
+      "rawIndex": 105,
+      "rawText": "你"
+    },
+    {
+      "text": "被",
+      "transcriptIndex": 143,
+      "startSec": 40.28,
+      "endSec": 40.5,
+      "mapLine": 11,
+      "rawIndex": 107,
+      "rawText": "被"
+    },
+    {
+      "text": "神",
+      "transcriptIndex": 144,
+      "startSec": 40.5,
+      "endSec": 40.82,
+      "mapLine": 11,
+      "rawIndex": 108,
+      "rawText": "神"
+    },
+    {
+      "text": "圣",
+      "transcriptIndex": 145,
+      "startSec": 40.92,
+      "endSec": 40.98,
+      "mapLine": 11,
+      "rawIndex": 109,
+      "rawText": "圣"
+    },
+    {
+      "text": "化",
+      "transcriptIndex": 146,
+      "startSec": 40.98,
+      "endSec": 41.16,
+      "mapLine": 11,
+      "rawIndex": 110,
+      "rawText": "化"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 148,
+      "startSec": 42.38,
+      "endSec": 42.5,
+      "mapLine": 11,
+      "rawIndex": 112,
+      "rawText": "说"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 149,
+      "startSec": 42.5,
+      "endSec": 42.58,
+      "mapLine": 11,
+      "rawIndex": 113,
+      "rawText": "到"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 152,
+      "startSec": 42.62,
+      "endSec": 42.76,
+      "mapLine": 11,
+      "rawIndex": 115,
+      "rawText": "我"
+    },
+    {
+      "text": "时",
+      "transcriptIndex": 155,
+      "startSec": 43.02,
+      "endSec": 43.26,
+      "mapLine": 11,
+      "rawIndex": 117,
+      "rawText": "时"
+    },
+    {
+      "text": "还",
+      "transcriptIndex": 157,
+      "startSec": 43.76,
+      "endSec": 43.98,
+      "mapLine": 11,
+      "rawIndex": 119,
+      "rawText": "还"
+    },
+    {
+      "text": "没",
+      "transcriptIndex": 158,
+      "startSec": 43.98,
+      "endSec": 44.06,
+      "mapLine": 11,
+      "rawIndex": 120,
+      "rawText": "没"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 159,
+      "startSec": 44.06,
+      "endSec": 44.32,
+      "mapLine": 11,
+      "rawIndex": 121,
+      "rawText": "有"
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 160,
+      "startSec": 44.32,
+      "endSec": 44.62,
+      "mapLine": 11,
+      "rawIndex": 122,
+      "rawText": "如"
+    },
+    {
+      "text": "此",
+      "transcriptIndex": 161,
+      "startSec": 44.62,
+      "endSec": 44.68,
+      "mapLine": 11,
+      "rawIndex": 123,
+      "rawText": "此"
+    },
+    {
+      "text": "所",
+      "transcriptIndex": 163,
+      "startSec": 45.84,
+      "endSec": 45.98,
+      "mapLine": 11,
+      "rawIndex": 125,
+      "rawText": "所"
+    },
+    {
+      "text": "以",
+      "transcriptIndex": 164,
+      "startSec": 45.98,
+      "endSec": 46.14,
+      "mapLine": 11,
+      "rawIndex": 126,
+      "rawText": "以"
+    },
+    {
+      "text": "世",
+      "transcriptIndex": 165,
+      "startSec": 46.14,
+      "endSec": 46.52,
+      "mapLine": 11,
+      "rawIndex": 127,
+      "rawText": "世"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 166,
+      "startSec": 46.52,
+      "endSec": 46.74,
+      "mapLine": 11,
+      "rawIndex": 128,
+      "rawText": "人"
+    },
+    {
+      "text": "都",
+      "transcriptIndex": 167,
+      "startSec": 46.74,
+      "endSec": 46.88,
+      "mapLine": 11,
+      "rawIndex": 129,
+      "rawText": "都"
+    },
+    {
+      "text": "聚",
+      "transcriptIndex": 168,
+      "startSec": 46.88,
+      "endSec": 47.1,
+      "mapLine": 11,
+      "rawIndex": 130,
+      "rawText": "聚"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 169,
+      "startSec": 47.1,
+      "endSec": 47.28,
+      "mapLine": 11,
+      "rawIndex": 131,
+      "rawText": "到"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 170,
+      "startSec": 47.28,
+      "endSec": 47.46,
+      "mapLine": 11,
+      "rawIndex": 132,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 171,
+      "startSec": 47.46,
+      "endSec": 47.6,
+      "mapLine": 11,
+      "rawIndex": 133,
+      "rawText": "人"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 172,
+      "startSec": 47.6,
+      "endSec": 47.76,
+      "mapLine": 11,
+      "rawIndex": 134,
+      "rawText": "的"
+    },
+    {
+      "text": "周",
+      "transcriptIndex": 173,
+      "startSec": 47.76,
+      "endSec": 48.059,
+      "mapLine": 11,
+      "rawIndex": 135,
+      "rawText": "周"
+    },
+    {
+      "text": "围",
+      "transcriptIndex": 174,
+      "startSec": 48.06,
+      "endSec": 48.1,
+      "mapLine": 11,
+      "rawIndex": 136,
+      "rawText": "围"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 177,
+      "startSec": 49.28,
+      "endSec": 49.56,
+      "mapLine": 12,
+      "rawIndex": 140,
+      "rawText": "我"
+    },
+    {
+      "text": "劝",
+      "transcriptIndex": 179,
+      "startSec": 50.56,
+      "endSec": 50.7,
+      "mapLine": 12,
+      "rawIndex": 141,
+      "rawText": "劝"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 180,
+      "startSec": 50.76,
+      "endSec": 50.92,
+      "mapLine": 12,
+      "rawIndex": 142,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 181,
+      "startSec": 50.92,
+      "endSec": 51.06,
+      "mapLine": 12,
+      "rawIndex": 143,
+      "rawText": "们"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 182,
+      "startSec": 51.06,
+      "endSec": 51.28,
+      "mapLine": 12,
+      "rawIndex": 144,
+      "rawText": "爱"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 183,
+      "startSec": 51.28,
+      "endSec": 51.34,
+      "mapLine": 12,
+      "rawIndex": 145,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 184,
+      "startSec": 51.34,
+      "endSec": 51.66,
+      "mapLine": 12,
+      "rawIndex": 146,
+      "rawText": "人"
+    },
+    {
+      "text": "吗",
+      "transcriptIndex": 185,
+      "startSec": 51.66,
+      "endSec": 51.72,
+      "mapLine": 12,
+      "rawIndex": 147,
+      "rawText": "吗"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 187,
+      "startSec": 52.78,
+      "endSec": 52.9,
+      "mapLine": 12,
+      "rawIndex": 149,
+      "rawText": "我"
+    },
+    {
+      "text": "宁",
+      "transcriptIndex": 188,
+      "startSec": 52.9,
+      "endSec": 53.04,
+      "mapLine": 12,
+      "rawIndex": 150,
+      "rawText": "宁"
+    },
+    {
+      "text": "愿",
+      "transcriptIndex": 189,
+      "startSec": 53.04,
+      "endSec": 53.4,
+      "mapLine": 12,
+      "rawIndex": 151,
+      "rawText": "愿"
+    },
+    {
+      "text": "劝",
+      "transcriptIndex": 190,
+      "startSec": 53.4,
+      "endSec": 53.44,
+      "mapLine": 12,
+      "rawIndex": 152,
+      "rawText": "劝"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 191,
+      "startSec": 53.44,
+      "endSec": 53.66,
+      "mapLine": 12,
+      "rawIndex": 153,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 192,
+      "startSec": 53.66,
+      "endSec": 53.72,
+      "mapLine": 12,
+      "rawIndex": 154,
+      "rawText": "们"
+    },
+    {
+      "text": "逃",
+      "transcriptIndex": 193,
+      "startSec": 53.72,
+      "endSec": 54.1,
+      "mapLine": 12,
+      "rawIndex": 155,
+      "rawText": "逃"
+    },
+    {
+      "text": "避",
+      "transcriptIndex": 194,
+      "startSec": 54.1,
+      "endSec": 54.36,
+      "mapLine": 12,
+      "rawIndex": 156,
+      "rawText": "避"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 195,
+      "startSec": 54.36,
+      "endSec": 54.62,
+      "mapLine": 12,
+      "rawIndex": 157,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 196,
+      "startSec": 54.62,
+      "endSec": 54.64,
+      "mapLine": 12,
+      "rawIndex": 158,
+      "rawText": "人"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 198,
+      "startSec": 55.18,
+      "endSec": 55.42,
+      "mapLine": 12,
+      "rawIndex": 160,
+      "rawText": "而"
+    },
+    {
+      "text": "去",
+      "transcriptIndex": 199,
+      "startSec": 55.42,
+      "endSec": 55.58,
+      "mapLine": 12,
+      "rawIndex": 161,
+      "rawText": "去"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 200,
+      "startSec": 55.58,
+      "endSec": 55.879,
+      "mapLine": 12,
+      "rawIndex": 162,
+      "rawText": "爱"
+    },
+    {
+      "text": "最",
+      "transcriptIndex": 201,
+      "startSec": 55.88,
+      "endSec": 56.14,
+      "mapLine": 12,
+      "rawIndex": 163,
+      "rawText": "最"
+    },
+    {
+      "text": "遥",
+      "transcriptIndex": 202,
+      "startSec": 56.14,
+      "endSec": 56.26,
+      "mapLine": 12,
+      "rawIndex": 164,
+      "rawText": "遥"
+    },
+    {
+      "text": "远",
+      "transcriptIndex": 203,
+      "startSec": 56.26,
+      "endSec": 56.46,
+      "mapLine": 12,
+      "rawIndex": 165,
+      "rawText": "远"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 204,
+      "startSec": 56.46,
+      "endSec": 56.66,
+      "mapLine": 12,
+      "rawIndex": 166,
+      "rawText": "的"
+    },
+    {
+      "text": "未",
+      "transcriptIndex": 205,
+      "startSec": 56.66,
+      "endSec": 56.88,
+      "mapLine": 12,
+      "rawIndex": 167,
+      "rawText": "未"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 206,
+      "startSec": 56.88,
+      "endSec": 57.06,
+      "mapLine": 12,
+      "rawIndex": 168,
+      "rawText": "来"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 207,
+      "startSec": 57.06,
+      "endSec": 57.2,
+      "mapLine": 12,
+      "rawIndex": 169,
+      "rawText": "的"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 208,
+      "startSec": 57.2,
+      "endSec": 57.26,
+      "mapLine": 12,
+      "rawIndex": 170,
+      "rawText": "人"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 211,
+      "startSec": 58.48,
+      "endSec": 58.66,
+      "mapLine": 12,
+      "rawIndex": 174,
+      "rawText": "爱"
+    },
+    {
+      "text": "最",
+      "transcriptIndex": 212,
+      "startSec": 58.66,
+      "endSec": 58.82,
+      "mapLine": 12,
+      "rawIndex": 175,
+      "rawText": "最"
+    },
+    {
+      "text": "遥",
+      "transcriptIndex": 213,
+      "startSec": 58.82,
+      "endSec": 58.92,
+      "mapLine": 12,
+      "rawIndex": 176,
+      "rawText": "遥"
+    },
+    {
+      "text": "远",
+      "transcriptIndex": 214,
+      "startSec": 58.92,
+      "endSec": 59.1,
+      "mapLine": 12,
+      "rawIndex": 177,
+      "rawText": "远"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 215,
+      "startSec": 59.1,
+      "endSec": 59.24,
+      "mapLine": 12,
+      "rawIndex": 178,
+      "rawText": "的"
+    },
+    {
+      "text": "未",
+      "transcriptIndex": 216,
+      "startSec": 59.24,
+      "endSec": 59.42,
+      "mapLine": 12,
+      "rawIndex": 179,
+      "rawText": "未"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 217,
+      "startSec": 59.42,
+      "endSec": 59.6,
+      "mapLine": 12,
+      "rawIndex": 180,
+      "rawText": "来"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 218,
+      "startSec": 59.6,
+      "endSec": 59.82,
+      "mapLine": 12,
+      "rawIndex": 181,
+      "rawText": "的"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 219,
+      "startSec": 59.82,
+      "endSec": 60.48,
+      "mapLine": 12,
+      "rawIndex": 182,
+      "rawText": "人"
+    },
+    {
+      "text": "比",
+      "transcriptIndex": 220,
+      "startSec": 60.48,
+      "endSec": 60.66,
+      "mapLine": 12,
+      "rawIndex": 183,
+      "rawText": "比"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 221,
+      "startSec": 60.66,
+      "endSec": 60.82,
+      "mapLine": 12,
+      "rawIndex": 184,
+      "rawText": "爱"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 222,
+      "startSec": 60.88,
+      "endSec": 60.94,
+      "mapLine": 12,
+      "rawIndex": 185,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 223,
+      "startSec": 60.94,
+      "endSec": 61.14,
+      "mapLine": 12,
+      "rawIndex": 186,
+      "rawText": "人"
+    },
+    {
+      "text": "更",
+      "transcriptIndex": 224,
+      "startSec": 61.14,
+      "endSec": 61.56,
+      "mapLine": 12,
+      "rawIndex": 187,
+      "rawText": "更"
+    },
+    {
+      "text": "崇",
+      "transcriptIndex": 225,
+      "startSec": 61.56,
+      "endSec": 61.84,
+      "mapLine": 12,
+      "rawIndex": 188,
+      "rawText": "崇"
+    },
+    {
+      "text": "高",
+      "transcriptIndex": 226,
+      "startSec": 61.84,
+      "endSec": 61.88,
+      "mapLine": 12,
+      "rawIndex": 189,
+      "rawText": "高"
+    },
+    {
+      "text": "比",
+      "transcriptIndex": 228,
+      "startSec": 62.94,
+      "endSec": 63.22,
+      "mapLine": 12,
+      "rawIndex": 191,
+      "rawText": "比"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 229,
+      "startSec": 63.22,
+      "endSec": 63.4,
+      "mapLine": 12,
+      "rawIndex": 192,
+      "rawText": "爱"
+    },
+    {
+      "text": "世",
+      "transcriptIndex": 230,
+      "startSec": 63.4,
+      "endSec": 63.78,
+      "mapLine": 12,
+      "rawIndex": 193,
+      "rawText": "世"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 231,
+      "startSec": 63.78,
+      "endSec": 63.9,
+      "mapLine": 12,
+      "rawIndex": 194,
+      "rawText": "人"
+    },
+    {
+      "text": "还",
+      "transcriptIndex": 232,
+      "startSec": 63.9,
+      "endSec": 64.16,
+      "mapLine": 12,
+      "rawIndex": 195,
+      "rawText": "还"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 233,
+      "startSec": 64.16,
+      "endSec": 64.379,
+      "mapLine": 12,
+      "rawIndex": 196,
+      "rawText": "要"
+    },
+    {
+      "text": "崇",
+      "transcriptIndex": 234,
+      "startSec": 64.379,
+      "endSec": 64.64,
+      "mapLine": 12,
+      "rawIndex": 197,
+      "rawText": "崇"
+    },
+    {
+      "text": "高",
+      "transcriptIndex": 235,
+      "startSec": 64.64,
+      "endSec": 64.78,
+      "mapLine": 12,
+      "rawIndex": 198,
+      "rawText": "高"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 236,
+      "startSec": 64.78,
+      "endSec": 64.86,
+      "mapLine": 12,
+      "rawIndex": 199,
+      "rawText": "的"
+    },
+    {
+      "text": "乃",
+      "transcriptIndex": 238,
+      "startSec": 65.36,
+      "endSec": 65.64,
+      "mapLine": 12,
+      "rawIndex": 201,
+      "rawText": "乃"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 239,
+      "startSec": 65.64,
+      "endSec": 65.8,
+      "mapLine": 12,
+      "rawIndex": 202,
+      "rawText": "是"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 240,
+      "startSec": 65.8,
+      "endSec": 66.04,
+      "mapLine": 12,
+      "rawIndex": 203,
+      "rawText": "爱"
+    },
+    {
+      "text": "事",
+      "transcriptIndex": 241,
+      "startSec": 66.04,
+      "endSec": 66.46,
+      "mapLine": 12,
+      "rawIndex": 204,
+      "rawText": "事"
+    },
+    {
+      "text": "业",
+      "transcriptIndex": 242,
+      "startSec": 66.46,
+      "endSec": 66.74,
+      "mapLine": 12,
+      "rawIndex": 205,
+      "rawText": "业"
+    },
+    {
+      "text": "和",
+      "transcriptIndex": 243,
+      "startSec": 66.74,
+      "endSec": 66.96,
+      "mapLine": 12,
+      "rawIndex": 206,
+      "rawText": "和"
+    },
+    {
+      "text": "幻",
+      "transcriptIndex": 244,
+      "startSec": 66.96,
+      "endSec": 67.2,
+      "mapLine": 12,
+      "rawIndex": 207,
+      "rawText": "幻"
+    },
+    {
+      "text": "影",
+      "transcriptIndex": 245,
+      "startSec": 67.2,
+      "endSec": 67.26,
+      "mapLine": 12,
+      "rawIndex": 208,
+      "rawText": "影"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 248,
+      "startSec": 68.3,
+      "endSec": 68.48,
+      "mapLine": 12,
+      "rawIndex": 212,
+      "rawText": "我"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 249,
+      "startSec": 68.48,
+      "endSec": 68.56,
+      "mapLine": 12,
+      "rawIndex": 213,
+      "rawText": "的"
+    },
+    {
+      "text": "弟",
+      "transcriptIndex": 250,
+      "startSec": 68.56,
+      "endSec": 68.92,
+      "mapLine": 12,
+      "rawIndex": 214,
+      "rawText": "弟"
+    },
+    {
+      "text": "兄",
+      "transcriptIndex": 251,
+      "startSec": 68.92,
+      "endSec": 69.02,
+      "mapLine": 12,
+      "rawIndex": 215,
+      "rawText": "兄"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 253,
+      "startSec": 70.08,
+      "endSec": 70.16,
+      "mapLine": 12,
+      "rawIndex": 217,
+      "rawText": "在"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 254,
+      "startSec": 70.16,
+      "endSec": 70.36,
+      "mapLine": 12,
+      "rawIndex": 218,
+      "rawText": "你"
+    },
+    {
+      "text": "前",
+      "transcriptIndex": 255,
+      "startSec": 70.36,
+      "endSec": 70.58,
+      "mapLine": 12,
+      "rawIndex": 219,
+      "rawText": "前"
+    },
+    {
+      "text": "面",
+      "transcriptIndex": 256,
+      "startSec": 70.58,
+      "endSec": 70.78,
+      "mapLine": 12,
+      "rawIndex": 220,
+      "rawText": "面"
+    },
+    {
+      "text": "奔",
+      "transcriptIndex": 257,
+      "startSec": 70.78,
+      "endSec": 71.02,
+      "mapLine": 12,
+      "rawIndex": 221,
+      "rawText": "奔"
+    },
+    {
+      "text": "跑",
+      "transcriptIndex": 258,
+      "startSec": 71.04,
+      "endSec": 71.18,
+      "mapLine": 12,
+      "rawIndex": 222,
+      "rawText": "跑"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 259,
+      "startSec": 71.18,
+      "endSec": 71.36,
+      "mapLine": 12,
+      "rawIndex": 223,
+      "rawText": "的"
+    },
+    {
+      "text": "幻",
+      "transcriptIndex": 260,
+      "startSec": 71.36,
+      "endSec": 71.6,
+      "mapLine": 12,
+      "rawIndex": 224,
+      "rawText": "幻"
+    },
+    {
+      "text": "影",
+      "transcriptIndex": 261,
+      "startSec": 71.6,
+      "endSec": 71.78,
+      "mapLine": 12,
+      "rawIndex": 225,
+      "rawText": "影"
+    },
+    {
+      "text": "比",
+      "transcriptIndex": 262,
+      "startSec": 71.78,
+      "endSec": 71.8,
+      "mapLine": 12,
+      "rawIndex": 226,
+      "rawText": "比"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 263,
+      "startSec": 71.8,
+      "endSec": 72.179,
+      "mapLine": 12,
+      "rawIndex": 227,
+      "rawText": "你"
+    },
+    {
+      "text": "更",
+      "transcriptIndex": 264,
+      "startSec": 72.18,
+      "endSec": 72.46,
+      "mapLine": 12,
+      "rawIndex": 228,
+      "rawText": "更"
+    },
+    {
+      "text": "美",
+      "transcriptIndex": 265,
+      "startSec": 72.46,
+      "endSec": 72.48,
+      "mapLine": 12,
+      "rawIndex": 229,
+      "rawText": "美"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 267,
+      "startSec": 73.4,
+      "endSec": 73.54,
+      "mapLine": 12,
+      "rawIndex": 231,
+      "rawText": "为"
+    },
+    {
+      "text": "什",
+      "transcriptIndex": 268,
+      "startSec": 73.54,
+      "endSec": 73.72,
+      "mapLine": 12,
+      "rawIndex": 232,
+      "rawText": "什"
+    },
+    {
+      "text": "么",
+      "transcriptIndex": 269,
+      "startSec": 73.72,
+      "endSec": 73.73,
+      "mapLine": 12,
+      "rawIndex": 233,
+      "rawText": "么"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 270,
+      "startSec": 73.73,
+      "endSec": 73.9,
+      "mapLine": 12,
+      "rawIndex": 234,
+      "rawText": "你"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 271,
+      "startSec": 73.9,
+      "endSec": 74.16,
+      "mapLine": 12,
+      "rawIndex": 235,
+      "rawText": "不"
+    },
+    {
+      "text": "把",
+      "transcriptIndex": 272,
+      "startSec": 74.16,
+      "endSec": 74.259,
+      "mapLine": 12,
+      "rawIndex": 236,
+      "rawText": "把"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 273,
+      "startSec": 74.26,
+      "endSec": 74.44,
+      "mapLine": 12,
+      "rawIndex": 237,
+      "rawText": "你"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 274,
+      "startSec": 74.44,
+      "endSec": 74.64,
+      "mapLine": 12,
+      "rawIndex": 238,
+      "rawText": "的"
+    },
+    {
+      "text": "肉",
+      "transcriptIndex": 275,
+      "startSec": 74.64,
+      "endSec": 74.84,
+      "mapLine": 12,
+      "rawIndex": 239,
+      "rawText": "肉"
+    },
+    {
+      "text": "和",
+      "transcriptIndex": 276,
+      "startSec": 74.84,
+      "endSec": 75.12,
+      "mapLine": 12,
+      "rawIndex": 240,
+      "rawText": "和"
+    },
+    {
+      "text": "骨",
+      "transcriptIndex": 277,
+      "startSec": 75.12,
+      "endSec": 75.22,
+      "mapLine": 12,
+      "rawIndex": 241,
+      "rawText": "骨"
+    },
+    {
+      "text": "给",
+      "transcriptIndex": 278,
+      "startSec": 75.22,
+      "endSec": 75.44,
+      "mapLine": 12,
+      "rawIndex": 242,
+      "rawText": "给"
+    },
+    {
+      "text": "它",
+      "transcriptIndex": 279,
+      "startSec": 75.44,
+      "endSec": 75.66,
+      "mapLine": 12,
+      "rawIndex": 243,
+      "rawText": "它"
+    },
+    {
+      "text": "呢",
+      "transcriptIndex": 280,
+      "startSec": 75.66,
+      "endSec": 75.78,
+      "mapLine": 12,
+      "rawIndex": 244,
+      "rawText": "呢"
+    },
+    {
+      "text": "可",
+      "transcriptIndex": 282,
+      "startSec": 76.84,
+      "endSec": 77.06,
+      "mapLine": 12,
+      "rawIndex": 246,
+      "rawText": "可"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 283,
+      "startSec": 77.06,
+      "endSec": 77.07,
+      "mapLine": 12,
+      "rawIndex": 247,
+      "rawText": "是"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 284,
+      "startSec": 77.07,
+      "endSec": 77.42,
+      "mapLine": 12,
+      "rawIndex": 248,
+      "rawText": "你"
+    },
+    {
+      "text": "害",
+      "transcriptIndex": 285,
+      "startSec": 77.42,
+      "endSec": 77.68,
+      "mapLine": 12,
+      "rawIndex": 249,
+      "rawText": "害"
+    },
+    {
+      "text": "怕",
+      "transcriptIndex": 286,
+      "startSec": 77.68,
+      "endSec": 77.8,
+      "mapLine": 12,
+      "rawIndex": 250,
+      "rawText": "怕"
+    },
+    {
+      "text": "逃",
+      "transcriptIndex": 288,
+      "startSec": 78.76,
+      "endSec": 78.96,
+      "mapLine": 12,
+      "rawIndex": 252,
+      "rawText": "逃"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 289,
+      "startSec": 78.96,
+      "endSec": 79.08,
+      "mapLine": 12,
+      "rawIndex": 253,
+      "rawText": "到"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 290,
+      "startSec": 79.08,
+      "endSec": 79.24,
+      "mapLine": 12,
+      "rawIndex": 254,
+      "rawText": "你"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 291,
+      "startSec": 79.24,
+      "endSec": 79.399,
+      "mapLine": 12,
+      "rawIndex": 255,
+      "rawText": "的"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 292,
+      "startSec": 79.4,
+      "endSec": 79.66,
+      "mapLine": 12,
+      "rawIndex": 256,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 293,
+      "startSec": 79.66,
+      "endSec": 79.84,
+      "mapLine": 12,
+      "rawIndex": 257,
+      "rawText": "人"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 294,
+      "startSec": 79.84,
+      "endSec": 80.02,
+      "mapLine": 12,
+      "rawIndex": 258,
+      "rawText": "那"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 295,
+      "startSec": 80.02,
+      "endSec": 80.04,
+      "mapLine": 12,
+      "rawIndex": 259,
+      "rawText": "里"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 298,
+      "startSec": 81.08,
+      "endSec": 81.18,
+      "mapLine": 12,
+      "rawIndex": 263,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 299,
+      "startSec": 81.18,
+      "endSec": 81.42,
+      "mapLine": 12,
+      "rawIndex": 264,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 300,
+      "startSec": 81.42,
+      "endSec": 81.48,
+      "mapLine": 12,
+      "rawIndex": 265,
+      "rawText": "对"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 301,
+      "startSec": 81.48,
+      "endSec": 81.58,
+      "mapLine": 12,
+      "rawIndex": 266,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 302,
+      "startSec": 81.58,
+      "endSec": 81.84,
+      "mapLine": 12,
+      "rawIndex": 267,
+      "rawText": "们"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 303,
+      "startSec": 81.84,
+      "endSec": 81.96,
+      "mapLine": 12,
+      "rawIndex": 268,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 304,
+      "startSec": 81.96,
+      "endSec": 82.12,
+      "mapLine": 12,
+      "rawIndex": 269,
+      "rawText": "己"
+    },
+    {
+      "text": "感",
+      "transcriptIndex": 305,
+      "startSec": 82.12,
+      "endSec": 82.36,
+      "mapLine": 12,
+      "rawIndex": 270,
+      "rawText": "感"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 306,
+      "startSec": 82.36,
+      "endSec": 82.48,
+      "mapLine": 12,
+      "rawIndex": 271,
+      "rawText": "到"
+    },
+    {
+      "text": "受",
+      "transcriptIndex": 307,
+      "startSec": 82.48,
+      "endSec": 82.68,
+      "mapLine": 12,
+      "rawIndex": 272,
+      "rawText": "受"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 308,
+      "startSec": 82.68,
+      "endSec": 83,
+      "mapLine": 12,
+      "rawIndex": 273,
+      "rawText": "不"
+    },
+    {
+      "text": "了",
+      "transcriptIndex": 309,
+      "startSec": 83,
+      "endSec": 83.1,
+      "mapLine": 12,
+      "rawIndex": 274,
+      "rawText": "了"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 311,
+      "startSec": 83.94,
+      "endSec": 84.08,
+      "mapLine": 12,
+      "rawIndex": 276,
+      "rawText": "对"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 312,
+      "startSec": 84.08,
+      "endSec": 84.26,
+      "mapLine": 12,
+      "rawIndex": 277,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 313,
+      "startSec": 84.26,
+      "endSec": 84.38,
+      "mapLine": 12,
+      "rawIndex": 278,
+      "rawText": "己"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 314,
+      "startSec": 84.38,
+      "endSec": 84.6,
+      "mapLine": 12,
+      "rawIndex": 279,
+      "rawText": "爱"
+    },
+    {
+      "text": "得",
+      "transcriptIndex": 315,
+      "startSec": 84.6,
+      "endSec": 84.7,
+      "mapLine": 12,
+      "rawIndex": 280,
+      "rawText": "得"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 316,
+      "startSec": 84.7,
+      "endSec": 85,
+      "mapLine": 12,
+      "rawIndex": 281,
+      "rawText": "不"
+    },
+    {
+      "text": "够",
+      "transcriptIndex": 317,
+      "startSec": 85,
+      "endSec": 85.06,
+      "mapLine": 12,
+      "rawIndex": 282,
+      "rawText": "够"
+    },
+    {
+      "text": "现",
+      "transcriptIndex": 319,
+      "startSec": 86.3,
+      "endSec": 86.619,
+      "mapLine": 12,
+      "rawIndex": 284,
+      "rawText": "现"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 320,
+      "startSec": 86.62,
+      "endSec": 86.7,
+      "mapLine": 12,
+      "rawIndex": 285,
+      "rawText": "在"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 321,
+      "startSec": 86.7,
+      "endSec": 86.88,
+      "mapLine": 12,
+      "rawIndex": 286,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 322,
+      "startSec": 86.88,
+      "endSec": 87.06,
+      "mapLine": 12,
+      "rawIndex": 287,
+      "rawText": "们"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 323,
+      "startSec": 87.06,
+      "endSec": 87.1,
+      "mapLine": 12,
+      "rawIndex": 288,
+      "rawText": "要"
+    },
+    {
+      "text": "诱",
+      "transcriptIndex": 324,
+      "startSec": 87.1,
+      "endSec": 87.44,
+      "mapLine": 12,
+      "rawIndex": 289,
+      "rawText": "诱"
+    },
+    {
+      "text": "惑",
+      "transcriptIndex": 325,
+      "startSec": 87.44,
+      "endSec": 87.6,
+      "mapLine": 12,
+      "rawIndex": 290,
+      "rawText": "惑"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 326,
+      "startSec": 87.6,
+      "endSec": 87.86,
+      "mapLine": 12,
+      "rawIndex": 291,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 327,
+      "startSec": 87.86,
+      "endSec": 88.1,
+      "mapLine": 12,
+      "rawIndex": 292,
+      "rawText": "人"
+    },
+    {
+      "text": "去",
+      "transcriptIndex": 328,
+      "startSec": 88.1,
+      "endSec": 88.34,
+      "mapLine": 12,
+      "rawIndex": 293,
+      "rawText": "去"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 329,
+      "startSec": 88.34,
+      "endSec": 88.4,
+      "mapLine": 12,
+      "rawIndex": 294,
+      "rawText": "爱"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 331,
+      "startSec": 89.22,
+      "endSec": 89.36,
+      "mapLine": 12,
+      "rawIndex": 296,
+      "rawText": "而"
+    },
+    {
+      "text": "以",
+      "transcriptIndex": 332,
+      "startSec": 89.36,
+      "endSec": 89.64,
+      "mapLine": 12,
+      "rawIndex": 297,
+      "rawText": "以"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 333,
+      "startSec": 89.64,
+      "endSec": 89.78,
+      "mapLine": 12,
+      "rawIndex": 298,
+      "rawText": "他"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 334,
+      "startSec": 89.78,
+      "endSec": 89.92,
+      "mapLine": 12,
+      "rawIndex": 299,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 335,
+      "startSec": 89.92,
+      "endSec": 90.12,
+      "mapLine": 12,
+      "rawIndex": 300,
+      "rawText": "的"
+    },
+    {
+      "text": "迷",
+      "transcriptIndex": 336,
+      "startSec": 90.12,
+      "endSec": 90.36,
+      "mapLine": 12,
+      "rawIndex": 301,
+      "rawText": "迷"
+    },
+    {
+      "text": "误",
+      "transcriptIndex": 337,
+      "startSec": 90.36,
+      "endSec": 90.82,
+      "mapLine": 12,
+      "rawIndex": 302,
+      "rawText": "误"
+    },
+    {
+      "text": "替",
+      "transcriptIndex": 338,
+      "startSec": 90.82,
+      "endSec": 90.88,
+      "mapLine": 12,
+      "rawIndex": 303,
+      "rawText": "替"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 339,
+      "startSec": 90.88,
+      "endSec": 91.1,
+      "mapLine": 12,
+      "rawIndex": 304,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 340,
+      "startSec": 91.16,
+      "endSec": 91.2,
+      "mapLine": 12,
+      "rawIndex": 305,
+      "rawText": "们"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 341,
+      "startSec": 91.2,
+      "endSec": 91.54,
+      "mapLine": 12,
+      "rawIndex": 306,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 342,
+      "startSec": 91.54,
+      "endSec": 91.78,
+      "mapLine": 12,
+      "rawIndex": 307,
+      "rawText": "己"
+    },
+    {
+      "text": "装",
+      "transcriptIndex": 343,
+      "startSec": 91.78,
+      "endSec": 92.04,
+      "mapLine": 12,
+      "rawIndex": 308,
+      "rawText": "装"
+    },
+    {
+      "text": "金",
+      "transcriptIndex": 344,
+      "startSec": 92.04,
+      "endSec": 92.06,
+      "mapLine": 12,
+      "rawIndex": 309,
+      "rawText": "金"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 347,
+      "startSec": 93.16,
+      "endSec": 93.34,
+      "mapLine": 12,
+      "rawIndex": 313,
+      "rawText": "我"
+    },
+    {
+      "text": "愿",
+      "transcriptIndex": 348,
+      "startSec": 93.34,
+      "endSec": 93.44,
+      "mapLine": 12,
+      "rawIndex": 314,
+      "rawText": "愿"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 349,
+      "startSec": 93.44,
+      "endSec": 93.84,
+      "mapLine": 12,
+      "rawIndex": 315,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 350,
+      "startSec": 93.84,
+      "endSec": 94.1,
+      "mapLine": 12,
+      "rawIndex": 316,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 351,
+      "startSec": 94.1,
+      "endSec": 94.16,
+      "mapLine": 12,
+      "rawIndex": 317,
+      "rawText": "对"
+    },
+    {
+      "text": "各",
+      "transcriptIndex": 352,
+      "startSec": 94.16,
+      "endSec": 94.46,
+      "mapLine": 12,
+      "rawIndex": 318,
+      "rawText": "各"
+    },
+    {
+      "text": "种",
+      "transcriptIndex": 353,
+      "startSec": 94.46,
+      "endSec": 94.56,
+      "mapLine": 12,
+      "rawIndex": 319,
+      "rawText": "种"
+    },
+    {
+      "text": "各",
+      "transcriptIndex": 354,
+      "startSec": 94.56,
+      "endSec": 94.72,
+      "mapLine": 12,
+      "rawIndex": 320,
+      "rawText": "各"
+    },
+    {
+      "text": "样",
+      "transcriptIndex": 355,
+      "startSec": 94.72,
+      "endSec": 94.86,
+      "mapLine": 12,
+      "rawIndex": 321,
+      "rawText": "样"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 356,
+      "startSec": 94.86,
+      "endSec": 95.02,
+      "mapLine": 12,
+      "rawIndex": 322,
+      "rawText": "的"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 357,
+      "startSec": 95.02,
+      "endSec": 95.16,
+      "mapLine": 12,
+      "rawIndex": 323,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 358,
+      "startSec": 95.16,
+      "endSec": 95.899,
+      "mapLine": 12,
+      "rawIndex": 324,
+      "rawText": "人"
+    },
+    {
+      "text": "和",
+      "transcriptIndex": 359,
+      "startSec": 95.9,
+      "endSec": 96.1,
+      "mapLine": 12,
+      "rawIndex": 325,
+      "rawText": "和"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 360,
+      "startSec": 96.1,
+      "endSec": 96.28,
+      "mapLine": 12,
+      "rawIndex": 326,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 361,
+      "startSec": 96.28,
+      "endSec": 96.4,
+      "mapLine": 12,
+      "rawIndex": 327,
+      "rawText": "人"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 362,
+      "startSec": 96.4,
+      "endSec": 96.54,
+      "mapLine": 12,
+      "rawIndex": 328,
+      "rawText": "的"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 363,
+      "startSec": 96.54,
+      "endSec": 96.7,
+      "mapLine": 12,
+      "rawIndex": 329,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 364,
+      "startSec": 96.7,
+      "endSec": 97.02,
+      "mapLine": 12,
+      "rawIndex": 330,
+      "rawText": "人"
+    },
+    {
+      "text": "感",
+      "transcriptIndex": 365,
+      "startSec": 97.02,
+      "endSec": 97.14,
+      "mapLine": 12,
+      "rawIndex": 331,
+      "rawText": "感"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 366,
+      "startSec": 97.14,
+      "endSec": 97.26,
+      "mapLine": 12,
+      "rawIndex": 332,
+      "rawText": "到"
+    },
+    {
+      "text": "受",
+      "transcriptIndex": 367,
+      "startSec": 97.26,
+      "endSec": 97.48,
+      "mapLine": 12,
+      "rawIndex": 333,
+      "rawText": "受"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 368,
+      "startSec": 97.48,
+      "endSec": 97.78,
+      "mapLine": 12,
+      "rawIndex": 334,
+      "rawText": "不"
+    },
+    {
+      "text": "了",
+      "transcriptIndex": 369,
+      "startSec": 97.78,
+      "endSec": 97.79,
+      "mapLine": 12,
+      "rawIndex": 335,
+      "rawText": "了"
+    },
+    {
+      "text": "这",
+      "transcriptIndex": 371,
+      "startSec": 98.94,
+      "endSec": 99.08,
+      "mapLine": 12,
+      "rawIndex": 337,
+      "rawText": "这"
+    },
+    {
+      "text": "样",
+      "transcriptIndex": 372,
+      "startSec": 99.08,
+      "endSec": 99.18,
+      "mapLine": 12,
+      "rawIndex": 338,
+      "rawText": "样"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 374,
+      "startSec": 99.72,
+      "endSec": 99.8,
+      "mapLine": 12,
+      "rawIndex": 340,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 375,
+      "startSec": 99.8,
+      "endSec": 99.98,
+      "mapLine": 12,
+      "rawIndex": 341,
+      "rawText": "们"
+    },
+    {
+      "text": "就",
+      "transcriptIndex": 376,
+      "startSec": 99.98,
+      "endSec": 100.1,
+      "mapLine": 12,
+      "rawIndex": 342,
+      "rawText": "就"
+    },
+    {
+      "text": "必",
+      "transcriptIndex": 377,
+      "startSec": 100.1,
+      "endSec": 100.4,
+      "mapLine": 12,
+      "rawIndex": 343,
+      "rawText": "必"
+    },
+    {
+      "text": "须",
+      "transcriptIndex": 378,
+      "startSec": 100.4,
+      "endSec": 100.64,
+      "mapLine": 12,
+      "rawIndex": 344,
+      "rawText": "须"
+    },
+    {
+      "text": "从",
+      "transcriptIndex": 379,
+      "startSec": 100.64,
+      "endSec": 100.72,
+      "mapLine": 12,
+      "rawIndex": 345,
+      "rawText": "从"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 380,
+      "startSec": 100.72,
+      "endSec": 100.86,
+      "mapLine": 12,
+      "rawIndex": 346,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 381,
+      "startSec": 100.86,
+      "endSec": 101.06,
+      "mapLine": 12,
+      "rawIndex": 347,
+      "rawText": "己"
+    },
+    {
+      "text": "内",
+      "transcriptIndex": 382,
+      "startSec": 101.08,
+      "endSec": 101.22,
+      "mapLine": 12,
+      "rawIndex": 348,
+      "rawText": "内"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 383,
+      "startSec": 101.22,
+      "endSec": 101.56,
+      "mapLine": 12,
+      "rawIndex": 349,
+      "rawText": "心"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 384,
+      "startSec": 101.56,
+      "endSec": 102.1,
+      "mapLine": 12,
+      "rawIndex": 350,
+      "rawText": "里"
+    },
+    {
+      "text": "创",
+      "transcriptIndex": 385,
+      "startSec": 102.1,
+      "endSec": 102.3,
+      "mapLine": 12,
+      "rawIndex": 351,
+      "rawText": "创"
+    },
+    {
+      "text": "造",
+      "transcriptIndex": 386,
+      "startSec": 102.3,
+      "endSec": 102.38,
+      "mapLine": 12,
+      "rawIndex": 352,
+      "rawText": "造"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 387,
+      "startSec": 102.38,
+      "endSec": 102.48,
+      "mapLine": 12,
+      "rawIndex": 353,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 388,
+      "startSec": 102.48,
+      "endSec": 102.7,
+      "mapLine": 12,
+      "rawIndex": 354,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 389,
+      "startSec": 102.7,
+      "endSec": 102.82,
+      "mapLine": 12,
+      "rawIndex": 355,
+      "rawText": "的"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 390,
+      "startSec": 102.82,
+      "endSec": 103.24,
+      "mapLine": 12,
+      "rawIndex": 356,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 391,
+      "startSec": 103.24,
+      "endSec": 103.7,
+      "mapLine": 12,
+      "rawIndex": 357,
+      "rawText": "友"
+    },
+    {
+      "text": "和",
+      "transcriptIndex": 392,
+      "startSec": 103.7,
+      "endSec": 103.82,
+      "mapLine": 12,
+      "rawIndex": 358,
+      "rawText": "和"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 393,
+      "startSec": 103.82,
+      "endSec": 104.22,
+      "mapLine": 12,
+      "rawIndex": 359,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 394,
+      "startSec": 104.22,
+      "endSec": 104.34,
+      "mapLine": 12,
+      "rawIndex": 360,
+      "rawText": "友"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 395,
+      "startSec": 104.34,
+      "endSec": 104.64,
+      "mapLine": 12,
+      "rawIndex": 361,
+      "rawText": "的"
+    },
+    {
+      "text": "激",
+      "transcriptIndex": 396,
+      "startSec": 104.64,
+      "endSec": 104.8,
+      "mapLine": 12,
+      "rawIndex": 362,
+      "rawText": "激"
+    },
+    {
+      "text": "动",
+      "transcriptIndex": 397,
+      "startSec": 104.8,
+      "endSec": 104.92,
+      "mapLine": 12,
+      "rawIndex": 363,
+      "rawText": "动"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 398,
+      "startSec": 104.92,
+      "endSec": 105.18,
+      "mapLine": 12,
+      "rawIndex": 364,
+      "rawText": "的"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 399,
+      "startSec": 105.18,
+      "endSec": 105.46,
+      "mapLine": 12,
+      "rawIndex": 365,
+      "rawText": "心"
+    },
+    {
+      "text": "情",
+      "transcriptIndex": 400,
+      "startSec": 105.46,
+      "endSec": 105.5,
+      "mapLine": 12,
+      "rawIndex": 366,
+      "rawText": "情"
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 403,
+      "startSec": 106.58,
+      "endSec": 106.62,
+      "mapLine": 12,
+      "rawIndex": 370,
+      "rawText": "如"
+    },
+    {
+      "text": "果",
+      "transcriptIndex": 404,
+      "startSec": 106.62,
+      "endSec": 106.76,
+      "mapLine": 12,
+      "rawIndex": 371,
+      "rawText": "果"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 405,
+      "startSec": 106.76,
+      "endSec": 106.94,
+      "mapLine": 12,
+      "rawIndex": 372,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 406,
+      "startSec": 106.94,
+      "endSec": 107.14,
+      "mapLine": 12,
+      "rawIndex": 373,
+      "rawText": "们"
+    },
+    {
+      "text": "想",
+      "transcriptIndex": 407,
+      "startSec": 107.14,
+      "endSec": 107.16,
+      "mapLine": 12,
+      "rawIndex": 374,
+      "rawText": "想"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 408,
+      "startSec": 107.16,
+      "endSec": 107.52,
+      "mapLine": 12,
+      "rawIndex": 375,
+      "rawText": "要"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 409,
+      "startSec": 107.52,
+      "endSec": 107.64,
+      "mapLine": 12,
+      "rawIndex": 376,
+      "rawText": "说"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 410,
+      "startSec": 107.64,
+      "endSec": 107.84,
+      "mapLine": 12,
+      "rawIndex": 377,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 411,
+      "startSec": 107.84,
+      "endSec": 107.94,
+      "mapLine": 12,
+      "rawIndex": 378,
+      "rawText": "己"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 412,
+      "startSec": 107.94,
+      "endSec": 108.179,
+      "mapLine": 12,
+      "rawIndex": 379,
+      "rawText": "的"
+    },
+    {
+      "text": "好",
+      "transcriptIndex": 413,
+      "startSec": 108.18,
+      "endSec": 108.48,
+      "mapLine": 12,
+      "rawIndex": 380,
+      "rawText": "好"
+    },
+    {
+      "text": "话",
+      "transcriptIndex": 414,
+      "startSec": 108.48,
+      "endSec": 108.58,
+      "mapLine": 12,
+      "rawIndex": 381,
+      "rawText": "话"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 416,
+      "startSec": 109.46,
+      "endSec": 109.56,
+      "mapLine": 12,
+      "rawIndex": 383,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 417,
+      "startSec": 109.56,
+      "endSec": 109.72,
+      "mapLine": 12,
+      "rawIndex": 384,
+      "rawText": "们"
+    },
+    {
+      "text": "就",
+      "transcriptIndex": 418,
+      "startSec": 109.72,
+      "endSec": 109.92,
+      "mapLine": 12,
+      "rawIndex": 385,
+      "rawText": "就"
+    },
+    {
+      "text": "请",
+      "transcriptIndex": 419,
+      "startSec": 109.92,
+      "endSec": 110.16,
+      "mapLine": 12,
+      "rawIndex": 386,
+      "rawText": "请"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 420,
+      "startSec": 110.16,
+      "endSec": 110.38,
+      "mapLine": 12,
+      "rawIndex": 387,
+      "rawText": "来"
+    },
+    {
+      "text": "证",
+      "transcriptIndex": 421,
+      "startSec": 110.38,
+      "endSec": 110.56,
+      "mapLine": 12,
+      "rawIndex": 388,
+      "rawText": "证"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 422,
+      "startSec": 110.56,
+      "endSec": 110.64,
+      "mapLine": 12,
+      "rawIndex": 389,
+      "rawText": "人"
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 424,
+      "startSec": 111.54,
+      "endSec": 111.72,
+      "mapLine": 12,
+      "rawIndex": 391,
+      "rawText": "如"
+    },
+    {
+      "text": "果",
+      "transcriptIndex": 425,
+      "startSec": 111.72,
+      "endSec": 111.82,
+      "mapLine": 12,
+      "rawIndex": 392,
+      "rawText": "果"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 426,
+      "startSec": 111.82,
+      "endSec": 111.86,
+      "mapLine": 12,
+      "rawIndex": 393,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 427,
+      "startSec": 111.86,
+      "endSec": 112.14,
+      "mapLine": 12,
+      "rawIndex": 394,
+      "rawText": "们"
+    },
+    {
+      "text": "成",
+      "transcriptIndex": 428,
+      "startSec": 112.14,
+      "endSec": 112.36,
+      "mapLine": 12,
+      "rawIndex": 395,
+      "rawText": "成"
+    },
+    {
+      "text": "功",
+      "transcriptIndex": 429,
+      "startSec": 112.36,
+      "endSec": 112.5,
+      "mapLine": 12,
+      "rawIndex": 396,
+      "rawText": "功"
+    },
+    {
+      "text": "地",
+      "transcriptIndex": 430,
+      "startSec": 112.5,
+      "endSec": 112.74,
+      "mapLine": 12,
+      "rawIndex": 397,
+      "rawText": "地"
+    },
+    {
+      "text": "诱",
+      "transcriptIndex": 431,
+      "startSec": 112.74,
+      "endSec": 112.96,
+      "mapLine": 12,
+      "rawIndex": 398,
+      "rawText": "诱"
+    },
+    {
+      "text": "惑",
+      "transcriptIndex": 432,
+      "startSec": 112.96,
+      "endSec": 113.04,
+      "mapLine": 12,
+      "rawIndex": 399,
+      "rawText": "惑"
+    },
+    {
+      "text": "了",
+      "transcriptIndex": 433,
+      "startSec": 113.04,
+      "endSec": 113.24,
+      "mapLine": 12,
+      "rawIndex": 400,
+      "rawText": "了"
+    },
+    {
+      "text": "证",
+      "transcriptIndex": 434,
+      "startSec": 113.24,
+      "endSec": 113.32,
+      "mapLine": 12,
+      "rawIndex": 401,
+      "rawText": "证"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 435,
+      "startSec": 113.32,
+      "endSec": 113.8,
+      "mapLine": 12,
+      "rawIndex": 402,
+      "rawText": "人"
+    },
+    {
+      "text": "让",
+      "transcriptIndex": 437,
+      "startSec": 113.94,
+      "endSec": 114.06,
+      "mapLine": 12,
+      "rawIndex": 404,
+      "rawText": "让"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 438,
+      "startSec": 114.06,
+      "endSec": 114.2,
+      "mapLine": 12,
+      "rawIndex": 405,
+      "rawText": "他"
+    },
+    {
+      "text": "以",
+      "transcriptIndex": 439,
+      "startSec": 114.2,
+      "endSec": 114.38,
+      "mapLine": 12,
+      "rawIndex": 406,
+      "rawText": "以"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 440,
+      "startSec": 114.38,
+      "endSec": 114.479,
+      "mapLine": 12,
+      "rawIndex": 407,
+      "rawText": "为"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 441,
+      "startSec": 114.48,
+      "endSec": 114.66,
+      "mapLine": 12,
+      "rawIndex": 408,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 442,
+      "startSec": 114.66,
+      "endSec": 114.74,
+      "mapLine": 12,
+      "rawIndex": 409,
+      "rawText": "们"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 443,
+      "startSec": 114.74,
+      "endSec": 115.1,
+      "mapLine": 12,
+      "rawIndex": 410,
+      "rawText": "是"
+    },
+    {
+      "text": "好",
+      "transcriptIndex": 444,
+      "startSec": 115.1,
+      "endSec": 115.4,
+      "mapLine": 12,
+      "rawIndex": 411,
+      "rawText": "好"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 445,
+      "startSec": 115.4,
+      "endSec": 115.46,
+      "mapLine": 12,
+      "rawIndex": 412,
+      "rawText": "人"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 447,
+      "startSec": 116.46,
+      "endSec": 116.52,
+      "mapLine": 12,
+      "rawIndex": 414,
+      "rawText": "那"
+    },
+    {
+      "text": "么",
+      "transcriptIndex": 448,
+      "startSec": 116.52,
+      "endSec": 116.66,
+      "mapLine": 12,
+      "rawIndex": 415,
+      "rawText": "么"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 449,
+      "startSec": 116.66,
+      "endSec": 116.76,
+      "mapLine": 12,
+      "rawIndex": 416,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 450,
+      "startSec": 116.76,
+      "endSec": 116.88,
+      "mapLine": 12,
+      "rawIndex": 417,
+      "rawText": "们"
+    },
+    {
+      "text": "也",
+      "transcriptIndex": 451,
+      "startSec": 116.88,
+      "endSec": 117.04,
+      "mapLine": 12,
+      "rawIndex": 418,
+      "rawText": "也"
+    },
+    {
+      "text": "就",
+      "transcriptIndex": 452,
+      "startSec": 117.04,
+      "endSec": 117.36,
+      "mapLine": 12,
+      "rawIndex": 419,
+      "rawText": "就"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 453,
+      "startSec": 117.36,
+      "endSec": 117.5,
+      "mapLine": 12,
+      "rawIndex": 420,
+      "rawText": "自"
+    },
+    {
+      "text": "以",
+      "transcriptIndex": 454,
+      "startSec": 117.5,
+      "endSec": 117.74,
+      "mapLine": 12,
+      "rawIndex": 421,
+      "rawText": "以"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 455,
+      "startSec": 117.74,
+      "endSec": 117.86,
+      "mapLine": 12,
+      "rawIndex": 422,
+      "rawText": "为"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 456,
+      "startSec": 117.86,
+      "endSec": 118.14,
+      "mapLine": 12,
+      "rawIndex": 423,
+      "rawText": "是"
+    },
+    {
+      "text": "好",
+      "transcriptIndex": 457,
+      "startSec": 118.14,
+      "endSec": 118.4,
+      "mapLine": 12,
+      "rawIndex": 424,
+      "rawText": "好"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 458,
+      "startSec": 118.4,
+      "endSec": 118.48,
+      "mapLine": 12,
+      "rawIndex": 425,
+      "rawText": "人"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 461,
+      "startSec": 119.58,
+      "endSec": 119.7,
+      "mapLine": 12,
+      "rawIndex": 429,
+      "rawText": "不"
+    },
+    {
+      "text": "仅",
+      "transcriptIndex": 462,
+      "startSec": 119.7,
+      "endSec": 119.84,
+      "mapLine": 12,
+      "rawIndex": 430,
+      "rawText": "仅"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 463,
+      "startSec": 119.84,
+      "endSec": 120.14,
+      "mapLine": 12,
+      "rawIndex": 431,
+      "rawText": "是"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 464,
+      "startSec": 120.14,
+      "endSec": 120.3,
+      "mapLine": 12,
+      "rawIndex": 432,
+      "rawText": "说"
+    },
+    {
+      "text": "出",
+      "transcriptIndex": 465,
+      "startSec": 120.3,
+      "endSec": 120.5,
+      "mapLine": 12,
+      "rawIndex": 433,
+      "rawText": "出"
+    },
+    {
+      "text": "违",
+      "transcriptIndex": 466,
+      "startSec": 120.5,
+      "endSec": 120.66,
+      "mapLine": 12,
+      "rawIndex": 434,
+      "rawText": "违"
+    },
+    {
+      "text": "背",
+      "transcriptIndex": 467,
+      "startSec": 120.66,
+      "endSec": 120.84,
+      "mapLine": 12,
+      "rawIndex": 435,
+      "rawText": "背"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 468,
+      "startSec": 120.84,
+      "endSec": 121.08,
+      "mapLine": 12,
+      "rawIndex": 436,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 469,
+      "startSec": 121.1,
+      "endSec": 121.22,
+      "mapLine": 12,
+      "rawIndex": 437,
+      "rawText": "己"
+    },
+    {
+      "text": "所",
+      "transcriptIndex": 470,
+      "startSec": 121.22,
+      "endSec": 121.56,
+      "mapLine": 12,
+      "rawIndex": 438,
+      "rawText": "所"
+    },
+    {
+      "text": "知",
+      "transcriptIndex": 471,
+      "startSec": 121.56,
+      "endSec": 121.76,
+      "mapLine": 12,
+      "rawIndex": 439,
+      "rawText": "知"
+    },
+    {
+      "text": "者",
+      "transcriptIndex": 472,
+      "startSec": 121.76,
+      "endSec": 121.88,
+      "mapLine": 12,
+      "rawIndex": 440,
+      "rawText": "者"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 473,
+      "startSec": 121.88,
+      "endSec": 121.89,
+      "mapLine": 12,
+      "rawIndex": 441,
+      "rawText": "的"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 474,
+      "startSec": 121.89,
+      "endSec": 122.199,
+      "mapLine": 12,
+      "rawIndex": 442,
+      "rawText": "人"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 475,
+      "startSec": 122.2,
+      "endSec": 122.52,
+      "mapLine": 12,
+      "rawIndex": 443,
+      "rawText": "在"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 476,
+      "startSec": 122.52,
+      "endSec": 122.759,
+      "mapLine": 12,
+      "rawIndex": 444,
+      "rawText": "说"
+    },
+    {
+      "text": "谎",
+      "transcriptIndex": 477,
+      "startSec": 122.76,
+      "endSec": 122.78,
+      "mapLine": 12,
+      "rawIndex": 445,
+      "rawText": "谎"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 479,
+      "startSec": 123.6,
+      "endSec": 123.8,
+      "mapLine": 12,
+      "rawIndex": 447,
+      "rawText": "而"
+    },
+    {
+      "text": "且",
+      "transcriptIndex": 480,
+      "startSec": 123.8,
+      "endSec": 124,
+      "mapLine": 12,
+      "rawIndex": 448,
+      "rawText": "且"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 481,
+      "startSec": 124,
+      "endSec": 124.14,
+      "mapLine": 12,
+      "rawIndex": 449,
+      "rawText": "说"
+    },
+    {
+      "text": "出",
+      "transcriptIndex": 482,
+      "startSec": 124.14,
+      "endSec": 124.2,
+      "mapLine": 12,
+      "rawIndex": 450,
+      "rawText": "出"
+    },
+    {
+      "text": "违",
+      "transcriptIndex": 483,
+      "startSec": 124.2,
+      "endSec": 124.46,
+      "mapLine": 12,
+      "rawIndex": 451,
+      "rawText": "违"
+    },
+    {
+      "text": "背",
+      "transcriptIndex": 484,
+      "startSec": 124.46,
+      "endSec": 124.56,
+      "mapLine": 12,
+      "rawIndex": 452,
+      "rawText": "背"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 485,
+      "startSec": 124.56,
+      "endSec": 124.78,
+      "mapLine": 12,
+      "rawIndex": 453,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 486,
+      "startSec": 124.78,
+      "endSec": 124.98,
+      "mapLine": 12,
+      "rawIndex": 454,
+      "rawText": "己"
+    },
+    {
+      "text": "所",
+      "transcriptIndex": 487,
+      "startSec": 124.98,
+      "endSec": 125.2,
+      "mapLine": 12,
+      "rawIndex": 455,
+      "rawText": "所"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 488,
+      "startSec": 125.2,
+      "endSec": 125.34,
+      "mapLine": 12,
+      "rawIndex": 456,
+      "rawText": "不"
+    },
+    {
+      "text": "知",
+      "transcriptIndex": 489,
+      "startSec": 125.34,
+      "endSec": 125.66,
+      "mapLine": 12,
+      "rawIndex": 457,
+      "rawText": "知"
+    },
+    {
+      "text": "者",
+      "transcriptIndex": 490,
+      "startSec": 125.66,
+      "endSec": 125.8,
+      "mapLine": 12,
+      "rawIndex": 458,
+      "rawText": "者"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 491,
+      "startSec": 125.8,
+      "endSec": 126,
+      "mapLine": 12,
+      "rawIndex": 459,
+      "rawText": "的"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 492,
+      "startSec": 126,
+      "endSec": 126.44,
+      "mapLine": 12,
+      "rawIndex": 460,
+      "rawText": "人"
+    },
+    {
+      "text": "也",
+      "transcriptIndex": 493,
+      "startSec": 126.44,
+      "endSec": 126.64,
+      "mapLine": 12,
+      "rawIndex": 461,
+      "rawText": "也"
+    },
+    {
+      "text": "更",
+      "transcriptIndex": 494,
+      "startSec": 126.64,
+      "endSec": 126.88,
+      "mapLine": 12,
+      "rawIndex": 462,
+      "rawText": "更"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 495,
+      "startSec": 126.88,
+      "endSec": 127,
+      "mapLine": 12,
+      "rawIndex": 463,
+      "rawText": "是"
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 496,
+      "startSec": 127,
+      "endSec": 127.34,
+      "mapLine": 12,
+      "rawIndex": 464,
+      "rawText": "如"
+    },
+    {
+      "text": "此",
+      "transcriptIndex": 497,
+      "startSec": 127.34,
+      "endSec": 127.36,
+      "mapLine": 12,
+      "rawIndex": 465,
+      "rawText": "此"
+    },
+    {
+      "text": "因",
+      "transcriptIndex": 499,
+      "startSec": 128.42,
+      "endSec": 128.78,
+      "mapLine": 12,
+      "rawIndex": 467,
+      "rawText": "因"
+    },
+    {
+      "text": "此",
+      "transcriptIndex": 500,
+      "startSec": 128.78,
+      "endSec": 128.88,
+      "mapLine": 12,
+      "rawIndex": 468,
+      "rawText": "此"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 502,
+      "startSec": 129.8,
+      "endSec": 129.92,
+      "mapLine": 12,
+      "rawIndex": 470,
+      "rawText": "在"
+    },
+    {
+      "text": "跟",
+      "transcriptIndex": 503,
+      "startSec": 129.92,
+      "endSec": 130.12,
+      "mapLine": 12,
+      "rawIndex": 471,
+      "rawText": "跟"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 504,
+      "startSec": 130.12,
+      "endSec": 130.28,
+      "mapLine": 12,
+      "rawIndex": 472,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 505,
+      "startSec": 130.28,
+      "endSec": 130.6,
+      "mapLine": 12,
+      "rawIndex": 473,
+      "rawText": "人"
+    },
+    {
+      "text": "交",
+      "transcriptIndex": 506,
+      "startSec": 130.6,
+      "endSec": 130.84,
+      "mapLine": 12,
+      "rawIndex": 474,
+      "rawText": "交"
+    },
+    {
+      "text": "往",
+      "transcriptIndex": 507,
+      "startSec": 130.84,
+      "endSec": 130.94,
+      "mapLine": 12,
+      "rawIndex": 475,
+      "rawText": "往"
+    },
+    {
+      "text": "谈",
+      "transcriptIndex": 508,
+      "startSec": 130.94,
+      "endSec": 131.1,
+      "mapLine": 12,
+      "rawIndex": 476,
+      "rawText": "谈"
+    },
+    {
+      "text": "论",
+      "transcriptIndex": 509,
+      "startSec": 131.14,
+      "endSec": 131.38,
+      "mapLine": 12,
+      "rawIndex": 477,
+      "rawText": "论"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 510,
+      "startSec": 131.38,
+      "endSec": 131.56,
+      "mapLine": 12,
+      "rawIndex": 478,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 511,
+      "startSec": 131.56,
+      "endSec": 131.84,
+      "mapLine": 12,
+      "rawIndex": 479,
+      "rawText": "己"
+    },
+    {
+      "text": "时",
+      "transcriptIndex": 512,
+      "startSec": 131.84,
+      "endSec": 132.02,
+      "mapLine": 12,
+      "rawIndex": 480,
+      "rawText": "时"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 514,
+      "startSec": 132.78,
+      "endSec": 133,
+      "mapLine": 12,
+      "rawIndex": 482,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 515,
+      "startSec": 133,
+      "endSec": 133.14,
+      "mapLine": 12,
+      "rawIndex": 483,
+      "rawText": "们"
+    },
+    {
+      "text": "跟",
+      "transcriptIndex": 516,
+      "startSec": 133.14,
+      "endSec": 133.32,
+      "mapLine": 12,
+      "rawIndex": 484,
+      "rawText": "跟"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 517,
+      "startSec": 133.32,
+      "endSec": 133.72,
+      "mapLine": 12,
+      "rawIndex": 485,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 518,
+      "startSec": 133.72,
+      "endSec": 134.12,
+      "mapLine": 12,
+      "rawIndex": 486,
+      "rawText": "己"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 519,
+      "startSec": 134.12,
+      "endSec": 134.6,
+      "mapLine": 12,
+      "rawIndex": 487,
+      "rawText": "一"
+    },
+    {
+      "text": "同",
+      "transcriptIndex": 520,
+      "startSec": 134.6,
+      "endSec": 134.9,
+      "mapLine": 12,
+      "rawIndex": 488,
+      "rawText": "同"
+    },
+    {
+      "text": "欺",
+      "transcriptIndex": 521,
+      "startSec": 134.9,
+      "endSec": 135.12,
+      "mapLine": 12,
+      "rawIndex": 489,
+      "rawText": "欺"
+    },
+    {
+      "text": "骗",
+      "transcriptIndex": 522,
+      "startSec": 135.12,
+      "endSec": 135.36,
+      "mapLine": 12,
+      "rawIndex": 490,
+      "rawText": "骗"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 523,
+      "startSec": 135.36,
+      "endSec": 135.56,
+      "mapLine": 12,
+      "rawIndex": 491,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 524,
+      "startSec": 135.56,
+      "endSec": 135.64,
+      "mapLine": 12,
+      "rawIndex": 492,
+      "rawText": "人"
+    },
+    {
+      "text": "小",
+      "transcriptIndex": 527,
+      "startSec": 137.82,
+      "endSec": 138.02,
+      "mapLine": 14,
+      "rawIndex": 496,
+      "rawText": "小"
+    },
+    {
+      "text": "丑",
+      "transcriptIndex": 528,
+      "startSec": 138.02,
+      "endSec": 138.1,
+      "mapLine": 14,
+      "rawIndex": 497,
+      "rawText": "丑"
+    },
+    {
+      "text": "这",
+      "transcriptIndex": 529,
+      "startSec": 138.1,
+      "endSec": 138.26,
+      "mapLine": 14,
+      "rawIndex": 498,
+      "rawText": "这"
+    },
+    {
+      "text": "样",
+      "transcriptIndex": 530,
+      "startSec": 138.26,
+      "endSec": 138.5,
+      "mapLine": 14,
+      "rawIndex": 499,
+      "rawText": "样"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 531,
+      "startSec": 138.5,
+      "endSec": 138.74,
+      "mapLine": 14,
+      "rawIndex": 500,
+      "rawText": "说"
+    },
+    {
+      "text": "跟",
+      "transcriptIndex": 534,
+      "startSec": 139.82,
+      "endSec": 140,
+      "mapLine": 14,
+      "rawIndex": 503,
+      "rawText": "跟"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 535,
+      "startSec": 140,
+      "endSec": 140.18,
+      "mapLine": 14,
+      "rawIndex": 504,
+      "rawText": "人"
+    },
+    {
+      "text": "交",
+      "transcriptIndex": 536,
+      "startSec": 140.18,
+      "endSec": 140.46,
+      "mapLine": 14,
+      "rawIndex": 505,
+      "rawText": "交"
+    },
+    {
+      "text": "往",
+      "transcriptIndex": 537,
+      "startSec": 140.46,
+      "endSec": 140.66,
+      "mapLine": 14,
+      "rawIndex": 506,
+      "rawText": "往"
+    },
+    {
+      "text": "会",
+      "transcriptIndex": 538,
+      "startSec": 140.66,
+      "endSec": 140.78,
+      "mapLine": 14,
+      "rawIndex": 507,
+      "rawText": "会"
+    },
+    {
+      "text": "败",
+      "transcriptIndex": 539,
+      "startSec": 140.78,
+      "endSec": 141.06,
+      "mapLine": 14,
+      "rawIndex": 508,
+      "rawText": "败"
+    },
+    {
+      "text": "坏",
+      "transcriptIndex": 540,
+      "startSec": 141.06,
+      "endSec": 141.34,
+      "mapLine": 14,
+      "rawIndex": 509,
+      "rawText": "坏"
+    },
+    {
+      "text": "品",
+      "transcriptIndex": 541,
+      "startSec": 141.36,
+      "endSec": 141.48,
+      "mapLine": 14,
+      "rawIndex": 510,
+      "rawText": "品"
+    },
+    {
+      "text": "性",
+      "transcriptIndex": 542,
+      "startSec": 141.48,
+      "endSec": 141.7,
+      "mapLine": 14,
+      "rawIndex": 511,
+      "rawText": "性"
+    },
+    {
+      "text": "尤",
+      "transcriptIndex": 544,
+      "startSec": 142.68,
+      "endSec": 142.88,
+      "mapLine": 14,
+      "rawIndex": 513,
+      "rawText": "尤"
+    },
+    {
+      "text": "其",
+      "transcriptIndex": 545,
+      "startSec": 142.88,
+      "endSec": 143.08,
+      "mapLine": 14,
+      "rawIndex": 514,
+      "rawText": "其"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 546,
+      "startSec": 143.08,
+      "endSec": 143.2,
+      "mapLine": 14,
+      "rawIndex": 515,
+      "rawText": "是"
+    },
+    {
+      "text": "没",
+      "transcriptIndex": 547,
+      "startSec": 143.2,
+      "endSec": 143.4,
+      "mapLine": 14,
+      "rawIndex": 516,
+      "rawText": "没"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 548,
+      "startSec": 143.4,
+      "endSec": 143.6,
+      "mapLine": 14,
+      "rawIndex": 517,
+      "rawText": "有"
+    },
+    {
+      "text": "品",
+      "transcriptIndex": 549,
+      "startSec": 143.6,
+      "endSec": 143.82,
+      "mapLine": 14,
+      "rawIndex": 518,
+      "rawText": "品"
+    },
+    {
+      "text": "性",
+      "transcriptIndex": 550,
+      "startSec": 143.82,
+      "endSec": 143.88,
+      "mapLine": 14,
+      "rawIndex": 519,
+      "rawText": "性"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 551,
+      "startSec": 143.88,
+      "endSec": 144.1,
+      "mapLine": 14,
+      "rawIndex": 520,
+      "rawText": "的"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 552,
+      "startSec": 144.1,
+      "endSec": 144.16,
+      "mapLine": 14,
+      "rawIndex": 521,
+      "rawText": "人"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 556,
+      "startSec": 145.2,
+      "endSec": 145.4,
+      "mapLine": 14,
+      "rawIndex": 526,
+      "rawText": "有"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 557,
+      "startSec": 145.4,
+      "endSec": 145.64,
+      "mapLine": 14,
+      "rawIndex": 527,
+      "rawText": "人"
+    },
+    {
+      "text": "往",
+      "transcriptIndex": 558,
+      "startSec": 145.64,
+      "endSec": 145.78,
+      "mapLine": 14,
+      "rawIndex": 528,
+      "rawText": "往"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 559,
+      "startSec": 145.78,
+      "endSec": 145.92,
+      "mapLine": 14,
+      "rawIndex": 529,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 560,
+      "startSec": 145.92,
+      "endSec": 146.14,
+      "mapLine": 14,
+      "rawIndex": 530,
+      "rawText": "人"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 561,
+      "startSec": 146.14,
+      "endSec": 146.24,
+      "mapLine": 14,
+      "rawIndex": 531,
+      "rawText": "那"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 562,
+      "startSec": 146.24,
+      "endSec": 146.56,
+      "mapLine": 14,
+      "rawIndex": 532,
+      "rawText": "里"
+    },
+    {
+      "text": "去",
+      "transcriptIndex": 563,
+      "startSec": 146.56,
+      "endSec": 146.8,
+      "mapLine": 14,
+      "rawIndex": 533,
+      "rawText": "去"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 565,
+      "startSec": 147.62,
+      "endSec": 147.72,
+      "mapLine": 14,
+      "rawIndex": 535,
+      "rawText": "是"
+    },
+    {
+      "text": "由",
+      "transcriptIndex": 566,
+      "startSec": 147.72,
+      "endSec": 147.88,
+      "mapLine": 14,
+      "rawIndex": 536,
+      "rawText": "由"
+    },
+    {
+      "text": "于",
+      "transcriptIndex": 567,
+      "startSec": 147.88,
+      "endSec": 148.079,
+      "mapLine": 14,
+      "rawIndex": 537,
+      "rawText": "于"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 568,
+      "startSec": 148.08,
+      "endSec": 148.26,
+      "mapLine": 14,
+      "rawIndex": 538,
+      "rawText": "要"
+    },
+    {
+      "text": "寻",
+      "transcriptIndex": 569,
+      "startSec": 148.26,
+      "endSec": 148.459,
+      "mapLine": 14,
+      "rawIndex": 539,
+      "rawText": "寻"
+    },
+    {
+      "text": "找",
+      "transcriptIndex": 570,
+      "startSec": 148.46,
+      "endSec": 148.64,
+      "mapLine": 14,
+      "rawIndex": 540,
+      "rawText": "找"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 571,
+      "startSec": 148.64,
+      "endSec": 148.96,
+      "mapLine": 14,
+      "rawIndex": 541,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 572,
+      "startSec": 148.96,
+      "endSec": 148.98,
+      "mapLine": 14,
+      "rawIndex": 542,
+      "rawText": "己"
+    },
+    {
+      "text": "另",
+      "transcriptIndex": 574,
+      "startSec": 150.04,
+      "endSec": 150.239,
+      "mapLine": 14,
+      "rawIndex": 544,
+      "rawText": "另"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 575,
+      "startSec": 150.24,
+      "endSec": 150.44,
+      "mapLine": 14,
+      "rawIndex": 545,
+      "rawText": "一"
+    },
+    {
+      "text": "种",
+      "transcriptIndex": 576,
+      "startSec": 150.44,
+      "endSec": 150.64,
+      "mapLine": 14,
+      "rawIndex": 546,
+      "rawText": "种"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 577,
+      "startSec": 150.64,
+      "endSec": 150.76,
+      "mapLine": 14,
+      "rawIndex": 547,
+      "rawText": "人"
+    },
+    {
+      "text": "则",
+      "transcriptIndex": 579,
+      "startSec": 151.54,
+      "endSec": 151.68,
+      "mapLine": 14,
+      "rawIndex": 549,
+      "rawText": "则"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 580,
+      "startSec": 151.68,
+      "endSec": 152,
+      "mapLine": 14,
+      "rawIndex": 550,
+      "rawText": "是"
+    },
+    {
+      "text": "想",
+      "transcriptIndex": 581,
+      "startSec": 152,
+      "endSec": 152.12,
+      "mapLine": 14,
+      "rawIndex": 551,
+      "rawText": "想"
+    },
+    {
+      "text": "丧",
+      "transcriptIndex": 582,
+      "startSec": 152.12,
+      "endSec": 152.54,
+      "mapLine": 14,
+      "rawIndex": 552,
+      "rawText": "丧"
+    },
+    {
+      "text": "失",
+      "transcriptIndex": 583,
+      "startSec": 152.54,
+      "endSec": 152.7,
+      "mapLine": 14,
+      "rawIndex": 553,
+      "rawText": "失"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 584,
+      "startSec": 152.7,
+      "endSec": 152.94,
+      "mapLine": 14,
+      "rawIndex": 554,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 585,
+      "startSec": 152.94,
+      "endSec": 152.96,
+      "mapLine": 14,
+      "rawIndex": 555,
+      "rawText": "己"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 587,
+      "startSec": 154.08,
+      "endSec": 154.2,
+      "mapLine": 14,
+      "rawIndex": 557,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 588,
+      "startSec": 154.2,
+      "endSec": 154.34,
+      "mapLine": 14,
+      "rawIndex": 558,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 589,
+      "startSec": 154.34,
+      "endSec": 154.46,
+      "mapLine": 14,
+      "rawIndex": 559,
+      "rawText": "对"
+    },
+    {
+      "text": "自",
+      "transcriptIndex": 590,
+      "startSec": 154.46,
+      "endSec": 154.64,
+      "mapLine": 14,
+      "rawIndex": 560,
+      "rawText": "自"
+    },
+    {
+      "text": "己",
+      "transcriptIndex": 591,
+      "startSec": 154.64,
+      "endSec": 154.78,
+      "mapLine": 14,
+      "rawIndex": 561,
+      "rawText": "己"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 592,
+      "startSec": 154.78,
+      "endSec": 154.96,
+      "mapLine": 14,
+      "rawIndex": 562,
+      "rawText": "的"
+    },
+    {
+      "text": "薄",
+      "transcriptIndex": 593,
+      "startSec": 154.96,
+      "endSec": 155.32,
+      "mapLine": 14,
+      "rawIndex": 563,
+      "rawText": "薄"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 594,
+      "startSec": 155.32,
+      "endSec": 155.64,
+      "mapLine": 14,
+      "rawIndex": 564,
+      "rawText": "爱"
+    },
+    {
+      "text": "使",
+      "transcriptIndex": 595,
+      "startSec": 155.64,
+      "endSec": 155.78,
+      "mapLine": 14,
+      "rawIndex": 565,
+      "rawText": "使"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 596,
+      "startSec": 155.78,
+      "endSec": 155.98,
+      "mapLine": 14,
+      "rawIndex": 566,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 597,
+      "startSec": 155.98,
+      "endSec": 156.119,
+      "mapLine": 14,
+      "rawIndex": 567,
+      "rawText": "们"
+    },
+    {
+      "text": "把",
+      "transcriptIndex": 598,
+      "startSec": 156.12,
+      "endSec": 156.22,
+      "mapLine": 14,
+      "rawIndex": 568,
+      "rawText": "把"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 599,
+      "startSec": 156.22,
+      "endSec": 156.42,
+      "mapLine": 14,
+      "rawIndex": 569,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 600,
+      "startSec": 156.42,
+      "endSec": 156.56,
+      "mapLine": 14,
+      "rawIndex": 570,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 601,
+      "startSec": 156.56,
+      "endSec": 156.74,
+      "mapLine": 14,
+      "rawIndex": 571,
+      "rawText": "的"
+    },
+    {
+      "text": "孤",
+      "transcriptIndex": 602,
+      "startSec": 156.74,
+      "endSec": 156.86,
+      "mapLine": 14,
+      "rawIndex": 572,
+      "rawText": "孤"
+    },
+    {
+      "text": "独",
+      "transcriptIndex": 603,
+      "startSec": 156.86,
+      "endSec": 157.66,
+      "mapLine": 14,
+      "rawIndex": 573,
+      "rawText": "独"
+    },
+    {
+      "text": "变",
+      "transcriptIndex": 604,
+      "startSec": 157.66,
+      "endSec": 157.859,
+      "mapLine": 14,
+      "rawIndex": 574,
+      "rawText": "变"
+    },
+    {
+      "text": "成",
+      "transcriptIndex": 605,
+      "startSec": 157.86,
+      "endSec": 158.12,
+      "mapLine": 14,
+      "rawIndex": 575,
+      "rawText": "成"
+    },
+    {
+      "text": "牢",
+      "transcriptIndex": 606,
+      "startSec": 158.12,
+      "endSec": 158.32,
+      "mapLine": 14,
+      "rawIndex": 576,
+      "rawText": "牢"
+    },
+    {
+      "text": "狱",
+      "transcriptIndex": 607,
+      "startSec": 158.32,
+      "endSec": 158.36,
+      "mapLine": 14,
+      "rawIndex": 577,
+      "rawText": "狱"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 610,
+      "startSec": 159.46,
+      "endSec": 159.62,
+      "mapLine": 14,
+      "rawIndex": 581,
+      "rawText": "为"
+    },
+    {
+      "text": "了",
+      "transcriptIndex": 611,
+      "startSec": 159.62,
+      "endSec": 159.7,
+      "mapLine": 14,
+      "rawIndex": 582,
+      "rawText": "了"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 612,
+      "startSec": 159.7,
+      "endSec": 159.88,
+      "mapLine": 14,
+      "rawIndex": 583,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 613,
+      "startSec": 159.88,
+      "endSec": 160.04,
+      "mapLine": 14,
+      "rawIndex": 584,
+      "rawText": "们"
+    },
+    {
+      "text": "对",
+      "transcriptIndex": 614,
+      "startSec": 160.04,
+      "endSec": 160.22,
+      "mapLine": 14,
+      "rawIndex": 585,
+      "rawText": "对"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 615,
+      "startSec": 160.22,
+      "endSec": 160.38,
+      "mapLine": 14,
+      "rawIndex": 586,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 616,
+      "startSec": 160.38,
+      "endSec": 160.52,
+      "mapLine": 14,
+      "rawIndex": 587,
+      "rawText": "人"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 617,
+      "startSec": 160.52,
+      "endSec": 160.76,
+      "mapLine": 14,
+      "rawIndex": 588,
+      "rawText": "的"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 618,
+      "startSec": 160.76,
+      "endSec": 161,
+      "mapLine": 14,
+      "rawIndex": 589,
+      "rawText": "爱"
+    },
+    {
+      "text": "做",
+      "transcriptIndex": 619,
+      "startSec": 161,
+      "endSec": 161.16,
+      "mapLine": 14,
+      "rawIndex": 590,
+      "rawText": "做"
+    },
+    {
+      "text": "出",
+      "transcriptIndex": 620,
+      "startSec": 161.16,
+      "endSec": 161.26,
+      "mapLine": 14,
+      "rawIndex": 591,
+      "rawText": "出"
+    },
+    {
+      "text": "牺",
+      "transcriptIndex": 621,
+      "startSec": 161.26,
+      "endSec": 161.679,
+      "mapLine": 14,
+      "rawIndex": 592,
+      "rawText": "牺"
+    },
+    {
+      "text": "牲",
+      "transcriptIndex": 622,
+      "startSec": 161.7,
+      "endSec": 161.84,
+      "mapLine": 14,
+      "rawIndex": 593,
+      "rawText": "牲"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 623,
+      "startSec": 161.84,
+      "endSec": 161.94,
+      "mapLine": 14,
+      "rawIndex": 594,
+      "rawText": "的"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 625,
+      "startSec": 162.5,
+      "endSec": 162.66,
+      "mapLine": 14,
+      "rawIndex": 596,
+      "rawText": "是"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 626,
+      "startSec": 162.66,
+      "endSec": 163.06,
+      "mapLine": 14,
+      "rawIndex": 597,
+      "rawText": "不"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 627,
+      "startSec": 163.06,
+      "endSec": 163.24,
+      "mapLine": 14,
+      "rawIndex": 598,
+      "rawText": "在"
+    },
+    {
+      "text": "场",
+      "transcriptIndex": 628,
+      "startSec": 163.24,
+      "endSec": 163.38,
+      "mapLine": 14,
+      "rawIndex": 599,
+      "rawText": "场"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 629,
+      "startSec": 163.38,
+      "endSec": 163.6,
+      "mapLine": 14,
+      "rawIndex": 600,
+      "rawText": "的"
+    },
+    {
+      "text": "远",
+      "transcriptIndex": 630,
+      "startSec": 163.6,
+      "endSec": 163.739,
+      "mapLine": 14,
+      "rawIndex": 601,
+      "rawText": "远"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 631,
+      "startSec": 163.74,
+      "endSec": 163.9,
+      "mapLine": 14,
+      "rawIndex": 602,
+      "rawText": "人"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 633,
+      "startSec": 165,
+      "endSec": 165.12,
+      "mapLine": 14,
+      "rawIndex": 604,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 634,
+      "startSec": 165.12,
+      "endSec": 165.24,
+      "mapLine": 14,
+      "rawIndex": 605,
+      "rawText": "们"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 635,
+      "startSec": 165.24,
+      "endSec": 165.44,
+      "mapLine": 14,
+      "rawIndex": 606,
+      "rawText": "有"
+    },
+    {
+      "text": "五",
+      "transcriptIndex": 636,
+      "startSec": 165.44,
+      "endSec": 165.62,
+      "mapLine": 14,
+      "rawIndex": 607,
+      "rawText": "五"
+    },
+    {
+      "text": "个",
+      "transcriptIndex": 637,
+      "startSec": 165.62,
+      "endSec": 165.78,
+      "mapLine": 14,
+      "rawIndex": 608,
+      "rawText": "个"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 638,
+      "startSec": 165.78,
+      "endSec": 165.92,
+      "mapLine": 14,
+      "rawIndex": 609,
+      "rawText": "人"
+    },
+    {
+      "text": "聚",
+      "transcriptIndex": 639,
+      "startSec": 165.92,
+      "endSec": 166.12,
+      "mapLine": 14,
+      "rawIndex": 610,
+      "rawText": "聚"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 640,
+      "startSec": 166.12,
+      "endSec": 166.2,
+      "mapLine": 14,
+      "rawIndex": 611,
+      "rawText": "在"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 641,
+      "startSec": 166.2,
+      "endSec": 166.5,
+      "mapLine": 14,
+      "rawIndex": 612,
+      "rawText": "一"
+    },
+    {
+      "text": "起",
+      "transcriptIndex": 642,
+      "startSec": 166.5,
+      "endSec": 166.64,
+      "mapLine": 14,
+      "rawIndex": 613,
+      "rawText": "起"
+    },
+    {
+      "text": "时",
+      "transcriptIndex": 643,
+      "startSec": 166.64,
+      "endSec": 166.9,
+      "mapLine": 14,
+      "rawIndex": 614,
+      "rawText": "时"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 645,
+      "startSec": 167.48,
+      "endSec": 167.64,
+      "mapLine": 14,
+      "rawIndex": 616,
+      "rawText": "那"
+    },
+    {
+      "text": "么",
+      "transcriptIndex": 646,
+      "startSec": 167.64,
+      "endSec": 167.7,
+      "mapLine": 14,
+      "rawIndex": 617,
+      "rawText": "么"
+    },
+    {
+      "text": "第",
+      "transcriptIndex": 647,
+      "startSec": 167.7,
+      "endSec": 168,
+      "mapLine": 14,
+      "rawIndex": 618,
+      "rawText": "第"
+    },
+    {
+      "text": "六",
+      "transcriptIndex": 648,
+      "startSec": 168,
+      "endSec": 168.14,
+      "mapLine": 14,
+      "rawIndex": 619,
+      "rawText": "六"
+    },
+    {
+      "text": "个",
+      "transcriptIndex": 649,
+      "startSec": 168.14,
+      "endSec": 168.36,
+      "mapLine": 14,
+      "rawIndex": 620,
+      "rawText": "个"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 650,
+      "startSec": 168.36,
+      "endSec": 169.02,
+      "mapLine": 14,
+      "rawIndex": 621,
+      "rawText": "人"
+    },
+    {
+      "text": "总",
+      "transcriptIndex": 651,
+      "startSec": 169.02,
+      "endSec": 169.28,
+      "mapLine": 14,
+      "rawIndex": 622,
+      "rawText": "总"
+    },
+    {
+      "text": "得",
+      "transcriptIndex": 652,
+      "startSec": 169.28,
+      "endSec": 169.4,
+      "mapLine": 14,
+      "rawIndex": 623,
+      "rawText": "得"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 653,
+      "startSec": 169.4,
+      "endSec": 169.62,
+      "mapLine": 14,
+      "rawIndex": 624,
+      "rawText": "要"
+    },
+    {
+      "text": "当",
+      "transcriptIndex": 654,
+      "startSec": 169.62,
+      "endSec": 169.86,
+      "mapLine": 14,
+      "rawIndex": 625,
+      "rawText": "当"
+    },
+    {
+      "text": "牺",
+      "transcriptIndex": 655,
+      "startSec": 169.86,
+      "endSec": 170.1,
+      "mapLine": 14,
+      "rawIndex": 626,
+      "rawText": "牺"
+    },
+    {
+      "text": "牲",
+      "transcriptIndex": 656,
+      "startSec": 170.1,
+      "endSec": 170.32,
+      "mapLine": 14,
+      "rawIndex": 627,
+      "rawText": "牲"
+    },
+    {
+      "text": "品",
+      "transcriptIndex": 657,
+      "startSec": 170.32,
+      "endSec": 170.34,
+      "mapLine": 14,
+      "rawIndex": 628,
+      "rawText": "品"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 660,
+      "startSec": 171.52,
+      "endSec": 171.54,
+      "mapLine": 14,
+      "rawIndex": 632,
+      "rawText": "我"
+    },
+    {
+      "text": "也",
+      "transcriptIndex": 661,
+      "startSec": 171.54,
+      "endSec": 171.82,
+      "mapLine": 14,
+      "rawIndex": 633,
+      "rawText": "也"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 662,
+      "startSec": 171.82,
+      "endSec": 171.98,
+      "mapLine": 14,
+      "rawIndex": 634,
+      "rawText": "不"
+    },
+    {
+      "text": "喜",
+      "transcriptIndex": 663,
+      "startSec": 171.98,
+      "endSec": 172.18,
+      "mapLine": 14,
+      "rawIndex": 635,
+      "rawText": "喜"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 664,
+      "startSec": 172.18,
+      "endSec": 172.26,
+      "mapLine": 14,
+      "rawIndex": 636,
+      "rawText": "爱"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 665,
+      "startSec": 172.26,
+      "endSec": 172.34,
+      "mapLine": 14,
+      "rawIndex": 637,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 666,
+      "startSec": 172.34,
+      "endSec": 172.58,
+      "mapLine": 14,
+      "rawIndex": 638,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 667,
+      "startSec": 172.58,
+      "endSec": 172.82,
+      "mapLine": 14,
+      "rawIndex": 639,
+      "rawText": "的"
+    },
+    {
+      "text": "节",
+      "transcriptIndex": 668,
+      "startSec": 172.82,
+      "endSec": 172.92,
+      "mapLine": 14,
+      "rawIndex": 640,
+      "rawText": "节"
+    },
+    {
+      "text": "日",
+      "transcriptIndex": 669,
+      "startSec": 172.92,
+      "endSec": 173.12,
+      "mapLine": 14,
+      "rawIndex": 641,
+      "rawText": "日"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 671,
+      "startSec": 174.12,
+      "endSec": 174.3,
+      "mapLine": 14,
+      "rawIndex": 643,
+      "rawText": "在"
+    },
+    {
+      "text": "那",
+      "transcriptIndex": 672,
+      "startSec": 174.3,
+      "endSec": 174.5,
+      "mapLine": 14,
+      "rawIndex": 644,
+      "rawText": "那"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 673,
+      "startSec": 174.5,
+      "endSec": 174.58,
+      "mapLine": 14,
+      "rawIndex": 645,
+      "rawText": "里"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 674,
+      "startSec": 174.58,
+      "endSec": 174.86,
+      "mapLine": 14,
+      "rawIndex": 646,
+      "rawText": "我"
+    },
+    {
+      "text": "看",
+      "transcriptIndex": 675,
+      "startSec": 174.86,
+      "endSec": 174.96,
+      "mapLine": 14,
+      "rawIndex": 647,
+      "rawText": "看"
+    },
+    {
+      "text": "到",
+      "transcriptIndex": 676,
+      "startSec": 174.96,
+      "endSec": 175.08,
+      "mapLine": 14,
+      "rawIndex": 648,
+      "rawText": "到"
+    },
+    {
+      "text": "太",
+      "transcriptIndex": 677,
+      "startSec": 175.08,
+      "endSec": 175.32,
+      "mapLine": 14,
+      "rawIndex": 649,
+      "rawText": "太"
+    },
+    {
+      "text": "多",
+      "transcriptIndex": 678,
+      "startSec": 175.32,
+      "endSec": 175.56,
+      "mapLine": 14,
+      "rawIndex": 650,
+      "rawText": "多"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 679,
+      "startSec": 175.56,
+      "endSec": 175.76,
+      "mapLine": 14,
+      "rawIndex": 651,
+      "rawText": "的"
+    },
+    {
+      "text": "演",
+      "transcriptIndex": 680,
+      "startSec": 175.76,
+      "endSec": 175.82,
+      "mapLine": 14,
+      "rawIndex": 652,
+      "rawText": "演"
+    },
+    {
+      "text": "员",
+      "transcriptIndex": 681,
+      "startSec": 175.82,
+      "endSec": 176.12,
+      "mapLine": 14,
+      "rawIndex": 653,
+      "rawText": "员"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 683,
+      "startSec": 176.82,
+      "endSec": 177.12,
+      "mapLine": 14,
+      "rawIndex": 655,
+      "rawText": "而"
+    },
+    {
+      "text": "观",
+      "transcriptIndex": 684,
+      "startSec": 177.12,
+      "endSec": 177.44,
+      "mapLine": 14,
+      "rawIndex": 656,
+      "rawText": "观"
+    },
+    {
+      "text": "众",
+      "transcriptIndex": 685,
+      "startSec": 177.44,
+      "endSec": 178,
+      "mapLine": 14,
+      "rawIndex": 657,
+      "rawText": "众"
+    },
+    {
+      "text": "也",
+      "transcriptIndex": 686,
+      "startSec": 178,
+      "endSec": 178.1,
+      "mapLine": 14,
+      "rawIndex": 658,
+      "rawText": "也"
+    },
+    {
+      "text": "常",
+      "transcriptIndex": 687,
+      "startSec": 178.1,
+      "endSec": 178.519,
+      "mapLine": 14,
+      "rawIndex": 659,
+      "rawText": "常"
+    },
+    {
+      "text": "常",
+      "transcriptIndex": 688,
+      "startSec": 178.52,
+      "endSec": 178.7,
+      "mapLine": 14,
+      "rawIndex": 660,
+      "rawText": "常"
+    },
+    {
+      "text": "像",
+      "transcriptIndex": 689,
+      "startSec": 178.7,
+      "endSec": 179,
+      "mapLine": 14,
+      "rawIndex": 661,
+      "rawText": "像"
+    },
+    {
+      "text": "演",
+      "transcriptIndex": 690,
+      "startSec": 179,
+      "endSec": 179.18,
+      "mapLine": 14,
+      "rawIndex": 662,
+      "rawText": "演"
+    },
+    {
+      "text": "员",
+      "transcriptIndex": 691,
+      "startSec": 179.18,
+      "endSec": 179.36,
+      "mapLine": 14,
+      "rawIndex": 663,
+      "rawText": "员"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 692,
+      "startSec": 179.36,
+      "endSec": 179.56,
+      "mapLine": 14,
+      "rawIndex": 664,
+      "rawText": "一"
+    },
+    {
+      "text": "样",
+      "transcriptIndex": 693,
+      "startSec": 179.56,
+      "endSec": 179.92,
+      "mapLine": 14,
+      "rawIndex": 665,
+      "rawText": "样"
+    },
+    {
+      "text": "装",
+      "transcriptIndex": 694,
+      "startSec": 179.92,
+      "endSec": 180.14,
+      "mapLine": 14,
+      "rawIndex": 666,
+      "rawText": "装"
+    },
+    {
+      "text": "模",
+      "transcriptIndex": 695,
+      "startSec": 180.14,
+      "endSec": 180.4,
+      "mapLine": 14,
+      "rawIndex": 667,
+      "rawText": "模"
+    },
+    {
+      "text": "作",
+      "transcriptIndex": 696,
+      "startSec": 180.4,
+      "endSec": 180.54,
+      "mapLine": 14,
+      "rawIndex": 668,
+      "rawText": "作"
+    },
+    {
+      "text": "样",
+      "transcriptIndex": 697,
+      "startSec": 180.54,
+      "endSec": 180.68,
+      "mapLine": 14,
+      "rawIndex": 669,
+      "rawText": "样"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 700,
+      "startSec": 182.6,
+      "endSec": 182.78,
+      "mapLine": 16,
+      "rawIndex": 673,
+      "rawText": "我"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 701,
+      "startSec": 182.78,
+      "endSec": 182.94,
+      "mapLine": 16,
+      "rawIndex": 674,
+      "rawText": "不"
+    },
+    {
+      "text": "指",
+      "transcriptIndex": 702,
+      "startSec": 182.94,
+      "endSec": 183.12,
+      "mapLine": 16,
+      "rawIndex": 675,
+      "rawText": "指"
+    },
+    {
+      "text": "教",
+      "transcriptIndex": 703,
+      "startSec": 183.12,
+      "endSec": 183.28,
+      "mapLine": 16,
+      "rawIndex": 676,
+      "rawText": "教"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 704,
+      "startSec": 183.28,
+      "endSec": 183.32,
+      "mapLine": 16,
+      "rawIndex": 677,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 705,
+      "startSec": 183.32,
+      "endSec": 183.44,
+      "mapLine": 16,
+      "rawIndex": 678,
+      "rawText": "们"
+    },
+    {
+      "text": "什",
+      "transcriptIndex": 706,
+      "startSec": 183.44,
+      "endSec": 183.64,
+      "mapLine": 16,
+      "rawIndex": 679,
+      "rawText": "什"
+    },
+    {
+      "text": "么",
+      "transcriptIndex": 707,
+      "startSec": 183.64,
+      "endSec": 183.84,
+      "mapLine": 16,
+      "rawIndex": 680,
+      "rawText": "么"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 708,
+      "startSec": 183.84,
+      "endSec": 184.12,
+      "mapLine": 16,
+      "rawIndex": 681,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 709,
+      "startSec": 184.12,
+      "endSec": 184.18,
+      "mapLine": 16,
+      "rawIndex": 682,
+      "rawText": "人"
+    },
+    {
+      "text": "只",
+      "transcriptIndex": 711,
+      "startSec": 185.14,
+      "endSec": 185.48,
+      "mapLine": 16,
+      "rawIndex": 684,
+      "rawText": "只"
+    },
+    {
+      "text": "教",
+      "transcriptIndex": 712,
+      "startSec": 185.48,
+      "endSec": 185.52,
+      "mapLine": 16,
+      "rawIndex": 685,
+      "rawText": "教"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 713,
+      "startSec": 185.52,
+      "endSec": 185.68,
+      "mapLine": 16,
+      "rawIndex": 686,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 714,
+      "startSec": 185.68,
+      "endSec": 185.78,
+      "mapLine": 16,
+      "rawIndex": 687,
+      "rawText": "们"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 715,
+      "startSec": 185.78,
+      "endSec": 186.18,
+      "mapLine": 16,
+      "rawIndex": 688,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 716,
+      "startSec": 186.18,
+      "endSec": 186.3,
+      "mapLine": 16,
+      "rawIndex": 689,
+      "rawText": "友"
+    },
+    {
+      "text": "让",
+      "transcriptIndex": 718,
+      "startSec": 187.6,
+      "endSec": 187.82,
+      "mapLine": 16,
+      "rawIndex": 691,
+      "rawText": "让"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 719,
+      "startSec": 187.82,
+      "endSec": 188.019,
+      "mapLine": 16,
+      "rawIndex": 692,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 720,
+      "startSec": 188.02,
+      "endSec": 188.16,
+      "mapLine": 16,
+      "rawIndex": 693,
+      "rawText": "友"
+    },
+    {
+      "text": "成",
+      "transcriptIndex": 721,
+      "startSec": 188.16,
+      "endSec": 188.359,
+      "mapLine": 16,
+      "rawIndex": 694,
+      "rawText": "成"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 722,
+      "startSec": 188.36,
+      "endSec": 188.4,
+      "mapLine": 16,
+      "rawIndex": 695,
+      "rawText": "为"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 723,
+      "startSec": 188.4,
+      "endSec": 188.6,
+      "mapLine": 16,
+      "rawIndex": 696,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 724,
+      "startSec": 188.6,
+      "endSec": 188.72,
+      "mapLine": 16,
+      "rawIndex": 697,
+      "rawText": "们"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 725,
+      "startSec": 188.72,
+      "endSec": 188.92,
+      "mapLine": 16,
+      "rawIndex": 698,
+      "rawText": "的"
+    },
+    {
+      "text": "大",
+      "transcriptIndex": 726,
+      "startSec": 188.92,
+      "endSec": 189.06,
+      "mapLine": 16,
+      "rawIndex": 699,
+      "rawText": "大"
+    },
+    {
+      "text": "地",
+      "transcriptIndex": 727,
+      "startSec": 189.06,
+      "endSec": 189.32,
+      "mapLine": 16,
+      "rawIndex": 700,
+      "rawText": "地"
+    },
+    {
+      "text": "之",
+      "transcriptIndex": 728,
+      "startSec": 189.32,
+      "endSec": 189.66,
+      "mapLine": 16,
+      "rawIndex": 701,
+      "rawText": "之"
+    },
+    {
+      "text": "节",
+      "transcriptIndex": 729,
+      "startSec": 189.66,
+      "endSec": 189.68,
+      "mapLine": 16,
+      "rawIndex": 702,
+      "rawText": "节"
+    },
+    {
+      "text": "日",
+      "transcriptIndex": 730,
+      "startSec": 189.68,
+      "endSec": 189.88,
+      "mapLine": 16,
+      "rawIndex": 703,
+      "rawText": "日"
+    },
+    {
+      "text": "成",
+      "transcriptIndex": 732,
+      "startSec": 190.92,
+      "endSec": 191.12,
+      "mapLine": 16,
+      "rawIndex": 705,
+      "rawText": "成"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 733,
+      "startSec": 191.12,
+      "endSec": 191.34,
+      "mapLine": 16,
+      "rawIndex": 706,
+      "rawText": "为"
+    },
+    {
+      "text": "超",
+      "transcriptIndex": 734,
+      "startSec": 191.34,
+      "endSec": 191.54,
+      "mapLine": 16,
+      "rawIndex": 707,
+      "rawText": "超"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 735,
+      "startSec": 191.54,
+      "endSec": 191.739,
+      "mapLine": 16,
+      "rawIndex": 708,
+      "rawText": "人"
+    },
+    {
+      "text": "之",
+      "transcriptIndex": 736,
+      "startSec": 191.78,
+      "endSec": 191.92,
+      "mapLine": 16,
+      "rawIndex": 709,
+      "rawText": "之"
+    },
+    {
+      "text": "预",
+      "transcriptIndex": 737,
+      "startSec": 191.92,
+      "endSec": 192.1,
+      "mapLine": 16,
+      "rawIndex": 710,
+      "rawText": "预"
+    },
+    {
+      "text": "感",
+      "transcriptIndex": 738,
+      "startSec": 192.1,
+      "endSec": 192.22,
+      "mapLine": 16,
+      "rawIndex": 711,
+      "rawText": "感"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 741,
+      "startSec": 193.36,
+      "endSec": 193.44,
+      "mapLine": 16,
+      "rawIndex": 715,
+      "rawText": "我"
+    },
+    {
+      "text": "教",
+      "transcriptIndex": 742,
+      "startSec": 193.44,
+      "endSec": 193.62,
+      "mapLine": 16,
+      "rawIndex": 716,
+      "rawText": "教"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 743,
+      "startSec": 193.62,
+      "endSec": 193.7,
+      "mapLine": 16,
+      "rawIndex": 717,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 744,
+      "startSec": 193.7,
+      "endSec": 193.88,
+      "mapLine": 16,
+      "rawIndex": 718,
+      "rawText": "们"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 745,
+      "startSec": 193.88,
+      "endSec": 194.299,
+      "mapLine": 16,
+      "rawIndex": 719,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 746,
+      "startSec": 194.3,
+      "endSec": 194.46,
+      "mapLine": 16,
+      "rawIndex": 720,
+      "rawText": "友"
+    },
+    {
+      "text": "和",
+      "transcriptIndex": 747,
+      "startSec": 194.46,
+      "endSec": 194.6,
+      "mapLine": 16,
+      "rawIndex": 721,
+      "rawText": "和"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 748,
+      "startSec": 194.6,
+      "endSec": 194.88,
+      "mapLine": 16,
+      "rawIndex": 722,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 749,
+      "startSec": 194.88,
+      "endSec": 195,
+      "mapLine": 16,
+      "rawIndex": 723,
+      "rawText": "友"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 750,
+      "startSec": 195,
+      "endSec": 195.22,
+      "mapLine": 16,
+      "rawIndex": 724,
+      "rawText": "的"
+    },
+    {
+      "text": "激",
+      "transcriptIndex": 751,
+      "startSec": 195.22,
+      "endSec": 195.44,
+      "mapLine": 16,
+      "rawIndex": 725,
+      "rawText": "激"
+    },
+    {
+      "text": "动",
+      "transcriptIndex": 752,
+      "startSec": 195.44,
+      "endSec": 195.54,
+      "mapLine": 16,
+      "rawIndex": 726,
+      "rawText": "动"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 753,
+      "startSec": 195.54,
+      "endSec": 195.82,
+      "mapLine": 16,
+      "rawIndex": 727,
+      "rawText": "的"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 754,
+      "startSec": 195.82,
+      "endSec": 196.079,
+      "mapLine": 16,
+      "rawIndex": 728,
+      "rawText": "心"
+    },
+    {
+      "text": "情",
+      "transcriptIndex": 755,
+      "startSec": 196.08,
+      "endSec": 196.14,
+      "mapLine": 16,
+      "rawIndex": 729,
+      "rawText": "情"
+    },
+    {
+      "text": "可",
+      "transcriptIndex": 757,
+      "startSec": 197.34,
+      "endSec": 197.62,
+      "mapLine": 16,
+      "rawIndex": 731,
+      "rawText": "可"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 758,
+      "startSec": 197.62,
+      "endSec": 197.68,
+      "mapLine": 16,
+      "rawIndex": 732,
+      "rawText": "是"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 760,
+      "startSec": 198.34,
+      "endSec": 198.5,
+      "mapLine": 16,
+      "rawIndex": 734,
+      "rawText": "要"
+    },
+    {
+      "text": "想",
+      "transcriptIndex": 761,
+      "startSec": 198.5,
+      "endSec": 198.72,
+      "mapLine": 16,
+      "rawIndex": 735,
+      "rawText": "想"
+    },
+    {
+      "text": "被",
+      "transcriptIndex": 762,
+      "startSec": 198.72,
+      "endSec": 198.88,
+      "mapLine": 16,
+      "rawIndex": 736,
+      "rawText": "被"
+    },
+    {
+      "text": "激",
+      "transcriptIndex": 763,
+      "startSec": 198.88,
+      "endSec": 199.019,
+      "mapLine": 16,
+      "rawIndex": 737,
+      "rawText": "激"
+    },
+    {
+      "text": "动",
+      "transcriptIndex": 764,
+      "startSec": 199.02,
+      "endSec": 199.14,
+      "mapLine": 16,
+      "rawIndex": 738,
+      "rawText": "动"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 765,
+      "startSec": 199.14,
+      "endSec": 199.36,
+      "mapLine": 16,
+      "rawIndex": 739,
+      "rawText": "的"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 766,
+      "startSec": 199.36,
+      "endSec": 199.68,
+      "mapLine": 16,
+      "rawIndex": 740,
+      "rawText": "心"
+    },
+    {
+      "text": "喜",
+      "transcriptIndex": 767,
+      "startSec": 199.68,
+      "endSec": 199.98,
+      "mapLine": 16,
+      "rawIndex": 741,
+      "rawText": "喜"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 768,
+      "startSec": 199.98,
+      "endSec": 200.04,
+      "mapLine": 16,
+      "rawIndex": 742,
+      "rawText": "爱"
+    },
+    {
+      "text": "必",
+      "transcriptIndex": 770,
+      "startSec": 200.86,
+      "endSec": 201.12,
+      "mapLine": 16,
+      "rawIndex": 744,
+      "rawText": "必"
+    },
+    {
+      "text": "须",
+      "transcriptIndex": 771,
+      "startSec": 201.12,
+      "endSec": 201.34,
+      "mapLine": 16,
+      "rawIndex": 745,
+      "rawText": "须"
+    },
+    {
+      "text": "懂",
+      "transcriptIndex": 772,
+      "startSec": 201.34,
+      "endSec": 201.52,
+      "mapLine": 16,
+      "rawIndex": 746,
+      "rawText": "懂"
+    },
+    {
+      "text": "得",
+      "transcriptIndex": 773,
+      "startSec": 201.52,
+      "endSec": 201.66,
+      "mapLine": 16,
+      "rawIndex": 747,
+      "rawText": "得"
+    },
+    {
+      "text": "做",
+      "transcriptIndex": 774,
+      "startSec": 201.66,
+      "endSec": 201.78,
+      "mapLine": 16,
+      "rawIndex": 748,
+      "rawText": "做"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 775,
+      "startSec": 201.8,
+      "endSec": 202.02,
+      "mapLine": 16,
+      "rawIndex": 749,
+      "rawText": "一"
+    },
+    {
+      "text": "块",
+      "transcriptIndex": 776,
+      "startSec": 202.02,
+      "endSec": 202.32,
+      "mapLine": 16,
+      "rawIndex": 750,
+      "rawText": "块"
+    },
+    {
+      "text": "海",
+      "transcriptIndex": 777,
+      "startSec": 202.32,
+      "endSec": 202.42,
+      "mapLine": 16,
+      "rawIndex": 751,
+      "rawText": "海"
+    },
+    {
+      "text": "绵",
+      "transcriptIndex": 778,
+      "startSec": 202.42,
+      "endSec": 202.72,
+      "mapLine": 16,
+      "rawIndex": 752,
+      "rawText": "绵"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 781,
+      "startSec": 203.88,
+      "endSec": 204,
+      "mapLine": 16,
+      "rawIndex": 756,
+      "rawText": "我"
+    },
+    {
+      "text": "教",
+      "transcriptIndex": 782,
+      "startSec": 204,
+      "endSec": 204.14,
+      "mapLine": 16,
+      "rawIndex": 757,
+      "rawText": "教"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 783,
+      "startSec": 204.14,
+      "endSec": 204.26,
+      "mapLine": 16,
+      "rawIndex": 758,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 784,
+      "startSec": 204.26,
+      "endSec": 204.34,
+      "mapLine": 16,
+      "rawIndex": 759,
+      "rawText": "们"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 785,
+      "startSec": 204.34,
+      "endSec": 204.8,
+      "mapLine": 16,
+      "rawIndex": 760,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 786,
+      "startSec": 204.8,
+      "endSec": 204.82,
+      "mapLine": 16,
+      "rawIndex": 761,
+      "rawText": "友"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 788,
+      "startSec": 205.46,
+      "endSec": 205.54,
+      "mapLine": 16,
+      "rawIndex": 763,
+      "rawText": "在"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 789,
+      "startSec": 205.54,
+      "endSec": 205.74,
+      "mapLine": 16,
+      "rawIndex": 764,
+      "rawText": "他"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 790,
+      "startSec": 205.74,
+      "endSec": 205.86,
+      "mapLine": 16,
+      "rawIndex": 765,
+      "rawText": "的"
+    },
+    {
+      "text": "内",
+      "transcriptIndex": 791,
+      "startSec": 205.86,
+      "endSec": 206.18,
+      "mapLine": 16,
+      "rawIndex": 766,
+      "rawText": "内"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 792,
+      "startSec": 206.18,
+      "endSec": 206.44,
+      "mapLine": 16,
+      "rawIndex": 767,
+      "rawText": "心"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 793,
+      "startSec": 206.44,
+      "endSec": 206.9,
+      "mapLine": 16,
+      "rawIndex": 768,
+      "rawText": "里"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 794,
+      "startSec": 206.9,
+      "endSec": 207,
+      "mapLine": 16,
+      "rawIndex": 769,
+      "rawText": "有"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 795,
+      "startSec": 207,
+      "endSec": 207.14,
+      "mapLine": 16,
+      "rawIndex": 770,
+      "rawText": "一"
+    },
+    {
+      "text": "个",
+      "transcriptIndex": 796,
+      "startSec": 207.14,
+      "endSec": 207.28,
+      "mapLine": 16,
+      "rawIndex": 771,
+      "rawText": "个"
+    },
+    {
+      "text": "已",
+      "transcriptIndex": 797,
+      "startSec": 207.28,
+      "endSec": 207.52,
+      "mapLine": 16,
+      "rawIndex": 772,
+      "rawText": "已"
+    },
+    {
+      "text": "经",
+      "transcriptIndex": 798,
+      "startSec": 207.52,
+      "endSec": 207.8,
+      "mapLine": 16,
+      "rawIndex": 773,
+      "rawText": "经"
+    },
+    {
+      "text": "完",
+      "transcriptIndex": 799,
+      "startSec": 207.8,
+      "endSec": 207.96,
+      "mapLine": 16,
+      "rawIndex": 774,
+      "rawText": "完"
+    },
+    {
+      "text": "备",
+      "transcriptIndex": 800,
+      "startSec": 207.96,
+      "endSec": 208.16,
+      "mapLine": 16,
+      "rawIndex": 775,
+      "rawText": "备"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 801,
+      "startSec": 208.16,
+      "endSec": 208.28,
+      "mapLine": 16,
+      "rawIndex": 776,
+      "rawText": "的"
+    },
+    {
+      "text": "世",
+      "transcriptIndex": 802,
+      "startSec": 208.28,
+      "endSec": 208.5,
+      "mapLine": 16,
+      "rawIndex": 777,
+      "rawText": "世"
+    },
+    {
+      "text": "界",
+      "transcriptIndex": 803,
+      "startSec": 208.5,
+      "endSec": 208.58,
+      "mapLine": 16,
+      "rawIndex": 778,
+      "rawText": "界"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 805,
+      "startSec": 209.62,
+      "endSec": 209.92,
+      "mapLine": 16,
+      "rawIndex": 780,
+      "rawText": "他"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 806,
+      "startSec": 209.92,
+      "endSec": 210.08,
+      "mapLine": 16,
+      "rawIndex": 781,
+      "rawText": "是"
+    },
+    {
+      "text": "善",
+      "transcriptIndex": 807,
+      "startSec": 210.08,
+      "endSec": 210.24,
+      "mapLine": 16,
+      "rawIndex": 782,
+      "rawText": "善"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 808,
+      "startSec": 210.24,
+      "endSec": 210.5,
+      "mapLine": 16,
+      "rawIndex": 783,
+      "rawText": "的"
+    },
+    {
+      "text": "容",
+      "transcriptIndex": 809,
+      "startSec": 210.5,
+      "endSec": 210.78,
+      "mapLine": 16,
+      "rawIndex": 784,
+      "rawText": "容"
+    },
+    {
+      "text": "器",
+      "transcriptIndex": 810,
+      "startSec": 210.78,
+      "endSec": 210.84,
+      "mapLine": 16,
+      "rawIndex": 785,
+      "rawText": "器"
+    },
+    {
+      "text": "这",
+      "transcriptIndex": 813,
+      "startSec": 211.94,
+      "endSec": 212.1,
+      "mapLine": 16,
+      "rawIndex": 788,
+      "rawText": "这"
+    },
+    {
+      "text": "位",
+      "transcriptIndex": 814,
+      "startSec": 212.1,
+      "endSec": 212.34,
+      "mapLine": 16,
+      "rawIndex": 789,
+      "rawText": "位"
+    },
+    {
+      "text": "创",
+      "transcriptIndex": 815,
+      "startSec": 212.34,
+      "endSec": 212.66,
+      "mapLine": 16,
+      "rawIndex": 790,
+      "rawText": "创"
+    },
+    {
+      "text": "造",
+      "transcriptIndex": 816,
+      "startSec": 212.66,
+      "endSec": 212.78,
+      "mapLine": 16,
+      "rawIndex": 791,
+      "rawText": "造"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 817,
+      "startSec": 212.78,
+      "endSec": 212.86,
+      "mapLine": 16,
+      "rawIndex": 792,
+      "rawText": "的"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 818,
+      "startSec": 212.86,
+      "endSec": 213.24,
+      "mapLine": 16,
+      "rawIndex": 793,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 819,
+      "startSec": 213.24,
+      "endSec": 213.28,
+      "mapLine": 16,
+      "rawIndex": 794,
+      "rawText": "友"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 821,
+      "startSec": 213.68,
+      "endSec": 214.02,
+      "mapLine": 16,
+      "rawIndex": 796,
+      "rawText": "他"
+    },
+    {
+      "text": "总",
+      "transcriptIndex": 822,
+      "startSec": 214.02,
+      "endSec": 214.12,
+      "mapLine": 16,
+      "rawIndex": 797,
+      "rawText": "总"
+    },
+    {
+      "text": "有",
+      "transcriptIndex": 823,
+      "startSec": 214.12,
+      "endSec": 214.26,
+      "mapLine": 16,
+      "rawIndex": 798,
+      "rawText": "有"
+    },
+    {
+      "text": "一",
+      "transcriptIndex": 824,
+      "startSec": 214.26,
+      "endSec": 214.459,
+      "mapLine": 16,
+      "rawIndex": 799,
+      "rawText": "一"
+    },
+    {
+      "text": "个",
+      "transcriptIndex": 825,
+      "startSec": 214.46,
+      "endSec": 214.64,
+      "mapLine": 16,
+      "rawIndex": 800,
+      "rawText": "个"
+    },
+    {
+      "text": "完",
+      "transcriptIndex": 826,
+      "startSec": 214.64,
+      "endSec": 214.92,
+      "mapLine": 16,
+      "rawIndex": 801,
+      "rawText": "完"
+    },
+    {
+      "text": "备",
+      "transcriptIndex": 827,
+      "startSec": 214.92,
+      "endSec": 215.1,
+      "mapLine": 16,
+      "rawIndex": 802,
+      "rawText": "备"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 828,
+      "startSec": 215.1,
+      "endSec": 215.239,
+      "mapLine": 16,
+      "rawIndex": 803,
+      "rawText": "的"
+    },
+    {
+      "text": "世",
+      "transcriptIndex": 829,
+      "startSec": 215.24,
+      "endSec": 215.4,
+      "mapLine": 16,
+      "rawIndex": 804,
+      "rawText": "世"
+    },
+    {
+      "text": "界",
+      "transcriptIndex": 830,
+      "startSec": 215.4,
+      "endSec": 215.54,
+      "mapLine": 16,
+      "rawIndex": 805,
+      "rawText": "界"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 831,
+      "startSec": 215.54,
+      "endSec": 215.799,
+      "mapLine": 16,
+      "rawIndex": 806,
+      "rawText": "要"
+    },
+    {
+      "text": "送",
+      "transcriptIndex": 832,
+      "startSec": 215.8,
+      "endSec": 216.12,
+      "mapLine": 16,
+      "rawIndex": 807,
+      "rawText": "送"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 833,
+      "startSec": 216.12,
+      "endSec": 216.14,
+      "mapLine": 16,
+      "rawIndex": 808,
+      "rawText": "人"
+    },
+    {
+      "text": "就",
+      "transcriptIndex": 836,
+      "startSec": 217.34,
+      "endSec": 217.48,
+      "mapLine": 16,
+      "rawIndex": 812,
+      "rawText": "就"
+    },
+    {
+      "text": "像",
+      "transcriptIndex": 837,
+      "startSec": 217.48,
+      "endSec": 217.7,
+      "mapLine": 16,
+      "rawIndex": 813,
+      "rawText": "像"
+    },
+    {
+      "text": "世",
+      "transcriptIndex": 838,
+      "startSec": 217.7,
+      "endSec": 217.92,
+      "mapLine": 16,
+      "rawIndex": 814,
+      "rawText": "世"
+    },
+    {
+      "text": "界",
+      "transcriptIndex": 839,
+      "startSec": 217.92,
+      "endSec": 218.14,
+      "mapLine": 16,
+      "rawIndex": 815,
+      "rawText": "界"
+    },
+    {
+      "text": "曾",
+      "transcriptIndex": 840,
+      "startSec": 218.14,
+      "endSec": 218.3,
+      "mapLine": 16,
+      "rawIndex": 816,
+      "rawText": "曾"
+    },
+    {
+      "text": "由",
+      "transcriptIndex": 841,
+      "startSec": 218.3,
+      "endSec": 218.44,
+      "mapLine": 16,
+      "rawIndex": 817,
+      "rawText": "由"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 842,
+      "startSec": 218.44,
+      "endSec": 218.7,
+      "mapLine": 16,
+      "rawIndex": 818,
+      "rawText": "他"
+    },
+    {
+      "text": "打",
+      "transcriptIndex": 843,
+      "startSec": 218.7,
+      "endSec": 219.08,
+      "mapLine": 16,
+      "rawIndex": 819,
+      "rawText": "打"
+    },
+    {
+      "text": "开",
+      "transcriptIndex": 844,
+      "startSec": 219.08,
+      "endSec": 219.09,
+      "mapLine": 16,
+      "rawIndex": 820,
+      "rawText": "开"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 846,
+      "startSec": 219.82,
+      "endSec": 219.92,
+      "mapLine": 16,
+      "rawIndex": 822,
+      "rawText": "而"
+    },
+    {
+      "text": "又",
+      "transcriptIndex": 847,
+      "startSec": 219.92,
+      "endSec": 220.08,
+      "mapLine": 16,
+      "rawIndex": 823,
+      "rawText": "又"
+    },
+    {
+      "text": "由",
+      "transcriptIndex": 848,
+      "startSec": 220.08,
+      "endSec": 220.36,
+      "mapLine": 16,
+      "rawIndex": 824,
+      "rawText": "由"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 849,
+      "startSec": 220.36,
+      "endSec": 220.64,
+      "mapLine": 16,
+      "rawIndex": 825,
+      "rawText": "他"
+    },
+    {
+      "text": "卷",
+      "transcriptIndex": 850,
+      "startSec": 220.64,
+      "endSec": 220.92,
+      "mapLine": 16,
+      "rawIndex": 826,
+      "rawText": "卷"
+    },
+    {
+      "text": "起",
+      "transcriptIndex": 851,
+      "startSec": 220.92,
+      "endSec": 220.98,
+      "mapLine": 16,
+      "rawIndex": 827,
+      "rawText": "起"
+    },
+    {
+      "text": "又",
+      "transcriptIndex": 853,
+      "startSec": 222.14,
+      "endSec": 222.3,
+      "mapLine": 16,
+      "rawIndex": 829,
+      "rawText": "又"
+    },
+    {
+      "text": "像",
+      "transcriptIndex": 854,
+      "startSec": 222.3,
+      "endSec": 222.56,
+      "mapLine": 16,
+      "rawIndex": 830,
+      "rawText": "像"
+    },
+    {
+      "text": "由",
+      "transcriptIndex": 855,
+      "startSec": 222.56,
+      "endSec": 222.66,
+      "mapLine": 16,
+      "rawIndex": 831,
+      "rawText": "由"
+    },
+    {
+      "text": "恶",
+      "transcriptIndex": 856,
+      "startSec": 222.66,
+      "endSec": 223.2,
+      "mapLine": 16,
+      "rawIndex": 832,
+      "rawText": "恶"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 857,
+      "startSec": 223.2,
+      "endSec": 223.4,
+      "mapLine": 16,
+      "rawIndex": 833,
+      "rawText": "而"
+    },
+    {
+      "text": "产",
+      "transcriptIndex": 858,
+      "startSec": 223.4,
+      "endSec": 223.6,
+      "mapLine": 16,
+      "rawIndex": 834,
+      "rawText": "产"
+    },
+    {
+      "text": "生",
+      "transcriptIndex": 859,
+      "startSec": 223.6,
+      "endSec": 223.92,
+      "mapLine": 16,
+      "rawIndex": 835,
+      "rawText": "生"
+    },
+    {
+      "text": "善",
+      "transcriptIndex": 860,
+      "startSec": 223.92,
+      "endSec": 223.98,
+      "mapLine": 16,
+      "rawIndex": 836,
+      "rawText": "善"
+    },
+    {
+      "text": "由",
+      "transcriptIndex": 862,
+      "startSec": 224.9,
+      "endSec": 225.04,
+      "mapLine": 16,
+      "rawIndex": 838,
+      "rawText": "由"
+    },
+    {
+      "text": "偶",
+      "transcriptIndex": 863,
+      "startSec": 225.04,
+      "endSec": 225.54,
+      "mapLine": 16,
+      "rawIndex": 839,
+      "rawText": "偶"
+    },
+    {
+      "text": "然",
+      "transcriptIndex": 864,
+      "startSec": 225.54,
+      "endSec": 226.12,
+      "mapLine": 16,
+      "rawIndex": 840,
+      "rawText": "然"
+    },
+    {
+      "text": "而",
+      "transcriptIndex": 865,
+      "startSec": 226.12,
+      "endSec": 226.4,
+      "mapLine": 16,
+      "rawIndex": 841,
+      "rawText": "而"
+    },
+    {
+      "text": "产",
+      "transcriptIndex": 866,
+      "startSec": 226.4,
+      "endSec": 226.62,
+      "mapLine": 16,
+      "rawIndex": 842,
+      "rawText": "产"
+    },
+    {
+      "text": "生",
+      "transcriptIndex": 867,
+      "startSec": 226.62,
+      "endSec": 226.9,
+      "mapLine": 16,
+      "rawIndex": 843,
+      "rawText": "生"
+    },
+    {
+      "text": "目",
+      "transcriptIndex": 868,
+      "startSec": 226.9,
+      "endSec": 226.98,
+      "mapLine": 16,
+      "rawIndex": 844,
+      "rawText": "目"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 869,
+      "startSec": 226.98,
+      "endSec": 227.12,
+      "mapLine": 16,
+      "rawIndex": 845,
+      "rawText": "的"
+    },
+    {
+      "text": "让",
+      "transcriptIndex": 872,
+      "startSec": 228.32,
+      "endSec": 228.519,
+      "mapLine": 16,
+      "rawIndex": 849,
+      "rawText": "让"
+    },
+    {
+      "text": "最",
+      "transcriptIndex": 873,
+      "startSec": 228.52,
+      "endSec": 228.72,
+      "mapLine": 16,
+      "rawIndex": 850,
+      "rawText": "最"
+    },
+    {
+      "text": "遥",
+      "transcriptIndex": 874,
+      "startSec": 228.72,
+      "endSec": 228.8,
+      "mapLine": 16,
+      "rawIndex": 851,
+      "rawText": "遥"
+    },
+    {
+      "text": "远",
+      "transcriptIndex": 875,
+      "startSec": 228.8,
+      "endSec": 228.98,
+      "mapLine": 16,
+      "rawIndex": 852,
+      "rawText": "远"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 876,
+      "startSec": 228.98,
+      "endSec": 229.18,
+      "mapLine": 16,
+      "rawIndex": 853,
+      "rawText": "的"
+    },
+    {
+      "text": "未",
+      "transcriptIndex": 877,
+      "startSec": 229.18,
+      "endSec": 229.6,
+      "mapLine": 16,
+      "rawIndex": 854,
+      "rawText": "未"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 878,
+      "startSec": 229.6,
+      "endSec": 230.14,
+      "mapLine": 16,
+      "rawIndex": 855,
+      "rawText": "来"
+    },
+    {
+      "text": "成",
+      "transcriptIndex": 879,
+      "startSec": 230.14,
+      "endSec": 230.32,
+      "mapLine": 16,
+      "rawIndex": 856,
+      "rawText": "成"
+    },
+    {
+      "text": "为",
+      "transcriptIndex": 880,
+      "startSec": 230.32,
+      "endSec": 230.459,
+      "mapLine": 16,
+      "rawIndex": 857,
+      "rawText": "为"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 881,
+      "startSec": 230.46,
+      "endSec": 230.6,
+      "mapLine": 16,
+      "rawIndex": 858,
+      "rawText": "你"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 882,
+      "startSec": 230.6,
+      "endSec": 230.739,
+      "mapLine": 16,
+      "rawIndex": 859,
+      "rawText": "的"
+    },
+    {
+      "text": "今",
+      "transcriptIndex": 883,
+      "startSec": 230.74,
+      "endSec": 231.1,
+      "mapLine": 16,
+      "rawIndex": 860,
+      "rawText": "今"
+    },
+    {
+      "text": "日",
+      "transcriptIndex": 884,
+      "startSec": 231.1,
+      "endSec": 231.34,
+      "mapLine": 16,
+      "rawIndex": 861,
+      "rawText": "日"
+    },
+    {
+      "text": "之",
+      "transcriptIndex": 885,
+      "startSec": 231.34,
+      "endSec": 231.4,
+      "mapLine": 16,
+      "rawIndex": 862,
+      "rawText": "之"
+    },
+    {
+      "text": "因",
+      "transcriptIndex": 887,
+      "startSec": 231.62,
+      "endSec": 231.63,
+      "mapLine": 16,
+      "rawIndex": 864,
+      "rawText": "因"
+    },
+    {
+      "text": "在",
+      "transcriptIndex": 890,
+      "startSec": 232.78,
+      "endSec": 232.84,
+      "mapLine": 16,
+      "rawIndex": 867,
+      "rawText": "在"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 891,
+      "startSec": 232.84,
+      "endSec": 233,
+      "mapLine": 16,
+      "rawIndex": 868,
+      "rawText": "你"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 892,
+      "startSec": 233,
+      "endSec": 233.14,
+      "mapLine": 16,
+      "rawIndex": 869,
+      "rawText": "的"
+    },
+    {
+      "text": "朋",
+      "transcriptIndex": 893,
+      "startSec": 233.14,
+      "endSec": 233.38,
+      "mapLine": 16,
+      "rawIndex": 870,
+      "rawText": "朋"
+    },
+    {
+      "text": "友",
+      "transcriptIndex": 894,
+      "startSec": 233.38,
+      "endSec": 233.48,
+      "mapLine": 16,
+      "rawIndex": 871,
+      "rawText": "友"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 895,
+      "startSec": 233.48,
+      "endSec": 233.64,
+      "mapLine": 16,
+      "rawIndex": 872,
+      "rawText": "的"
+    },
+    {
+      "text": "内",
+      "transcriptIndex": 896,
+      "startSec": 233.64,
+      "endSec": 233.78,
+      "mapLine": 16,
+      "rawIndex": 873,
+      "rawText": "内"
+    },
+    {
+      "text": "心",
+      "transcriptIndex": 897,
+      "startSec": 233.78,
+      "endSec": 234.18,
+      "mapLine": 16,
+      "rawIndex": 874,
+      "rawText": "心"
+    },
+    {
+      "text": "里",
+      "transcriptIndex": 898,
+      "startSec": 234.18,
+      "endSec": 234.22,
+      "mapLine": 16,
+      "rawIndex": 875,
+      "rawText": "里"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 900,
+      "startSec": 234.7,
+      "endSec": 234.84,
+      "mapLine": 16,
+      "rawIndex": 877,
+      "rawText": "你"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 901,
+      "startSec": 234.84,
+      "endSec": 235.08,
+      "mapLine": 16,
+      "rawIndex": 878,
+      "rawText": "要"
+    },
+    {
+      "text": "把",
+      "transcriptIndex": 902,
+      "startSec": 235.08,
+      "endSec": 235.42,
+      "mapLine": 16,
+      "rawIndex": 879,
+      "rawText": "把"
+    },
+    {
+      "text": "超",
+      "transcriptIndex": 903,
+      "startSec": 235.42,
+      "endSec": 235.76,
+      "mapLine": 16,
+      "rawIndex": 880,
+      "rawText": "超"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 904,
+      "startSec": 235.76,
+      "endSec": 236.28,
+      "mapLine": 16,
+      "rawIndex": 881,
+      "rawText": "人"
+    },
+    {
+      "text": "当",
+      "transcriptIndex": 905,
+      "startSec": 236.28,
+      "endSec": 236.44,
+      "mapLine": 16,
+      "rawIndex": 882,
+      "rawText": "当"
+    },
+    {
+      "text": "作",
+      "transcriptIndex": 906,
+      "startSec": 236.44,
+      "endSec": 236.58,
+      "mapLine": 16,
+      "rawIndex": 883,
+      "rawText": "作"
+    },
+    {
+      "text": "因",
+      "transcriptIndex": 908,
+      "startSec": 236.68,
+      "endSec": 236.88,
+      "mapLine": 16,
+      "rawIndex": 885,
+      "rawText": "因"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 910,
+      "startSec": 237.04,
+      "endSec": 237.14,
+      "mapLine": 16,
+      "rawIndex": 887,
+      "rawText": "来"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 911,
+      "startSec": 237.14,
+      "endSec": 237.52,
+      "mapLine": 16,
+      "rawIndex": 888,
+      "rawText": "爱"
+    },
+    {
+      "text": "他",
+      "transcriptIndex": 912,
+      "startSec": 237.52,
+      "endSec": 237.56,
+      "mapLine": 16,
+      "rawIndex": 889,
+      "rawText": "他"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 915,
+      "startSec": 238.72,
+      "endSec": 238.82,
+      "mapLine": 16,
+      "rawIndex": 893,
+      "rawText": "我"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 916,
+      "startSec": 238.82,
+      "endSec": 238.9,
+      "mapLine": 16,
+      "rawIndex": 894,
+      "rawText": "的"
+    },
+    {
+      "text": "弟",
+      "transcriptIndex": 917,
+      "startSec": 238.9,
+      "endSec": 239.2,
+      "mapLine": 16,
+      "rawIndex": 895,
+      "rawText": "弟"
+    },
+    {
+      "text": "兄",
+      "transcriptIndex": 918,
+      "startSec": 239.2,
+      "endSec": 239.44,
+      "mapLine": 16,
+      "rawIndex": 896,
+      "rawText": "兄"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 919,
+      "startSec": 239.44,
+      "endSec": 239.54,
+      "mapLine": 16,
+      "rawIndex": 897,
+      "rawText": "们"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 921,
+      "startSec": 240.44,
+      "endSec": 240.62,
+      "mapLine": 16,
+      "rawIndex": 899,
+      "rawText": "我"
+    },
+    {
+      "text": "不",
+      "transcriptIndex": 922,
+      "startSec": 240.62,
+      "endSec": 240.86,
+      "mapLine": 16,
+      "rawIndex": 900,
+      "rawText": "不"
+    },
+    {
+      "text": "劝",
+      "transcriptIndex": 923,
+      "startSec": 240.86,
+      "endSec": 240.94,
+      "mapLine": 16,
+      "rawIndex": 901,
+      "rawText": "劝"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 924,
+      "startSec": 240.94,
+      "endSec": 241.04,
+      "mapLine": 16,
+      "rawIndex": 902,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 925,
+      "startSec": 241.04,
+      "endSec": 241.32,
+      "mapLine": 16,
+      "rawIndex": 903,
+      "rawText": "们"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 926,
+      "startSec": 241.32,
+      "endSec": 241.579,
+      "mapLine": 16,
+      "rawIndex": 904,
+      "rawText": "爱"
+    },
+    {
+      "text": "邻",
+      "transcriptIndex": 927,
+      "startSec": 241.58,
+      "endSec": 241.82,
+      "mapLine": 16,
+      "rawIndex": 905,
+      "rawText": "邻"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 928,
+      "startSec": 241.82,
+      "endSec": 241.88,
+      "mapLine": 16,
+      "rawIndex": 906,
+      "rawText": "人"
+    },
+    {
+      "text": "我",
+      "transcriptIndex": 930,
+      "startSec": 243.02,
+      "endSec": 243.18,
+      "mapLine": 16,
+      "rawIndex": 908,
+      "rawText": "我"
+    },
+    {
+      "text": "要",
+      "transcriptIndex": 931,
+      "startSec": 243.18,
+      "endSec": 243.28,
+      "mapLine": 16,
+      "rawIndex": 909,
+      "rawText": "要"
+    },
+    {
+      "text": "劝",
+      "transcriptIndex": 932,
+      "startSec": 243.28,
+      "endSec": 243.5,
+      "mapLine": 16,
+      "rawIndex": 910,
+      "rawText": "劝"
+    },
+    {
+      "text": "你",
+      "transcriptIndex": 933,
+      "startSec": 243.5,
+      "endSec": 243.86,
+      "mapLine": 16,
+      "rawIndex": 911,
+      "rawText": "你"
+    },
+    {
+      "text": "们",
+      "transcriptIndex": 934,
+      "startSec": 243.86,
+      "endSec": 244.6,
+      "mapLine": 16,
+      "rawIndex": 912,
+      "rawText": "们"
+    },
+    {
+      "text": "爱",
+      "transcriptIndex": 935,
+      "startSec": 244.6,
+      "endSec": 245,
+      "mapLine": 16,
+      "rawIndex": 913,
+      "rawText": "爱"
+    },
+    {
+      "text": "最",
+      "transcriptIndex": 936,
+      "startSec": 245,
+      "endSec": 245.3,
+      "mapLine": 16,
+      "rawIndex": 914,
+      "rawText": "最"
+    },
+    {
+      "text": "遥",
+      "transcriptIndex": 937,
+      "startSec": 245.3,
+      "endSec": 245.38,
+      "mapLine": 16,
+      "rawIndex": 915,
+      "rawText": "遥"
+    },
+    {
+      "text": "远",
+      "transcriptIndex": 938,
+      "startSec": 245.38,
+      "endSec": 245.76,
+      "mapLine": 16,
+      "rawIndex": 916,
+      "rawText": "远"
+    },
+    {
+      "text": "的",
+      "transcriptIndex": 939,
+      "startSec": 245.76,
+      "endSec": 245.86,
+      "mapLine": 16,
+      "rawIndex": 917,
+      "rawText": "的"
+    },
+    {
+      "text": "未",
+      "transcriptIndex": 942,
+      "startSec": 246.86,
+      "endSec": 247.22,
+      "mapLine": 16,
+      "rawIndex": 918,
+      "rawText": "未"
+    },
+    {
+      "text": "来",
+      "transcriptIndex": 943,
+      "startSec": 247.22,
+      "endSec": 247.48,
+      "mapLine": 16,
+      "rawIndex": 919,
+      "rawText": "来"
+    },
+    {
+      "text": "人",
+      "transcriptIndex": 944,
+      "startSec": 247.48,
+      "endSec": 247.56,
+      "mapLine": 16,
+      "rawIndex": 920,
+      "rawText": "人"
+    },
+    {
+      "text": "查",
+      "transcriptIndex": 947,
+      "startSec": 250.72,
+      "endSec": 250.84,
+      "mapLine": 18,
+      "rawIndex": 924,
+      "rawText": "查"
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 948,
+      "startSec": 250.84,
+      "endSec": 251,
+      "mapLine": 18,
+      "rawIndex": 925,
+      "rawText": "拉"
+    },
+    {
+      "text": "图",
+      "transcriptIndex": 949,
+      "startSec": 251,
+      "endSec": 251.14,
+      "mapLine": 18,
+      "rawIndex": 926,
+      "rawText": "图"
+    },
+    {
+      "text": "斯",
+      "transcriptIndex": 950,
+      "startSec": 251.14,
+      "endSec": 251.3,
+      "mapLine": 18,
+      "rawIndex": 927,
+      "rawText": "斯"
+    },
+    {
+      "text": "特",
+      "transcriptIndex": 951,
+      "startSec": 251.3,
+      "endSec": 251.44,
+      "mapLine": 18,
+      "rawIndex": 928,
+      "rawText": "特"
+    },
+    {
+      "text": "拉",
+      "transcriptIndex": 952,
+      "startSec": 251.44,
+      "endSec": 251.62,
+      "mapLine": 18,
+      "rawIndex": 929,
+      "rawText": "拉"
+    },
+    {
+      "text": "如",
+      "transcriptIndex": 953,
+      "startSec": 251.62,
+      "endSec": 251.78,
+      "mapLine": 18,
+      "rawIndex": 930,
+      "rawText": "如"
+    },
+    {
+      "text": "是",
+      "transcriptIndex": 954,
+      "startSec": 251.78,
+      "endSec": 252.04,
+      "mapLine": 18,
+      "rawIndex": 931,
+      "rawText": "是"
+    },
+    {
+      "text": "说",
+      "transcriptIndex": 955,
+      "startSec": 252.04,
+      "endSec": 252.08,
+      "mapLine": 18,
+      "rawIndex": 932,
+      "rawText": "说"
+    }
+  ],
+  "stats": {
+    "transcriptChars": 957,
+    "hiddenChars": 167,
+    "rawChars": 790
+  },
+  "warnings": [],
+  "repairs": {
+    "punctuationLeading": {
+      "count": 1,
+      "items": [
+        {
+          "type": "trim-start",
+          "transcriptIndex": 757,
+          "text": "可",
+          "after": "。",
+          "beforeNext": "是",
+          "startSec": 196.28,
+          "endSec": 197.62,
+          "repairedStartSec": 197.34,
+          "repairedEndSec": 197.62,
+          "mapLine": 16,
+          "rawIndex": 731
+        }
+      ]
+    }
+  }
+}
