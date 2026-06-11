@@ -17,10 +17,16 @@ const workHead = document.querySelector(".work-head");
 const indexToggle = document.querySelector(".index-toggle");
 const fullscreenToggle = document.querySelector(".fullscreen-toggle");
 const themeToggle = document.querySelector(".theme-toggle");
-const dataVersion = "chapter-sync-54";
+const dataVersion = "chapter-sync-55";
 const historyOpacity = 0.36;
 const seekToleranceSec = 0.35;
 const maxSeekRetries = 2;
+const preferredLocalSerifFonts = [
+  "Songti SC",
+  "STSong",
+  "Noto Serif CJK SC",
+  "Source Han Serif SC"
+];
 
 let book = null;
 let current = null;
@@ -43,6 +49,7 @@ let pendingSeekTime = null;
 let pendingSeekRetries = 0;
 let pendingPlay = false;
 let fontLoading = false;
+let preferredLocalSerifAvailable = null;
 let userBrowsingText = false;
 
 const savedTheme = localStorage.getItem("zarathustra-theme");
@@ -88,6 +95,31 @@ function chapterContext(chapter) {
 
 function uniqueFontSample(value) {
   return Array.from(new Set(Array.from(value || "").filter((char) => !/\s/u.test(char)))).join("");
+}
+
+function textWidthForFont(font) {
+  const canvas = document.createElement("canvas");
+  const context = canvas.getContext("2d");
+  if (!context) return 0;
+  context.font = `48px ${font}`;
+  return context.measureText("查拉图斯特拉如是说永0123456789").width;
+}
+
+function hasLocalFont(fontFamily) {
+  const fallback = "monospace";
+  const fallbackWidth = textWidthForFont(fallback);
+  const targetWidth = textWidthForFont(`"${fontFamily}", ${fallback}`);
+  return Math.abs(targetWidth - fallbackWidth) > 0.5;
+}
+
+function hasPreferredLocalSerif() {
+  if (preferredLocalSerifAvailable !== null) return preferredLocalSerifAvailable;
+  preferredLocalSerifAvailable = preferredLocalSerifFonts.some(hasLocalFont);
+  return preferredLocalSerifAvailable;
+}
+
+function shouldLoadBundledSerif() {
+  return Boolean(document.fonts?.load) && !hasPreferredLocalSerif();
 }
 
 function warmFontSample(sample, cacheKey = sample) {
@@ -637,7 +669,8 @@ async function loadChapterById(id, autoplay = false) {
   chapterEn.textContent = chapter.titleEn || "";
   bookMark.textContent = `${book.title} / ${book.author} / 钱春绮(译)`;
   textStream.innerHTML = `<p class="stream-line is-current waiting-line"><span class="waiting-cursor" aria-hidden="true"></span></p>`;
-  setFontLoadingState(true);
+  const needsBundledSerif = shouldLoadBundledSerif();
+  setFontLoadingState(needsBundledSerif);
   audio.src = chapter.audio;
   audio.currentTime = 0;
   currentRawText = await loadRawText(chapter);
@@ -647,9 +680,11 @@ async function loadChapterById(id, autoplay = false) {
   renderProgress();
   updateStream(true);
   renderIndex();
-  await warmChapterFont(chapter, currentRawText);
-  if (loadToken !== chapterLoadToken) return;
-  setFontLoadingState(false);
+  if (needsBundledSerif) {
+    await warmChapterFont(chapter, currentRawText);
+    if (loadToken !== chapterLoadToken) return;
+    setFontLoadingState(false);
+  }
   setPlayState();
 
   if (autoplay || wasPlaying) {
